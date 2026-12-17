@@ -233,10 +233,14 @@ function start() {
   const pause = () => { running = false; cancelAnimationFrame(raf); };
 
   function resize() {
+    // The canvas bleeds past the stage (see .hero-stage canvas) so floating pieces are never
+    // clipped by a box. Widen the FOV by the same ratio so the scene keeps its size and place.
     const w = stage.clientWidth, h = stage.clientHeight;
+    const cw = canvas.clientWidth || w, ch = canvas.clientHeight || h;
     if (!w || !h) return;
-    renderer.setSize(w, h, false);
-    camera.aspect = w / h;
+    renderer.setSize(cw, ch, false);
+    camera.aspect = cw / ch;
+    camera.fov = (2 * Math.atan(Math.tan((15 * Math.PI) / 180) * (ch / h)) * 180) / Math.PI;
     camera.position.z = w / h < 0.95 ? 11.2 : 9;
     camera.updateProjectionMatrix();
     if (!running) render(performance.now());

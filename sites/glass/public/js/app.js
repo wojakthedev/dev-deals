@@ -101,7 +101,7 @@
 
   /* ---------- hero tiles ---------- */
   function renderTiles() {
-    const want = ['openai-pro-credits', 'modal-30', 'gemini-api'];
+    const want = ['openai-pro-credits', 'hostinger-20-off', 'gemini-api'];
     let picks = want.map(DD.get).filter(Boolean);
     if (picks.length < 3) picks = picks.concat(DD.filter({ sort: 'hot' }).filter(d => !picks.includes(d)).slice(0, 3 - picks.length));
     const box = $('[data-hero-tiles]');
@@ -245,6 +245,7 @@
     const nSaved = DD.saved.count();
     if (nSaved) html += `<button type="button" class="cat saved" data-cat="saved" aria-pressed="${state.cat === 'saved'}">Saved<b>${nSaved}</b></button>`;
     const box = $('[data-cats]');
+    if (!box) return;
     box.innerHTML = html;
     const cur = $('[aria-current="page"]', box);
     if (cur) box.scrollLeft = Math.max(0, cur.offsetLeft - box.offsetLeft - 24);
@@ -363,6 +364,7 @@
     </article>`;
   }
   function renderGrid(keepLimit) {
+    if (!$('[data-grid]')) return;
     if (!keepLimit) state.limit = PAGE;
     const list = currentList();
     const shown = list.slice(0, state.limit);
@@ -506,7 +508,7 @@
         <h3>How to claim</h3>
         <ol class="sh-steps">${d.steps.map(s => `<li>${esc(s)}</li>`).join('')}</ol>
         ${d.code ? `<div class="sh-code"><span>Code</span><code>${esc(d.code)}</code><button type="button" class="btn btn-glass btn-sm" data-action="copy-code" data-code="${esc(d.code)}">${ICON.copy}Copy</button></div>` : ''}
-        <p class="sh-src">${(d.src || d.url) ? `Source: <a href="${esc(safeUrl(d.srcUrl || d.url))}" target="_blank" rel="noopener">${esc(d.src || DD.hostOf(d.url))}</a> · ` : ""}checked ${esc(DD.fmtDate(DD.updated, true))}</p>
+        <p class="sh-src">${(d.src || d.url) ? `Source: <a href="${esc(safeUrl(d.srcUrl || d.url))}" target="_blank" rel="noopener">${esc(d.src || DD.hostOf(d.url))}</a> · ` : ""}checked ${esc(DD.fmtDate(DD.updated, true))}${d.slug ? ` · <a class="sh-page" href="/${esc(d.slug)}">Open full page</a>` : ''}</p>
         <div class="sh-actions">
           ${grabBtn(d, 'btn btn-dark', ['In your bag', 'Add to bag'])}
           <a class="btn btn-glass" href="${esc(safeUrl(d.url))}" target="_blank" rel="noopener" data-action="claim-link" data-id="${d.id}">Claim on ${esc(DD.hostOf(d.url))}${ICON.out}</a>
@@ -680,12 +682,12 @@
     location.href = '/store/' + (q ? '?q=' + encodeURIComponent(q) : '');
   });
   let qTimer = 0;
-  $('[data-store-q]').addEventListener('input', e => { clearTimeout(qTimer); qTimer = setTimeout(() => { state.q = e.target.value.trim(); renderGrid(); }, 120); });
-  $('[data-store-sort]').addEventListener('change', e => { state.sort = e.target.value; renderGrid(); });
+  $('[data-store-q]')?.addEventListener('input', e => { clearTimeout(qTimer); qTimer = setTimeout(() => { state.q = e.target.value.trim(); renderGrid(); }, 120); });
+  $('[data-store-sort]')?.addEventListener('change', e => { state.sort = e.target.value; renderGrid(); });
   const kindSel = $('[data-store-kind]');
   if (kindSel) kindSel.addEventListener('change', e => { state.kind = e.target.value; renderGrid(); });
-  $('[data-store-nocard]').addEventListener('change', e => { state.noCard = e.target.checked; renderGrid(); });
-  $('[data-more]').addEventListener('click', () => { state.limit += PAGE; renderGrid(true); });
+  $('[data-store-nocard]')?.addEventListener('change', e => { state.noCard = e.target.checked; renderGrid(); });
+  $('[data-more]')?.addEventListener('click', () => { state.limit += PAGE; renderGrid(true); });
 
   document.addEventListener('keydown', e => {
     const sheetOpen = !$('[data-sheet]').hidden, bagOpen = !$('[data-drawer]').hidden;

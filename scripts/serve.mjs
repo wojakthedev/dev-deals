@@ -32,6 +32,7 @@ createServer(async (req, res) => {
   let p = normalize(decodeURIComponent(url.pathname)).replace(/^([/\\])+/, '');
   let file = join(dir, p);
   if (!file.startsWith(dir)) { res.writeHead(403); res.end(); return; }
+  if (!extname(file)) { try { await stat(file); } catch { file += '.html'; } }
   try {
     const s = await stat(file);
     if (s.isDirectory()) file = join(file, 'index.html');

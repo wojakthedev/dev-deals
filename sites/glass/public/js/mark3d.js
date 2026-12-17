@@ -1,30 +1,25 @@
-// Builds the DevDeals "percent tag" mark as a THREE.Shape (y-up, centered, ~2.3 units wide)
-// using the same geometry as brand/devdeals-mark.svg.
+// Builds the DevDeals mark as a THREE.Shape (y-up, centered): a soft 12-lobe deal badge
+// with a % cut out, using the same geometry as brand/devdeals-mark.svg.
 export function makeMarkShape(THREE) {
-  const S = 1 / 23;
-  const X = x => (x - 29.75) * S;
+  const S = 1 / 25;
+  const X = x => (x - 32) * S;
   const Y = y => (32 - y) * S;
-  const deg = d => (d * Math.PI) / 180;
 
   const outer = new THREE.Shape();
-  outer.moveTo(X(21), Y(9));
-  outer.lineTo(X(33), Y(9));
-  outer.absarc(X(33), Y(32), 23 * S, Math.PI / 2, -Math.PI / 2, true);
-  outer.lineTo(X(21), Y(55));
-  outer.absarc(X(21), Y(52.5), 2.5 * S, -Math.PI / 2, deg(-143.8), true);
-  outer.lineTo(X(3.9825), Y(33.4763));
-  outer.absarc(X(6), Y(32), 2.5 * S, deg(216.2), deg(143.8), true);
-  outer.lineTo(X(18.9825), Y(10.0237));
-  outer.absarc(X(21), Y(11.5), 2.5 * S, deg(143.8), Math.PI / 2, true);
+  const STEPS = 360;
+  for (let i = 0; i <= STEPS; i++) {
+    const t = (i / STEPS) * Math.PI * 2;
+    const r = 26.2 + 1.5 * Math.cos(12 * t);
+    const x = X(32 + r * Math.sin(t)), y = Y(32 - r * Math.cos(t));
+    if (i === 0) outer.moveTo(x, y); else outer.lineTo(x, y);
+  }
 
-  const hole = new THREE.Path();
-  hole.absarc(X(19), Y(32), 4.4 * S, 0, Math.PI * 2, false);
+  const circle = (cx, cy, rr) => { const p = new THREE.Path(); p.absarc(X(cx), Y(cy), rr * S, 0, Math.PI * 2, false); return p; };
+  const hole = circle(23.5, 23.5, 4.8);
+  const dot = circle(40.5, 40.5, 4.8);
 
-  const dot = new THREE.Path();
-  dot.absarc(X(45), Y(40), 3.6 * S, 0, Math.PI * 2, false);
-
-  // slash capsule from P1 (30.5,43) to P2 (41.5,21), radius 2.6
-  const p1 = [X(30.5), Y(43)], p2 = [X(41.5), Y(21)], r = 2.6 * S;
+  // slash capsule from P1 (23,41) to P2 (41,23), radius 2.7
+  const p1 = [X(23), Y(41)], p2 = [X(41), Y(23)], r = 2.7 * S;
   const ux = p2[0] - p1[0], uy = p2[1] - p1[1];
   const len = Math.hypot(ux, uy);
   const nx = -uy / len, ny = ux / len;
@@ -45,7 +40,7 @@ export function makeMarkShape(THREE) {
     while (out.length > 2 && out[0].distanceTo(out[out.length - 1]) < 1e-3) out.pop();
     return new Ctor(out);
   };
-  const shape = clean(outer, THREE.Shape, 24);
+  const shape = clean(outer, THREE.Shape, 1);
   shape.holes.push(clean(hole, THREE.Path, 96), clean(slash, THREE.Path, 32), clean(dot, THREE.Path, 96));
   return shape;
 }

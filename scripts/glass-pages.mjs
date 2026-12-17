@@ -1,8 +1,10 @@
 // Generates the Glass edition's standalone pages (/store/ and one per category,
 // e.g. /students/) from sites/glass/public/index.html, so nav, footer, bag and
 // detail sheet stay identical to the home page. Called by build.mjs for glass.
-import { readFile, writeFile, mkdir } from 'node:fs/promises';
+import { readFile, writeFile, mkdir, readdir, rm } from 'node:fs/promises';
 import path from 'node:path';
+
+const SITE = 'https://devdeals.site';
 
 export async function buildGlassPages(root, data) {
   const pub = path.join(root, 'sites/glass/public');
@@ -92,9 +94,23 @@ export async function buildGlassPages(root, data) {
 <meta property="og:type" content="website">
 <meta property="og:title" content="${esc(xTitle)}">
 <meta property="og:description" content="${esc(xDesc)}">
-<meta name="twitter:card" content="summary">
-<link rel="canonical" href="https://devdeals.pages.dev/${slug}/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@wojakthedev">
+<meta property="og:site_name" content="DevDeals">
+<meta property="og:locale" content="en_US">
+<meta property="og:image" content="https://devdeals.site/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="DevDeals: free AI credits, open models and dev perks in one store">
+<meta name="twitter:image" content="https://devdeals.site/og-image.png">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<link rel="canonical" href="${SITE}/${slug}/">
+<meta property="og:url" content="${SITE}/${slug}/">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon-96.png" type="image/png" sizes="96x96">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&family=Inter+Tight:wght@400;500;600;700;800&display=swap">
@@ -103,6 +119,7 @@ export async function buildGlassPages(root, data) {
 <script src="/data/deals.js" defer></script>
 <script src="/js/core.js" defer></script>
 <script src="/js/app.js" defer></script>
+<script src="/js/gate.js" defer></script>
 </head>
 <body class="is-explore" data-page-cat="all" data-explore data-xp-cat="${c ? c.id : 'all'}">
 <a class="skip" href="#store">Skip to the deals</a>
@@ -160,5 +177,173 @@ ${footless}</body>
     await mkdir(path.join(pub, slug), { recursive: true });
     await writeFile(path.join(pub, slug, 'index.html'), xpPage(slug, t, dsc, slug, c));
   }
-  return pages.length + catPages.length;
+
+  /* ---------- one static page per deal: devdeals.site/<slug> ---------- */
+  // Cloudflare Pages serves /<slug>.html at /<slug>, so the URL stays clean.
+  for (const f of await readdir(pub)) {
+    if (f.endsWith('.html') && f !== 'index.html' && f !== '404.html') await rm(path.join(pub, f));
+  }
+  const hex = c => (/^#[0-9a-f]{3,8}$/i.test(c || '') ? c : '#8B7CF6');
+  const vars = d => `--c1:${hex(d.color)};--c2:${hex(d.color2 || d.color)}`;
+  const catOf = id => data.cats.find(c => c.id === id) || { label: '', slug: 'store' };
+  const hostOf = u => { try { return new URL(u).hostname.replace(/^www\./, ''); } catch { return ''; } };
+  const safe = u => (/^https?:\/\//i.test(u || '') ? u : '#');
+  const fmt = iso => { const t = Date.parse(iso); return isFinite(t) ? new Date(t).toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric', timeZone: 'UTC' }) : ''; };
+  const icon = (d, size, cls = 'dd-ico') => {
+    const p = d.icon && data.icons && data.icons[d.icon];
+    if (p) return `<svg class="${cls}" viewBox="0 0 24 24" width="${size}" height="${size}" aria-hidden="true" focusable="false"><path fill="currentColor" d="${p}"/></svg>`;
+    if (d.logo) return `<img class="${cls} dd-logo" src="${esc(d.logo)}" width="${size}" height="${size}" alt="" decoding="async">`;
+    return `<span class="${cls} dd-mono" aria-hidden="true">${esc(d.mono || d.brand.slice(0, 2))}</span>`;
+  };
+  const OUT = '<svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg>';
+  const PLUS = '<svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg>';
+  const byCat = {};
+  for (const d of data.deals) (byCat[d.cat] ||= []).push(d);
+  const rank = d => (d.hot ? 2 : 0) + (d.premium ? 3 : 0) + Math.min(d.usd || 0, 100000) / 100000;
+  for (const k in byCat) byCat[k].sort((a, b) => rank(b) - rank(a));
+
+  const dealPage = d => {
+    const c = catOf(d.cat);
+    const kind = (data.kinds && data.kinds[d.kind]) || '';
+    const value = [d.value, d.valueNote].filter(Boolean).join(' ');
+    const title = `${d.name}: ${value} · DevDeals`;
+    const desc = `${d.pitch} ${d.card === false ? 'No card needed. ' : ''}How to claim it, the catch, and the official link. Checked ${fmt(data.updated)}.`;
+    const url = `${SITE}/${d.slug}`;
+    const tags = [kind && `<span class="tag">${esc(kind)}</span>`,
+      d.card === false ? '<span class="tag ok">No card needed</span>' : d.card === true ? '<span class="tag">Card required</span>' : '<span class="tag">Card: check the provider</span>',
+      d.expires && `<span class="tag">Ends ${esc(fmt(d.expires))}</span>`,
+      d.isNew && '<span class="tag new">New this week</span>'].filter(Boolean).join('');
+    const related = (byCat[d.cat] || []).filter(x => x.id !== d.id).slice(0, 8);
+    const ld = {
+      '@context': 'https://schema.org',
+      '@type': 'BreadcrumbList',
+      itemListElement: [
+        { '@type': 'ListItem', position: 1, name: 'DevDeals', item: SITE + '/' },
+        { '@type': 'ListItem', position: 2, name: c.label, item: `${SITE}/${c.slug}/` },
+        { '@type': 'ListItem', position: 3, name: d.name, item: url }
+      ]
+    };
+    return `<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>${esc(title)}</title>
+<meta name="description" content="${esc(desc)}">
+<meta name="theme-color" content="#F2F1EE">
+<meta property="og:type" content="article">
+<meta property="og:title" content="${esc(title)}">
+<meta property="og:description" content="${esc(d.pitch)}">
+<meta property="og:url" content="${url}">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@wojakthedev">
+<meta property="og:site_name" content="DevDeals">
+<meta property="og:locale" content="en_US">
+<meta property="og:image" content="https://devdeals.site/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="DevDeals: free AI credits, open models and dev perks in one store">
+<meta name="twitter:image" content="https://devdeals.site/og-image.png">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<link rel="canonical" href="${url}">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon-96.png" type="image/png" sizes="96x96">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&family=Inter+Tight:wght@400;500;600;700;800&display=swap">
+<link rel="stylesheet" href="/css/glass.css">
+<script type="application/ld+json">${JSON.stringify(ld).replace(/</g, '\\u003c')}</script>
+<script>window.DD_SITE = 'glass';</script>
+<script src="/data/deals.js" defer></script>
+<script src="/js/core.js" defer></script>
+<script src="/js/app.js" defer></script>
+<script src="/js/gate.js" defer></script>
+</head>
+<body class="is-deal" data-deal-page="${esc(d.id)}">
+<a class="skip" href="#deal">Skip to the deal</a>
+
+${bg}
+${header}
+<main class="dp" id="deal">
+  <nav class="xp-crumbs dp-crumbs" aria-label="Breadcrumb"><a href="/">DevDeals</a><span aria-hidden="true">/</span><a href="/${c.slug}/">${esc(c.label)}</a><span aria-hidden="true">/</span><b>${esc(d.brand)}</b></nav>
+  <article class="sheet-panel dp-panel" style="${vars(d)}">
+    <div class="sh-hero">
+      <span class="sh-icon">${icon(d, 74)}</span>
+      ${(d.perks || []).slice(0, 3).map((p, i) => `<span class="sh-pill p${i + 1}">${esc(p)}</span>`).join('')}
+    </div>
+    <div class="sh-body">
+      <p class="sh-meta">${esc(d.brand)} · ${esc(c.label)}</p>
+      <h1>${esc(d.name)}</h1>
+      <div class="sh-price"><b>${esc(d.value)}</b><span>${esc(d.valueNote || '')}</span></div>
+      <p class="sh-pitch">${esc(d.pitch)}</p>
+      <div class="sh-tags">${tags}</div>
+      <p class="sh-details">${esc(d.details)}</p>
+      ${(d.perks || []).length ? `<h2 class="dp-h">What you get</h2><ul class="dp-perks">${d.perks.map(p => `<li>${esc(p)}</li>`).join('')}</ul>` : ''}
+      <h2 class="dp-h">How to claim</h2>
+      <ol class="sh-steps">${(d.steps || []).map(x => `<li>${esc(x)}</li>`).join('')}</ol>
+      ${d.code ? `<div class="sh-code"><span>Code</span><code>${esc(d.code)}</code><button type="button" class="btn btn-glass btn-sm" data-action="copy-code" data-code="${esc(d.code)}">Copy</button></div>` : ''}
+      <p class="sh-src">${d.src ? `Source: <a href="${esc(safe(d.srcUrl || d.url))}" target="_blank" rel="noopener">${esc(d.src)}</a> · ` : ''}checked ${esc(fmt(data.updated))}</p>
+      <div class="sh-actions">
+        <button type="button" class="btn btn-dark" data-action="grab" data-id="${esc(d.id)}" aria-pressed="false" data-on="In your bag" data-off="Add to bag" aria-label="Grab ${esc(d.name)}">${PLUS}<span>Add to bag</span></button>
+        <a class="btn btn-glass" href="${esc(safe(d.url))}" target="_blank" rel="noopener" data-action="claim-link" data-id="${esc(d.id)}">Claim on ${esc(hostOf(d.url))}${OUT}</a>
+      </div>
+    </div>
+  </article>
+${related.length ? `  <section class="dp-more" aria-labelledby="dp-more-h">
+    <header class="dp-more-head"><h2 id="dp-more-h">More <em>${esc(c.label)}</em></h2><a class="btn btn-glass btn-sm" href="/${c.slug}/">See all ${(byCat[d.cat] || []).length}</a></header>
+    <ul class="dp-rel">${related.map(x => `
+      <li><a href="/${x.slug}" style="${vars(x)}"><span class="dp-rel-ico">${icon(x, 22)}</span><span class="dp-rel-t"><b>${esc(x.name)}</b><small>${esc(x.brand)}</small></span><span class="dp-rel-v">${esc(x.value)}</span></a></li>`).join('')}
+    </ul>
+  </section>` : ''}
+</main>
+${tail}</body>
+</html>
+`;
+  };
+  let dealCount = 0;
+  for (const d of data.deals) {
+    await writeFile(path.join(pub, d.slug + '.html'), dealPage(d));
+    dealCount++;
+  }
+
+  // sitemap.xml for every page on devdeals.site
+  const today = data.updated;
+  const urls = ['/', '/explore/', '/store/', ...catPages.map(p => `/${p[0]}/`), ...data.deals.map(d => '/' + d.slug)];
+  await writeFile(path.join(pub, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+${urls.map(u => `  <url><loc>${SITE}${u}</loc><lastmod>${today}</lastmod></url>`).join('\n')}
+</urlset>
+`);
+
+  // llms.txt (llmstxt.org) + llms-full.txt: plain-markdown map of the site for AI assistants
+  const line = d => `- [${d.name}](${SITE}/${d.slug}): ${[d.value, d.valueNote].filter(Boolean).join(' ')}. ${String(d.pitch || '').replace(/\s+/g, ' ').trim()}`;
+  const inCat = id => data.deals.filter(d => d.cat === id);
+  const hot = arr => [...arr].sort((a, b) => (b.hot ? 1 : 0) - (a.hot ? 1 : 0) || (b.usd || 0) - (a.usd || 0));
+  const intro = `# DevDeals
+
+> DevDeals (${SITE}) is a free, curated store of ${data.deals.length.toLocaleString('en-US')} developer deals: free AI API tiers and credit grants, open-weight models, free GPU and cloud credits, free hosting and databases, free servers, dev tools, student offers and startup programs. Every deal has its own page with the value, what you get, how to claim it and a link to the official provider. Last checked ${data.updated}.
+
+Each deal page lives at ${SITE}/<deal-slug> and links only to the provider's official site. Prices and limits change; confirm on the provider's page before relying on a figure.
+
+## Main pages
+
+- [Home](${SITE}/): featured and premium deals
+- [Store](${SITE}/store/): every deal, filterable and sortable
+- [Explore](${SITE}/explore/): browse all deals by category
+- [Sitemap](${SITE}/sitemap.xml): every URL on the site
+- [Full deal list for LLMs](${SITE}/llms-full.txt): every deal as one markdown line
+
+## Categories
+
+${data.cats.map(c => `- [${c.label}](${SITE}/${c.slug}/): ${c.blurb || ''} (${inCat(c.id).length} deals)`).join('\n')}
+`;
+  const top = data.cats.map(c => { const a = hot(inCat(c.id)).slice(0, 12); return a.length ? `## Top ${c.label}\n\n${a.map(line).join('\n')}` : ''; }).filter(Boolean).join('\n\n');
+  await writeFile(path.join(pub, 'llms.txt'), `${intro}\n${top}\n\n## Optional\n\n- [X / Twitter](https://x.com/wojakthedev): new deal announcements\n- [Telegram](https://t.me/WojakDevAI): deal alerts\n`);
+  const full = data.cats.map(c => { const a = hot(inCat(c.id)); return a.length ? `## ${c.label} (${a.length})\n\n${a.map(line).join('\n')}` : ''; }).filter(Boolean).join('\n\n');
+  await writeFile(path.join(pub, 'llms-full.txt'), `${intro}\n${full}\n`);
+
+  return pages.length + catPages.length + dealCount;
 }
