@@ -1,0 +1,3015 @@
+{
+  "updated": "2026-12-10",
+  "cats": [
+    {
+      "id": "ai-api",
+      "label": "AI APIs",
+      "short": "APIs",
+      "blurb": "Free tiers, signup grants and recurring credits for LLM and AI APIs."
+    },
+    {
+      "id": "open",
+      "label": "Free Models",
+      "short": "Models",
+      "blurb": "Open-weight models you can download, fine-tune and ship."
+    },
+    {
+      "id": "coding",
+      "label": "AI Coding",
+      "short": "Coding",
+      "blurb": "Coding agents, IDEs and review bots with real free plans."
+    },
+    {
+      "id": "cloud",
+      "label": "Cloud & GPU",
+      "short": "Compute",
+      "blurb": "Cloud credits and free GPU hours."
+    },
+    {
+      "id": "stack",
+      "label": "Hosting & DB",
+      "short": "Stack",
+      "blurb": "Free tiers to host, store and ship your app."
+    },
+    {
+      "id": "student",
+      "label": "Students",
+      "short": "Students",
+      "blurb": "Free stuff for verified students and educators."
+    },
+    {
+      "id": "startup",
+      "label": "Startup Credits",
+      "short": "Startups",
+      "blurb": "Big credit programs for founders."
+    },
+    {
+      "id": "perk",
+      "label": "Codes & Perks",
+      "short": "Perks",
+      "blurb": "Promo codes, referrals and limited-time perks."
+    }
+  ],
+  "kinds": {
+    "free": "Free tier",
+    "credits": "Credits",
+    "trial": "Trial",
+    "open": "Open weights",
+    "program": "Program",
+    "discount": "Discount"
+  },
+  "deals": [
+    {
+      "id": "gemini-api",
+      "name": "Gemini API free tier",
+      "brand": "Google AI Studio",
+      "cat": "ai-api",
+      "kind": "free",
+      "value": "FREE",
+      "valueNote": "Flash models",
+      "usd": 0,
+      "pitch": "Gemini Flash-class models on a free API key. No card.",
+      "details": "Google AI Studio still runs a free tier. Pro-class models left it on April 1, 2026, but the Flash and Flash-Lite family, Gemma 4, embeddings, Flash TTS and Live models stay free within rate limits. One tracker reports tighter per-model limits arriving mid-December, so check the limits page.",
+      "perks": [
+        "Gemini 4 Hydrogen + 3.x Flash",
+        "Gemma 4 and embeddings",
+        "No credit card"
+      ],
+      "steps": [
+        "Sign in at aistudio.google.com",
+        "Click Get API key",
+        "Call Flash models inside the free rate limits"
+      ],
+      "url": "https://aistudio.google.com",
+      "code": null,
+      "card": false,
+      "expires": null,
+      "src": "pricepertoken.com",
+      "srcUrl": "https://pricepertoken.com/free-ai-api",
+      "hot": true,
+      "isNew": false,
+      "tags": [
+        "no-card",
+        "llm"
+      ],
+      "color": "#4C8DF6",
+      "color2": "#B07CF7",
+      "icon": "googlegemini",
+      "mono": "G",
+      "added": "2026-12-10"
+    },
+    {
+      "id": "groq",
+      "name": "GroqCloud free plan",
+      "brand": "Groq",
+      "cat": "ai-api",
+      "kind": "free",
+      "value": "FREE",
+      "valueNote": "rate-limited",
+      "usd": 0,
+      "pitch": "Very fast inference for gpt-oss and Qwen, free within rate limits.",
+      "details": "Groq gives free API access with no credits to burn, only per-model rate limits. Free models reported this month: gpt-oss-120b, gpt-oss-20b, a Qwen3.8 chat model and Whisper. Adding a card unlocks the Developer tier with roughly 10x limits and a 25% discount.",
+      "perks": [
+        "gpt-oss-120b & 20b",
+        "Qwen3.8-27B + Whisper",
+        "No card to start"
+      ],
+      "steps": [
+        "Create an account at console.groq.com",
+        "Generate an API key",
+        "Use the OpenAI-compatible endpoint"
+      ],
+      "url": "https://console.groq.com",
+      "code": null,
+      "card": false,
+      "expires": null,
+      "src": "awesome-free-ai-coding",
+      "srcUrl": "https://github.com/mvalentsev/awesome-free-ai-coding",
+      "hot": true,
+      "isNew": false,
+      "tags": [
+        "no-card",
+        "llm",
+        "fast"
+      ],
+      "color": "#F55036",
+      "color2": "#FF9A70",
+      "icon": "groq",
+      "mono": "Gq",
+      "added": "2026-12-10"
+    },
+    {
+      "id": "openrouter-free",
+      "name": "OpenRouter $0 models",
+      "brand": "OpenRouter",
+      "cat": "ai-api",
+      "kind": "free",
+      "value": "FREE",
+      "valueNote": "13 models",
+      "usd": 0,
+      "pitch": "One key, a rotating shelf of :free models including Nemotron 3 Ultra.",
+      "details": "OpenRouter lists 13 models at $0 per token, including Gemma 4 31B and NVIDIA Nemotron 3 Ultra 550B. Daily request limits are higher once you have ever bought credits.",
+      "perks": [
+        "Gemma 4 31B",
+        "Nemotron 3 Ultra 550B",
+        "One OpenAI-compatible key"
+      ],
+      "steps": [
+        "Sign up at openrouter.ai",
+        "Filter models by price = 0",
+        "Call any model ending in :free"
+      ],
+      "url": "https://openrouter.ai/models?max_price=0",
+      "code": null,
+      "card": false,
+      "expires": null,
+      "src": "pricepertoken.com",
+      "srcUrl": "https://pricepertoken.com/free-ai-api",
+      "hot": true,
+      "isNew": false,
+      "tags": [
+        "no-card",
+        "llm",
+        "router"
+      ],
+      "color": "#6366F1",
+      "color2": "#A5B4FC",
+      "icon": "openrouter",
+      "mono": "OR",
+      "added": "2026-12-10"
+    },
+    {
+      "id": "nvidia-nim",
+      "name": "NVIDIA NIM free endpoints",
+      "brand": "NVIDIA",
+      "cat": "ai-api",
+      "kind": "free",
+      "value": "FREE",
+      "valueNote": "16+ models",
+      "usd": 0,
+      "pitch": "Free hosted endpoints for Nemotron, GLM and MiniMax via the Developer Program.",
+      "details": "build.nvidia.com marks a set of models as Free Endpoint for anyone with a free NVIDIA Developer Program key: MiniMax M3.1 Flash, GLM-5.3 Flash, Nemotron 3.5 Super VL, Nemotron 3 Ultra and about a dozen more.",
+      "perks": [
+        "Nemotron 3 Ultra",
+        "GLM-5.3 Flash",
+        "OpenAI-compatible"
+      ],
+      "steps": [
+        "Join the NVIDIA Developer Program",
+        "Open build.nvidia.com and pick a Free Endpoint model",
+        "Generate a key and call it"
+      ],
+      "url": "https://build.nvidia.com",
+      "code": null,
+      "card": false,
+      "expires": null,
+      "src": "awesome-free-ai-coding",
+      "srcUrl": "https://github.com/mvalentsev/awesome-free-ai-coding",
+      "hot": false,
+      "isNew": false,
+      "tags": [
+        "no-card",
+        "llm"
+      ],
+      "color": "#76B900",
+      "color2": "#C8F542",
+      "icon": "nvidia",
+      "mono": "NV",
+      "added": "2026-12-10"
+    },
+    {
+      "id": "workers-ai",
+      "name": "Workers AI daily allowance",
+      "brand": "Cloudflare",
+      "cat": "ai-api",
+      "kind": "free",
+      "value": "10K",
+      "valueNote": "neurons / day",
+      "usd": 0,
+      "pitch": "10,000 neurons a day of edge inference on the Workers Free plan.",
+      "details": "Every Cloudflare account gets a daily Workers AI allocation on the free plan with an OpenAI-compatible endpoint. A card is only needed to go past the daily allowance.",
+      "perks": [
+        "Runs at the edge",
+        "OpenAI-compatible",
+        "Resets daily"
+      ],
+      "steps": [
+        "Create a free Cloudflare account",
+        "Open Workers AI in the dashboard",
+        "Call models from a Worker or the REST API"
+      ],
+      "url": "https://developers.cloudflare.com/workers-ai/",
+      "code": null,
+      "card": false,
+      "expires": null,
+      "src": "pricepertoken.com",
+      "srcUrl": "https://pricepertoken.com/free-ai-api",
+      "hot": false,
+      "isNew": false,
+      "tags": [
+        "no-card",
+        "edge"
+      ],
+      "color": "#F38020",
+      "color2": "#FBC46B",
+      "icon": "cloudflare",
+      "mono": "CF",
+      "added": "2026-12-10"
+    },
+    {
+      "id": "deepseek-grant",
+      "name": "DeepSeek 5M token grant",
+      "brand": "DeepSeek",
+      "cat": "ai-api",
+      "kind": "credits",
+      "value": "5M",
+      "valueNote": "tokens",
+      "usd": 0,
+      "pitch": "Five million free tokens on signup, no card until you use them up.",
+      "details": "New DeepSeek platform accounts get a 5M-token grant. You only need to top up once it runs out.",
+      "perks": [
+        "5,000,000 tokens",
+        "No card at signup",
+        "V4-series models"
+      ],
+      "steps": [
+        "Sign up at platform.deepseek.com",
+        "Create an API key",
+        "Spend the grant before topping up"
+      ],
+      "url": "https://platform.deepseek.com",
+      "code": null,
+      "card": false,
+      "expires": null,
+      "src": "pricepertoken.com",
+      "srcUrl": "https://pricepertoken.com/free-ai-api",
+      "hot": false,
+      "isNew": false,
+      "tags": [
+        "no-card",
+        "llm"
+      ],
+      "color": "#4D6BFE",
+      "color2": "#9DB0FF",
+      "icon": "deepseek",
+      "mono": "DS",
+      "added": "2026-12-10"
+    },
+    {
+      "id": "openai-pro-credits",
+      "name": "ChatGPT Pro API credits",
+      "brand": "OpenAI",
+      "cat": "ai-api",
+      "kind": "credits",
+      "value": "$500",
+      "valueNote": "per month, up to",
+      "usd": 500,
+      "pitch": "Pro and Business subscribers can claim monthly API credits from billing.",
+      "details": "OpenAI Developers announced on December 2 that eligible ChatGPT Pro subscribers and Business workspace owners can claim free API credits under Settings, Billing. Posts on X report the credit matches the plan price, up to $500 a month, and that it does not cover Codex usage.",
+      "perks": [
+        "Monthly, recurring",
+        "Works with normal API calls",
+        "Not for Codex"
+      ],
+      "steps": [
+        "Have an eligible ChatGPT Pro or Business plan",
+        "Open platform.openai.com Settings, Billing",
+        "Claim the credits for your org"
+      ],
+      "url": "https://platform.openai.com/settings/organization/billing",
+      "code": null,
+      "card": true,
+      "expires": null,
+      "src": "X / @OpenAIDevs",
+      "srcUrl": "https://x.com/OpenAIDevs",
+      "hot": true,
+      "isNew": true,
+      "tags": [
+        "subscribers",
+        "llm"
+      ],
+      "color": "#0FA47F",
+      "color2": "#8BE7CB",
+      "icon": "openai",
+      "mono": "AI",
+      "added": "2026-12-02"
+    },
+    {
+      "id": "openai-data-sharing",
+      "name": "Complimentary daily tokens",
+      "brand": "OpenAI",
+      "cat": "ai-api",
+      "kind": "free",
+      "value": "10M",
+      "valueNote": "tokens / day, up to",
+      "usd": 0,
+      "pitch": "Opt into data sharing and get up to 1M–10M free tokens a day.",
+      "details": "OpenAI no longer gives automatic signup credits, but organizations in good standing that opt into sharing API traffic for training get a daily complimentary token allowance (1M to 10M depending on the model group and tier). Keep it off for sensitive data.",
+      "perks": [
+        "Daily allowance",
+        "Big model coverage",
+        "Trade-off: traffic is used for training"
+      ],
+      "steps": [
+        "Open platform.openai.com organization settings",
+        "Turn on data sharing",
+        "Use eligible models within the daily cap"
+      ],
+      "url": "https://platform.openai.com/settings",
+      "code": null,
+      "card": true,
+      "expires": null,
+      "src": "pricepertoken.com",
+      "srcUrl": "https://pricepertoken.com/free-ai-api",
+      "hot": false,
+      "isNew": false,
+      "tags": [
+        "data-sharing",
+        "llm"
+      ],
+      "color": "#111827",
+      "color2": "#10A37F",
+      "icon": "openai",
+      "mono": "AI",
+      "added": "2026-12-10"
+    },
+    {
+      "id": "xai-credits",
+      "name": "Grok API credits",
+      "brand": "xAI",
+      "cat": "ai-api",
+      "kind": "credits",
+      "value": "$175",
+      "valueNote": "$25 + $150/mo",
+      "usd": 175,
+      "pitch": "$25 signup credit plus $150 a month if your team opts into data sharing.",
+      "details": "New xAI API accounts get a one-time $25 promotional credit that expires after 30 days. Teams that have spent at least $5 can opt into data sharing for $150 of credits every month in eligible countries. Once opted in, you cannot opt out.",
+      "perks": [
+        "$25 on signup",
+        "$150 monthly with data sharing",
+        "Grok 4.x models"
+      ],
+      "steps": [
+        "Create an account at console.x.ai",
+        "Use the $25 within 30 days",
+        "Admins: Billing, Credits, opt into data sharing"
+      ],
+      "url": "https://console.x.ai",
+      "code": null,
+      "card": false,
+      "expires": null,
+      "src": "getaiperks.com",
+      "srcUrl": "https://www.getaiperks.com/en/blogs/22-xai-grok-free-credits",
+      "hot": false,
+      "isNew": false,
+      "tags": [
+        "data-sharing",
+        "llm"
+      ],
+      "color": "#0B0B0B",
+      "color2": "#7A7A7A",
+      "icon": "x",
+      "mono": "xAI",
+      "added": "2026-12-10"
+    },
+    {
+      "id": "zai-flash",
+      "name": "GLM Flash models",
+      "brand": "Z.ai",
+      "cat": "ai-api",
+      "kind": "free",
+      "value": "FREE",
+      "valueNote": "incl. vision",
+      "usd": 0,
+      "pitch": "Zhipu's GLM Flash family is free on the API, vision included.",
+      "details": "Z.ai prices GLM-4.5-Flash, GLM-4.6V-Flash and GLM-4.7-Flash at zero. Good for agents that need cheap tool calls and image understanding.",
+      "perks": [
+        "GLM-4.7-Flash",
+        "GLM-4.6V-Flash vision",
+        "No card"
+      ],
+      "steps": [
+        "Sign up at z.ai",
+        "Create an API key",
+        "Pick a -flash model"
+      ],
+      "url": "https://z.ai",
+      "code": null,
+      "card": false,
+      "expires": null,
+      "src": "awesome-free-ai-coding",
+      "srcUrl": "https://github.com/mvalentsev/awesome-free-ai-coding",
+      "hot": false,
+      "isNew": false,
+      "tags": [
+        "no-card",
+        "vision"
+      ],
+      "color": "#2D2D7A",
+      "color2": "#7C8CFF",
+      "icon": "zhipu",
+      "mono": "Z",
+      "added": "2026-12-10"
+    },
+    {
+      "id": "alibaba-model-studio",
+      "name": "Model Studio token grants",
+      "brand": "Alibaba Cloud",
+      "cat": "ai-api",
+      "kind": "credits",
+      "value": "1M",
+      "valueNote": "tokens / model",
+      "usd": 0,
+      "pitch": "About 1M free tokens per model for 90 days across 28 models.",
+      "details": "Alibaba Cloud Model Studio (Singapore region) grants a free quota per model, typically 1M tokens for 90 days, across Qwen3.8-Flash, DeepSeek V4 and V4.1 Flash, GLM-5.x and more.",
+      "perks": [
+        "Qwen3.8-Flash",
+        "DeepSeek V4.1 Flash",
+        "28 models"
+      ],
+      "steps": [
+        "Create an Alibaba Cloud international account",
+        "Activate Model Studio in Singapore",
+        "Grab an API key and use the per-model quota"
+      ],
+      "url": "https://www.alibabacloud.com/en/product/modelstudio",
+      "code": null,
+      "card": false,
+      "expires": null,
+      "src": "awesome-free-ai-coding",
+      "srcUrl": "https://github.com/mvalentsev/awesome-free-ai-coding",
+      "hot": false,
+      "isNew": false,
+      "tags": [
+        "llm",
+        "qwen"
+      ],
+      "color": "#FF6A00",
+      "color2": "#FFC08A",
+      "icon": "alibabacloud",
+      "mono": "Ali",
+      "added": "2026-12-10"
+    },
+    {
+      "id": "cohere-trial",
+      "name": "Cohere trial key",
+      "brand": "Cohere",
+      "cat": "ai-api",
+      "kind": "free",
+      "value": "1K",
+      "valueNote": "calls / month",
+      "usd": 0,
+      "pitch": "A trial key that never expires: 1,000 calls a month across endpoints.",
+      "details": "Cohere trial keys are free forever for prototyping, capped at 1,000 API calls a month shared across chat, embed and rerank. Command A and Command A Plus are included.",
+      "perks": [
+        "Command A Plus",
+        "Embed + Rerank",
+        "Never expires"
+      ],
+      "steps": [
+        "Sign up at dashboard.cohere.com",
+        "Copy your trial key",
+        "Prototype; upgrade for production"
+      ],
+      "url": "https://dashboard.cohere.com",
+      "code": null,
+      "card": false,
+      "expires": null,
+      "src": "pricepertoken.com",
+      "srcUrl": "https://pricepertoken.com/free-ai-api",
+      "hot": false,
+      "isNew": false,
+      "tags": [
+        "no-card",
+        "rag"
+      ],
+      "color": "#39594D",
+      "color2": "#FF8A6B",
+      "icon": "cohere",
+      "mono": "Co",
+      "added": "2026-12-10"
+    },
+    {
+      "id": "ovh-ai-endpoints",
+      "name": "AI Endpoints, keyless",
+      "brand": "OVHcloud",
+      "cat": "ai-api",
+      "kind": "free",
+      "value": "FREE",
+      "valueNote": "no signup",
+      "usd": 0,
+      "pitch": "Anonymous, OpenAI-compatible access to gpt-oss and Qwen. No account at all.",
+      "details": "OVHcloud AI Endpoints serves a rate-limited anonymous tier: no signup, no key, no card. Models include gpt-oss-120b, Qwen3.6 and Qwen3.8-27B. Handy for demos and CI smoke tests.",
+      "perks": [
+        "Zero signup",
+        "gpt-oss-120b",
+        "EU-hosted"
+      ],
+      "steps": [
+        "Open the AI Endpoints catalog",
+        "Pick a model and copy its endpoint",
+        "Call it without a key (rate-limited)"
+      ],
+      "url": "https://www.ovhcloud.com/en/public-cloud/ai-endpoints/catalog/",
+      "code": null,
+      "card": false,
+      "expires": null,
+      "src": "awesome-free-ai-coding",
+      "srcUrl": "https://github.com/mvalentsev/awesome-free-ai-coding",
+      "hot": false,
+      "isNew": false,
+      "tags": [
+        "no-card",
+        "no-signup"
+      ],
+      "color": "#0050D7",
+      "color2": "#6EC8FF",
+      "icon": "ovh",
+      "mono": "OVH",
+      "added": "2026-12-10"
+    },
+    {
+      "id": "freeinference",
+      "name": "FreeInference",
+      "brand": "Harvard SEAS",
+      "cat": "ai-api",
+      "kind": "free",
+      "value": "FREE",
+      "valueNote": "research project",
+      "usd": 0,
+      "pitch": "Open models free for every account, with OpenAI- and Anthropic-shaped endpoints.",
+      "details": "A Harvard SEAS research service that serves open models free to every registered account: GLM-5.3 Flash, DeepSeek V4 Flash, Qwen3.6 and more, on both OpenAI-style and Anthropic-style APIs.",
+      "perks": [
+        "Anthropic-style endpoint",
+        "DeepSeek V4 Flash",
+        "No card"
+      ],
+      "steps": [
+        "Register at freeinference.org",
+        "Create a key",
+        "Point your SDK at their base URL"
+      ],
+      "url": "https://freeinference.org",
+      "code": null,
+      "card": false,
+      "expires": null,
+      "src": "awesome-free-ai-coding",
+      "srcUrl": "https://github.com/mvalentsev/awesome-free-ai-coding",
+      "hot": false,
+      "isNew": false,
+      "tags": [
+        "no-card",
+        "research"
+      ],
+      "color": "#A51C30",
+      "color2": "#F28B82",
+      "icon": null,
+      "mono": "FI",
+      "added": "2026-12-10"
+    },
+    {
+      "id": "cerebras-trial",
+      "name": "Cerebras $5 trial",
+      "brand": "Cerebras",
+      "cat": "ai-api",
+      "kind": "trial",
+      "value": "$5",
+      "valueNote": "30 days",
+      "usd": 5,
+      "pitch": "Wafer-scale fast inference, $5 of credit once you add a payment method.",
+      "details": "Cerebras grants a $5, 30-day trial after you add a verified payment method (adding one is free). Fastest tokens per second on the market for many open models.",
+      "perks": [
+        "$5 credit",
+        "Very high tokens/sec",
+        "30-day window"
+      ],
+      "steps": [
+        "Sign up at cloud.cerebras.ai",
+        "Add a payment method",
+        "Credits land automatically"
+      ],
+      "url": "https://cloud.cerebras.ai",
+      "code": null,
+      "card": true,
+      "expires": null,
+      "src": "pricepertoken.com",
+      "srcUrl": "https://pricepertoken.com/free-ai-api",
+      "hot": false,
+      "isNew": false,
+      "tags": [
+        "fast"
+      ],
+      "color": "#F05A28",
+      "color2": "#FFB08F",
+      "icon": null,
+      "mono": "Cb",
+      "added": "2026-12-10"
+    },
+    {
+      "id": "x-api-credits",
+      "name": "X API pay-per-use credits",
+      "brand": "X Developers",
+      "cat": "ai-api",
+      "kind": "credits",
+      "value": "$70",
+      "valueNote": "$20 + up to $50",
+      "usd": 70,
+      "pitch": "$20 after your first purchase, plus a match of your first auto-recharge up to $50.",
+      "details": "X API pay-per-use accounts earn $20 in free credits after saving a first eligible card and completing a first credit purchase, and X matches the first successful auto-recharge up to $50. Free credits expire 3 months after they are granted.",
+      "perks": [
+        "$20 welcome credit",
+        "Up to $50 match",
+        "Expires in 3 months"
+      ],
+      "steps": [
+        "Open the X developer console",
+        "Add a card and buy your first credits",
+        "Turn on auto-recharge for the match"
+      ],
+      "url": "https://docs.x.com/x-api/getting-started/pricing",
+      "code": null,
+      "card": true,
+      "expires": null,
+      "src": "devcommunity.x.com",
+      "srcUrl": "https://devcommunity.x.com/t/introducing-free-credit-incentives-for-x-api-pay-per-use-accounts-updated-10-13-26/277172",
+      "hot": false,
+      "isNew": false,
+      "tags": [
+        "social-data"
+      ],
+      "color": "#000000",
+      "color2": "#1D9BF0",
+      "icon": "x",
+      "mono": "X",
+      "added": "2026-12-10"
+    },
+    {
+      "id": "kimi-k31-pro",
+      "name": "Kimi K3.1 Pro",
+      "brand": "Moonshot AI",
+      "cat": "open",
+      "kind": "open",
+      "value": "#1",
+      "valueNote": "open-weights",
+      "usd": 0,
+      "pitch": "The top-scoring open-weights model right now. Download the weights.",
+      "details": "Moonshot posted the Kimi K3.1 Pro weights to Hugging Face in early November 2026. Artificial Analysis scores it 46.5 on its Intelligence Index, the highest of any open-weights model. Custom Moonshot license rather than MIT, so read it before shipping commercially.",
+      "perks": [
+        "#1 open model (AA index)",
+        "Agentic + coding",
+        "Custom license"
+      ],
+      "steps": [
+        "Open huggingface.co/moonshotai",
+        "Read the license",
+        "Serve with vLLM/SGLang or use a hosted provider"
+      ],
+      "url": "https://huggingface.co/moonshotai",
+      "code": null,
+      "card": false,
+      "expires": null,
+      "src": "BenchLM / Artificial Analysis",
+      "srcUrl": "https://buttondown.com/theaggregate/archive/the-best-open-weights-model-is-now-kimi-k31-pro/",
+      "hot": true,
+      "isNew": false,
+      "tags": [
+        "weights",
+        "frontier"
+      ],
+      "color": "#16162B",
+      "color2": "#7C6CFF",
+      "icon": null,
+      "mono": "K",
+      "added": "2026-11-04"
+    },
+    {
+      "id": "minimax-m4",
+      "name": "MiniMax-M4",
+      "brand": "MiniMax",
+      "cat": "open",
+      "kind": "open",
+      "value": "FREE",
+      "valueNote": "open weights, multimodal",
+      "usd": 0,
+      "pitch": "Open-weight, natively multimodal Mixture-of-Experts. Dropped Dec 3.",
+      "details": "MiniMax released M4 as open weights on December 3: a natively multimodal MoE. It hit 569 points on Hacker News on launch day.",
+      "perks": [
+        "Native multimodal",
+        "Mixture-of-Experts",
+        "Weights on GitHub/HF"
+      ],
+      "steps": [
+        "Open github.com/MiniMax-AI/MiniMax-M4",
+        "Grab weights + inference code",
+        "Try it on a hosted provider first if VRAM is tight"
+      ],
+      "url": "https://github.com/MiniMax-AI/MiniMax-M4",
+      "code": null,
+      "card": false,
+      "expires": null,
+      "src": "Hacker News",
+      "srcUrl": "https://news.ycombinator.com/from?site=github.com/minimax-ai",
+      "hot": true,
+      "isNew": true,
+      "tags": [
+        "weights",
+        "multimodal"
+      ],
+      "color": "#E8455B",
+      "color2": "#FFB0BC",
+      "icon": null,
+      "mono": "M4",
+      "added": "2026-12-03"
+    },
+    {
+      "id": "deepseek-v41-flash",
+      "name": "DeepSeek V4.1 Flash",
+      "brand": "DeepSeek",
+      "cat": "open",
+      "kind": "open",
+      "value": "MIT",
+      "valueNote": "license",
+      "usd": 0,
+      "pitch": "The value pick: strong, fast and MIT-licensed. Refreshed Oct 17.",
+      "details": "DeepSeek V4.1 Flash ships under the MIT license and was refreshed on October 17, 2026. It is also free on several hosts (opencode Zen, FreeInference, AMD token factory).",
+      "perks": [
+        "MIT license",
+        "Free on many hosts",
+        "Great cost/perf"
+      ],
+      "steps": [
+        "Open huggingface.co/deepseek-ai",
+        "Pull V4.1 Flash",
+        "Or use it free in opencode Zen"
+      ],
+      "url": "https://huggingface.co/deepseek-ai",
+      "code": null,
+      "card": false,
+      "expires": null,
+      "src": "PromptsRush / tech-insider",
+      "srcUrl": "https://promptsrush.com/blog/best-open-weight-models",
+      "hot": true,
+      "isNew": false,
+      "tags": [
+        "weights",
+        "mit"
+      ],
+      "color": "#4D6BFE",
+      "color2": "#A5B6FF",
+      "icon": "deepseek",
+      "mono": "DS",
+      "added": "2026-10-17"
+    },
+    {
+      "id": "gemma-4",
+      "name": "Gemma 4",
+      "brand": "Google",
+      "cat": "open",
+      "kind": "open",
+      "value": "Apache",
+      "valueNote": "2.0",
+      "usd": 0,
+      "pitch": "Google's open family under Apache 2.0, the most permissive in this list.",
+      "details": "Gemma 4 (31B, 26B and small edge sizes) is Apache 2.0. It is also free to call on AI Studio and OpenRouter, so you can test before you host.",
+      "perks": [
+        "Apache 2.0",
+        "31B / 26B / edge sizes",
+        "Free hosted too"
+      ],
+      "steps": [
+        "Open ai.google.dev/gemma",
+        "Download from Hugging Face or Kaggle",
+        "Run locally with Ollama or llama.cpp"
+      ],
+      "url": "https://ai.google.dev/gemma",
+      "code": null,
+      "card": false,
+      "expires": null,
+      "src": "tech-insider",
+      "srcUrl": "https://tech-insider.org/glm-5-2-vs-qwen3-8-max-vs-kimi-k3-2026/",
+      "hot": false,
+      "isNew": false,
+      "tags": [
+        "weights",
+        "apache"
+      ],
+      "color": "#1A73E8",
+      "color2": "#8AB4F8",
+      "icon": "google",
+      "mono": "Gm",
+      "added": "2026-12-10"
+    },
+    {
+      "id": "qwen38-27b",
+      "name": "Qwen3.8-27B",
+      "brand": "Qwen",
+      "cat": "open",
+      "kind": "open",
+      "value": "Apache",
+      "valueNote": "2.0",
+      "usd": 0,
+      "pitch": "A 27B workhorse under Apache 2.0, free on Groq and OVH too.",
+      "details": "Qwen3.8-27B is Apache 2.0 licensed. The much larger Qwen3.8 variants use custom, revenue-gated licenses, so check which one you pick.",
+      "perks": [
+        "Apache 2.0",
+        "Fits one big GPU",
+        "Free on Groq/OVH"
+      ],
+      "steps": [
+        "Open huggingface.co/Qwen",
+        "Pick Qwen3.8-27B",
+        "Serve with vLLM or Ollama"
+      ],
+      "url": "https://huggingface.co/Qwen",
+      "code": null,
+      "card": false,
+      "expires": null,
+      "src": "tech-insider",
+      "srcUrl": "https://tech-insider.org/glm-5-2-vs-qwen3-8-max-vs-kimi-k3-2026/",
+      "hot": false,
+      "isNew": false,
+      "tags": [
+        "weights",
+        "apache"
+      ],
+      "color": "#615CED",
+      "color2": "#B8B5FF",
+      "icon": "alibabacloud",
+      "mono": "Qw",
+      "added": "2026-12-10"
+    },
+    {
+      "id": "glm53-flash",
+      "name": "GLM-5.3-Flash",
+      "brand": "Z.ai",
+      "cat": "open",
+      "kind": "open",
+      "value": "MIT",
+      "valueNote": "license",
+      "usd": 0,
+      "pitch": "MIT-licensed Flash variant of GLM-5.3. The flagship is custom-licensed.",
+      "details": "GLM-5.3-Flash is MIT. The full GLM-5.3 flagship uses a custom license. Flash is also free on NVIDIA NIM, AMD's token factory and FreeInference.",
+      "perks": [
+        "MIT license",
+        "Agent-friendly",
+        "Free on NIM"
+      ],
+      "steps": [
+        "Open huggingface.co/zai-org",
+        "Pull GLM-5.3-Flash",
+        "Or call it free on build.nvidia.com"
+      ],
+      "url": "https://huggingface.co/zai-org",
+      "code": null,
+      "card": false,
+      "expires": null,
+      "src": "forkast.news",
+      "srcUrl": "https://forkast.news/chinese-open-weight-frontier-compresses-five-labs-thirty-days-two-licensing-models/",
+      "hot": false,
+      "isNew": false,
+      "tags": [
+        "weights",
+        "mit"
+      ],
+      "color": "#3859FF",
+      "color2": "#9FB0FF",
+      "icon": "zhipu",
+      "mono": "GLM",
+      "added": "2026-12-10"
+    },
+    {
+      "id": "amazon-ergo",
+      "name": "Amazon Ergo",
+      "brand": "AWS",
+      "cat": "open",
+      "kind": "open",
+      "value": "FREE",
+      "valueNote": "open weights",
+      "usd": 0,
+      "pitch": "AWS's first open-weight foundation model. Weights on Hugging Face Dec 1.",
+      "details": "Amazon released Ergo as an open-weight foundation model on December 1, 2026. It is on Hugging Face under Amazon-FMR/Ergo and on Amazon Bedrock.",
+      "perks": [
+        "On Hugging Face",
+        "Also on Bedrock",
+        "From AWS"
+      ],
+      "steps": [
+        "Open huggingface.co/Amazon-FMR/Ergo",
+        "Read the model card + license",
+        "Or try it on Bedrock"
+      ],
+      "url": "https://huggingface.co/Amazon-FMR/Ergo",
+      "code": null,
+      "card": false,
+      "expires": null,
+      "src": "Hacker News / CNBC",
+      "srcUrl": "https://www.cnbc.com/2026/12/01/aws-ergo-open-weight-ai-model.html",
+      "hot": false,
+      "isNew": true,
+      "tags": [
+        "weights"
+      ],
+      "color": "#FF9900",
+      "color2": "#FFD68A",
+      "icon": "amazon",
+      "mono": "Er",
+      "added": "2026-12-01"
+    },
+    {
+      "id": "cohere-transcribe-2",
+      "name": "Cohere Transcribe 2",
+      "brand": "Cohere",
+      "cat": "open",
+      "kind": "open",
+      "value": "FREE",
+      "valueNote": "open-weight speech-to-text",
+      "usd": 0,
+      "pitch": "Open-weight speech recognition from Cohere. Out Dec 7.",
+      "details": "Cohere released Transcribe 2, an open-weight automatic speech recognition model, on December 7. It hit 444 points on Hacker News.",
+      "perks": [
+        "Open-weight ASR",
+        "Self-host transcripts",
+        "Fresh release"
+      ],
+      "steps": [
+        "Read cohere.com/blog/transcribe-2",
+        "Download the weights",
+        "Swap it in for Whisper and compare"
+      ],
+      "url": "https://cohere.com/blog/transcribe-2",
+      "code": null,
+      "card": false,
+      "expires": null,
+      "src": "Hacker News",
+      "srcUrl": "https://cohere.com/blog/transcribe-2",
+      "hot": true,
+      "isNew": true,
+      "tags": [
+        "weights",
+        "audio"
+      ],
+      "color": "#39594D",
+      "color2": "#D6A2F0",
+      "icon": "cohere",
+      "mono": "Co",
+      "added": "2026-12-07"
+    },
+    {
+      "id": "ideogram-46-dev",
+      "name": "Ideogram 4.6 Dev",
+      "brand": "Ideogram",
+      "cat": "open",
+      "kind": "open",
+      "value": "FREE",
+      "valueNote": "open-weight image editing",
+      "usd": 0,
+      "pitch": "Ideogram's first open-weight image model, built for precise edits.",
+      "details": "Ideogram published 4.6 Dev on December 9 as an open-weights image editing model aimed at precise, local edits.",
+      "perks": [
+        "Open-weight image model",
+        "Precise local edits",
+        "Released Dec 9"
+      ],
+      "steps": [
+        "Open ideogram.ai/models/4.6-dev",
+        "Check the license terms",
+        "Run it in ComfyUI or diffusers"
+      ],
+      "url": "https://ideogram.ai/models/4.6-dev/",
+      "code": null,
+      "card": false,
+      "expires": null,
+      "src": "Hacker News",
+      "srcUrl": "https://ideogram.ai/models/4.6-dev/",
+      "hot": false,
+      "isNew": true,
+      "tags": [
+        "weights",
+        "image"
+      ],
+      "color": "#1F1B2E",
+      "color2": "#F7B267",
+      "icon": null,
+      "mono": "Id",
+      "added": "2026-12-09"
+    },
+    {
+      "id": "minicpm5",
+      "name": "MiniCPM5-15B-A2.5B",
+      "brand": "OpenBMB",
+      "cat": "open",
+      "kind": "open",
+      "value": "2.5B",
+      "valueNote": "active params",
+      "usd": 0,
+      "pitch": "Best open model under 4B active parameters. Laptop-class speed.",
+      "details": "Artificial Analysis rates MiniCPM5-15B-A2.5B the highest-scoring open-weights model with under 4B active parameters (December 3).",
+      "perks": [
+        "Only 2.5B active",
+        "On-device friendly",
+        "Open weights"
+      ],
+      "steps": [
+        "Open huggingface.co/openbmb",
+        "Pull MiniCPM5-15B-A2.5B",
+        "Run with llama.cpp or MLX"
+      ],
+      "url": "https://huggingface.co/openbmb",
+      "code": null,
+      "card": false,
+      "expires": null,
+      "src": "Artificial Analysis",
+      "srcUrl": "https://artificialanalysis.ai/articles/openbmb-s-minicpm5-15b-a2-5b-scores-the-highest-of-any-open-weights-model-under-4b-active-parameters",
+      "hot": false,
+      "isNew": true,
+      "tags": [
+        "weights",
+        "local"
+      ],
+      "color": "#2563EB",
+      "color2": "#93C5FD",
+      "icon": null,
+      "mono": "CPM",
+      "added": "2026-12-03"
+    },
+    {
+      "id": "nemotron-3-ultra",
+      "name": "Nemotron 3 Ultra 550B",
+      "brand": "NVIDIA",
+      "cat": "open",
+      "kind": "open",
+      "value": "550B",
+      "valueNote": "params",
+      "usd": 0,
+      "pitch": "A 550B open model you can also call for $0 on OpenRouter and NIM.",
+      "details": "NVIDIA's Nemotron 3 Ultra is open-weight and free to call via OpenRouter's $0 shelf and NVIDIA NIM free endpoints, plus Kilo Code's free mode.",
+      "perks": [
+        "550B parameters",
+        "$0 on OpenRouter",
+        "Free in Kilo Code"
+      ],
+      "steps": [
+        "Find it on build.nvidia.com",
+        "Or call nvidia/nemotron-3-ultra:free on OpenRouter",
+        "Self-host if you have the GPUs"
+      ],
+      "url": "https://build.nvidia.com",
+      "code": null,
+      "card": false,
+      "expires": null,
+      "src": "pricepertoken.com",
+      "srcUrl": "https://pricepertoken.com/free-ai-api",
+      "hot": false,
+      "isNew": false,
+      "tags": [
+        "weights",
+        "frontier"
+      ],
+      "color": "#1B3A0B",
+      "color2": "#76B900",
+      "icon": "nvidia",
+      "mono": "NV",
+      "added": "2026-12-10"
+    },
+    {
+      "id": "gpt-oss",
+      "name": "gpt-oss-120b / 20b",
+      "brand": "OpenAI",
+      "cat": "open",
+      "kind": "open",
+      "value": "Apache",
+      "valueNote": "2.0",
+      "usd": 0,
+      "pitch": "OpenAI's open weights. Free to call on Groq, OVH and SambaNova.",
+      "details": "gpt-oss-120b and gpt-oss-20b are Apache 2.0 open-weight reasoning models. The 20b runs on a single consumer GPU; both are free on several hosts.",
+      "perks": [
+        "Apache 2.0",
+        "20b runs locally",
+        "Free on Groq/OVH"
+      ],
+      "steps": [
+        "Open huggingface.co/openai/gpt-oss-120b",
+        "Run 20b with Ollama",
+        "Or call it free on Groq"
+      ],
+      "url": "https://huggingface.co/openai/gpt-oss-120b",
+      "code": null,
+      "card": false,
+      "expires": null,
+      "src": "pricepertoken.com",
+      "srcUrl": "https://pricepertoken.com/free-ai-api",
+      "hot": false,
+      "isNew": false,
+      "tags": [
+        "weights",
+        "apache"
+      ],
+      "color": "#0B0F19",
+      "color2": "#10A37F",
+      "icon": "openai",
+      "mono": "oss",
+      "added": "2026-12-10"
+    },
+    {
+      "id": "copilot-free",
+      "name": "GitHub Copilot Free",
+      "brand": "GitHub",
+      "cat": "coding",
+      "kind": "free",
+      "value": "2,000",
+      "valueNote": "completions / mo",
+      "usd": 0,
+      "pitch": "2,000 completions a month plus chat and agent credits in your editor.",
+      "details": "Copilot Free gives individuals 2,000 code completions a month and a small allowance of chat and agent credits with automatic model selection, in VS Code, Visual Studio, JetBrains and the CLI.",
+      "perks": [
+        "2,000 completions/mo",
+        "Chat + agent credits",
+        "VS Code, JetBrains, CLI"
+      ],
+      "steps": [
+        "Sign in to GitHub",
+        "Open github.com/features/copilot",
+        "Enable Copilot Free and install the extension"
+      ],
+      "url": "https://github.com/features/copilot",
+      "code": null,
+      "card": false,
+      "expires": null,
+      "src": "awesome-free-ai-coding",
+      "srcUrl": "https://github.com/mvalentsev/awesome-free-ai-coding",
+      "hot": false,
+      "isNew": false,
+      "tags": [
+        "no-card",
+        "ide"
+      ],
+      "color": "#2F81F7",
+      "color2": "#A371F7",
+      "icon": "githubcopilot",
+      "mono": "Cp",
+      "added": "2026-12-10"
+    },
+    {
+      "id": "antigravity",
+      "name": "Antigravity Individual",
+      "brand": "Google",
+      "cat": "coding",
+      "kind": "free",
+      "value": "FREE",
+      "valueNote": "Individual plan",
+      "usd": 0,
+      "pitch": "Google's agentic IDE with Gemini 4 Hydrogen on a $0 plan.",
+      "details": "Since June 18, 2026, Google routes individual Gemini CLI and Code Assist users to Antigravity and Antigravity CLI. The Individual plan is $0 and runs Gemini 4 Hydrogen.",
+      "perks": [
+        "Gemini 4 Hydrogen",
+        "IDE + CLI",
+        "$0 Individual plan"
+      ],
+      "steps": [
+        "Go to antigravity.google",
+        "Sign in with a personal Google account",
+        "Install the IDE or the Antigravity CLI"
+      ],
+      "url": "https://antigravity.google",
+      "code": null,
+      "card": false,
+      "expires": null,
+      "src": "awesome-free-ai-coding",
+      "srcUrl": "https://github.com/mvalentsev/awesome-free-ai-coding",
+      "hot": true,
+      "isNew": false,
+      "tags": [
+        "no-card",
+        "agent",
+        "ide"
+      ],
+      "color": "#4285F4",
+      "color2": "#FBBC05",
+      "icon": "google",
+      "mono": "Ag",
+      "added": "2026-12-10"
+    },
+    {
+      "id": "kiro-free",
+      "name": "Kiro free tier",
+      "brand": "Kiro",
+      "cat": "coding",
+      "kind": "free",
+      "value": "FREE",
+      "valueNote": "perpetual tier",
+      "usd": 0,
+      "pitch": "Spec-driven agentic IDE with a perpetual free tier and Claude Sonnet 4.5.",
+      "details": "Kiro keeps a perpetual free tier with a rotating model list that currently includes Claude Sonnet 4 and 4.5, DeepSeek V3.2, GLM-5 and MiniMax M2.5.",
+      "perks": [
+        "Claude Sonnet 4.5",
+        "Spec-driven workflow",
+        "No card"
+      ],
+      "steps": [
+        "Download from kiro.dev",
+        "Sign in",
+        "Pick a model from the free list"
+      ],
+      "url": "https://kiro.dev",
+      "code": null,
+      "card": false,
+      "expires": null,
+      "src": "awesome-free-ai-coding",
+      "srcUrl": "https://github.com/mvalentsev/awesome-free-ai-coding",
+      "hot": true,
+      "isNew": false,
+      "tags": [
+        "no-card",
+        "agent",
+        "ide"
+      ],
+      "color": "#7B3FF2",
+      "color2": "#D1B8FF",
+      "icon": null,
+      "mono": "Ki",
+      "added": "2026-12-10"
+    },
+    {
+      "id": "opencode-zen",
+      "name": "opencode Zen free models",
+      "brand": "opencode",
+      "cat": "coding",
+      "kind": "free",
+      "value": "FREE",
+      "valueNote": "no sign-in",
+      "usd": 0,
+      "pitch": "Open-source terminal agent with zero-priced models and no sign-in.",
+      "details": "OpenCode Zen ships zero-priced models inside opencode: DeepSeek V4.1 Flash, Nemotron 3.5 Super VL, Nemotron 3.5 Lightning, MiMo v2.6 Flash, Big Pickle and more. No account needed.",
+      "perks": [
+        "DeepSeek V4.1 Flash",
+        "No account",
+        "Open source"
+      ],
+      "steps": [
+        "Install opencode from opencode.ai",
+        "Run opencode in your repo",
+        "Choose a Zen model priced $0"
+      ],
+      "url": "https://opencode.ai",
+      "code": null,
+      "card": false,
+      "expires": null,
+      "src": "awesome-free-ai-coding",
+      "srcUrl": "https://github.com/mvalentsev/awesome-free-ai-coding",
+      "hot": true,
+      "isNew": false,
+      "tags": [
+        "no-card",
+        "cli",
+        "oss"
+      ],
+      "color": "#0E0E10",
+      "color2": "#F97316",
+      "icon": null,
+      "mono": "oc",
+      "added": "2026-12-10"
+    },
+    {
+      "id": "kilo-code",
+      "name": "Kilo Code Auto Free",
+      "brand": "Kilo Code",
+      "cat": "coding",
+      "kind": "free",
+      "value": "FREE",
+      "valueNote": "keyless",
+      "usd": 0,
+      "pitch": "Keyless free mode with Nemotron 3 Ultra and friends.",
+      "details": "Kilo Code's Auto Free mode routes through a keyless gateway to free models such as Nemotron 3.5 Super VL, Nemotron 3 Ultra and Nemotron 3.5 Lightning. The model list changes; two models dropped on Dec 8.",
+      "perks": [
+        "No API key",
+        "Nemotron 3 Ultra",
+        "VS Code + JetBrains"
+      ],
+      "steps": [
+        "Install Kilo Code from kilo.ai",
+        "Pick Auto Free",
+        "Start an agent task"
+      ],
+      "url": "https://kilo.ai",
+      "code": null,
+      "card": false,
+      "expires": null,
+      "src": "awesome-free-ai-coding",
+      "srcUrl": "https://github.com/mvalentsev/awesome-free-ai-coding",
+      "hot": false,
+      "isNew": false,
+      "tags": [
+        "no-card",
+        "agent"
+      ],
+      "color": "#EAB308",
+      "color2": "#FDE68A",
+      "icon": null,
+      "mono": "Kc",
+      "added": "2026-12-10"
+    },
+    {
+      "id": "cline-free",
+      "name": "Cline free models",
+      "brand": "Cline",
+      "cat": "coding",
+      "kind": "free",
+      "value": "Daily",
+      "valueNote": "free allowance",
+      "usd": 0,
+      "pitch": "Sign in to the Cline provider for a daily free allowance per model.",
+      "details": "After signing in to the Cline provider you get a daily allowance on free models like Nemotron 3.5 Super VL and Nemotron 3.5 Lightning. BYOK and pay-as-you-go still work.",
+      "perks": [
+        "Daily allowance",
+        "BYOK supported",
+        "Open source"
+      ],
+      "steps": [
+        "Install Cline in VS Code",
+        "Sign in to the Cline provider",
+        "Select a free model"
+      ],
+      "url": "https://cline.bot",
+      "code": null,
+      "card": false,
+      "expires": null,
+      "src": "awesome-free-ai-coding",
+      "srcUrl": "https://github.com/mvalentsev/awesome-free-ai-coding",
+      "hot": false,
+      "isNew": false,
+      "tags": [
+        "no-card",
+        "agent",
+        "oss"
+      ],
+      "color": "#1E1E1E",
+      "color2": "#7AA2F7",
+      "icon": null,
+      "mono": "Cl",
+      "added": "2026-12-10"
+    },
+    {
+      "id": "jules",
+      "name": "Jules free tier",
+      "brand": "Google",
+      "cat": "coding",
+      "kind": "free",
+      "value": "FREE",
+      "valueNote": "async agent",
+      "usd": 0,
+      "pitch": "Hand off tasks to an async cloud agent that opens PRs on GitHub.",
+      "details": "Google's Jules has a free tier: connect GitHub, describe a task, and the Gemini-powered agent works in a cloud VM and opens a pull request.",
+      "perks": [
+        "Works while you sleep",
+        "Opens PRs",
+        "Gemini models"
+      ],
+      "steps": [
+        "Go to jules.google",
+        "Connect your GitHub repos",
+        "Assign a task"
+      ],
+      "url": "https://jules.google",
+      "code": null,
+      "card": false,
+      "expires": null,
+      "src": "awesome-free-ai-coding",
+      "srcUrl": "https://github.com/mvalentsev/awesome-free-ai-coding",
+      "hot": false,
+      "isNew": false,
+      "tags": [
+        "no-card",
+        "agent"
+      ],
+      "color": "#8E5BF6",
+      "color2": "#F2A7FF",
+      "icon": "google",
+      "mono": "J",
+      "added": "2026-12-10"
+    },
+    {
+      "id": "codex-free",
+      "name": "Codex on ChatGPT Free",
+      "brand": "OpenAI",
+      "cat": "coding",
+      "kind": "free",
+      "value": "FREE",
+      "valueNote": "rolling out",
+      "usd": 0,
+      "pitch": "Codex is rolling out on the $0 ChatGPT plan.",
+      "details": "Community trackers report Codex access on the free ChatGPT plan, subject to rollout and usage limits. Worth checking your account.",
+      "perks": [
+        "Cloud + CLI agent",
+        "No subscription",
+        "Subject to rollout"
+      ],
+      "steps": [
+        "Sign in at chatgpt.com/codex",
+        "Connect GitHub",
+        "Start a task within free limits"
+      ],
+      "url": "https://chatgpt.com/codex",
+      "code": null,
+      "card": false,
+      "expires": null,
+      "src": "awesome-free-ai-coding",
+      "srcUrl": "https://github.com/mvalentsev/awesome-free-ai-coding",
+      "hot": false,
+      "isNew": false,
+      "tags": [
+        "no-card",
+        "agent"
+      ],
+      "color": "#0B3B2E",
+      "color2": "#10A37F",
+      "icon": "openai",
+      "mono": "Cx",
+      "added": "2026-12-10"
+    },
+    {
+      "id": "devin-desktop",
+      "name": "Devin Desktop free plan",
+      "brand": "Cognition",
+      "cat": "coding",
+      "kind": "free",
+      "value": "FREE",
+      "valueNote": "ex-Windsurf",
+      "usd": 0,
+      "pitch": "The editor formerly known as Windsurf, with a free plan on SWE-1.6.",
+      "details": "Windsurf is now Devin Desktop. Its free plan includes the in-house SWE-1.6 model with tighter limits on long agent runs.",
+      "perks": [
+        "SWE-1.6 model",
+        "Familiar Windsurf UX",
+        "No card"
+      ],
+      "steps": [
+        "Download Devin Desktop",
+        "Sign in",
+        "Use the free SWE-1.6 allowance"
+      ],
+      "url": "https://devin.ai/desktop",
+      "code": null,
+      "card": false,
+      "expires": null,
+      "src": "awesome-free-ai-coding",
+      "srcUrl": "https://github.com/mvalentsev/awesome-free-ai-coding",
+      "hot": false,
+      "isNew": false,
+      "tags": [
+        "no-card",
+        "ide"
+      ],
+      "color": "#0F172A",
+      "color2": "#38BDF8",
+      "icon": null,
+      "mono": "Dv",
+      "added": "2026-12-10"
+    },
+    {
+      "id": "jetbrains-ai-free",
+      "name": "JetBrains AI Free",
+      "brand": "JetBrains",
+      "cat": "coding",
+      "kind": "free",
+      "value": "FREE",
+      "valueNote": "in every IDE",
+      "usd": 0,
+      "pitch": "Unlimited local completion plus a recurring cloud AI allowance.",
+      "details": "The AI Free tier works in JetBrains IDEs from 2025.1: local Mellum completion plus a limited recurring cloud quota for chat and Junie. Enough for occasional use.",
+      "perks": [
+        "Local completion",
+        "Monthly cloud quota",
+        "IDE 2025.1+"
+      ],
+      "steps": [
+        "Update your JetBrains IDE",
+        "Open the AI widget",
+        "Activate AI Free"
+      ],
+      "url": "https://www.jetbrains.com/ai/",
+      "code": null,
+      "card": false,
+      "expires": null,
+      "src": "jetbrains.com",
+      "srcUrl": "https://www.jetbrains.com/help/ai-assistant/jetbrains-ai-subscription.html",
+      "hot": false,
+      "isNew": false,
+      "tags": [
+        "no-card",
+        "ide"
+      ],
+      "color": "#FF318C",
+      "color2": "#FDB60D",
+      "icon": "jetbrains",
+      "mono": "JB",
+      "added": "2026-12-10"
+    },
+    {
+      "id": "grok-build",
+      "name": "Grok Build",
+      "brand": "xAI",
+      "cat": "coding",
+      "kind": "free",
+      "value": "OSS",
+      "valueNote": "Apache 2.0",
+      "usd": 0,
+      "pitch": "xAI's coding agent: limited free use, and the code is Apache 2.0.",
+      "details": "Grok Build shows as Limited on the free Grok plan, with paid access from Plus. xAI open-sourced it on July 15, 2026 under Apache 2.0, so you can run it with your own API key.",
+      "perks": [
+        "Apache 2.0 source",
+        "Limited free use",
+        "BYO xAI key"
+      ],
+      "steps": [
+        "Clone xai-org/grok-build",
+        "Add an xAI API key (the $25 signup credit works)",
+        "Run the agent locally"
+      ],
+      "url": "https://github.com/xai-org/grok-build",
+      "code": null,
+      "card": false,
+      "expires": null,
+      "src": "Engadget / datastudios",
+      "srcUrl": "https://engadget.com/2249020/how-to-use-spacexai-grok-build",
+      "hot": false,
+      "isNew": false,
+      "tags": [
+        "oss",
+        "agent"
+      ],
+      "color": "#000000",
+      "color2": "#9CA3AF",
+      "icon": "x",
+      "mono": "GB",
+      "added": "2026-12-10"
+    },
+    {
+      "id": "coderabbit-free",
+      "name": "CodeRabbit Free",
+      "brand": "CodeRabbit",
+      "cat": "coding",
+      "kind": "free",
+      "value": "FREE",
+      "valueNote": "AI code review",
+      "usd": 0,
+      "pitch": "AI code reviews in your CLI and VS Code, free for open source.",
+      "details": "CodeRabbit keeps an ongoing free plan for local CLI and VS Code reviews, plus free PR reviews for public repositories.",
+      "perks": [
+        "CLI + VS Code reviews",
+        "Free on public repos",
+        "No card"
+      ],
+      "steps": [
+        "Sign in at coderabbit.ai with GitHub",
+        "Install the app on a repo",
+        "Open a PR and get a review"
+      ],
+      "url": "https://www.coderabbit.ai",
+      "code": null,
+      "card": false,
+      "expires": null,
+      "src": "awesome-free-ai-coding",
+      "srcUrl": "https://github.com/mvalentsev/awesome-free-ai-coding",
+      "hot": false,
+      "isNew": false,
+      "tags": [
+        "no-card",
+        "review"
+      ],
+      "color": "#FF570A",
+      "color2": "#FFB385",
+      "icon": "coderabbit",
+      "mono": "CR",
+      "added": "2026-12-10"
+    },
+    {
+      "id": "cursor-hobby",
+      "name": "Cursor Hobby + $8 Plus",
+      "brand": "Cursor",
+      "cat": "coding",
+      "kind": "free",
+      "value": "FREE",
+      "valueNote": "Hobby plan",
+      "usd": 0,
+      "pitch": "Free Hobby plan, and a new $8 Plus tier. Student free year is closed.",
+      "details": "Cursor's Hobby plan is free for everyone and the cheapest paid plan, Plus, is $8 a month (Nov 2026). New student free-year signups closed on June 25, 2026; undergrads can claim credits at campus and online events, and grad students and researchers can request credits through a help form.",
+      "perks": [
+        "Free Hobby plan",
+        "Plus at $8/mo",
+        "Student credits via events"
+      ],
+      "steps": [
+        "Download from cursor.com",
+        "Stay on Hobby or pick Plus",
+        "Students: check cursor.com/students for events"
+      ],
+      "url": "https://cursor.com/pricing",
+      "code": null,
+      "card": false,
+      "expires": null,
+      "src": "dupple / coldiq",
+      "srcUrl": "https://dupple.com/learn/how-to-get-cursor-pro-for-free",
+      "hot": false,
+      "isNew": false,
+      "tags": [
+        "ide"
+      ],
+      "color": "#0F0F0F",
+      "color2": "#A3A3A3",
+      "icon": "cursor",
+      "mono": "Cu",
+      "added": "2026-12-10"
+    },
+    {
+      "id": "mistral-vibe",
+      "name": "Mistral Vibe free usage",
+      "brand": "Mistral AI",
+      "cat": "coding",
+      "kind": "free",
+      "value": "FREE",
+      "valueNote": "monthly budget",
+      "usd": 0,
+      "pitch": "A free monthly budget for Vibe for Code in your terminal and Studio.",
+      "details": "Mistral's free mode is a monthly usage budget in Vibe and Studio, including the Vibe for Code terminal agent. The raw API has no free tier.",
+      "perks": [
+        "Terminal coding agent",
+        "Monthly budget",
+        "Devstral-class models"
+      ],
+      "steps": [
+        "Create a Mistral account",
+        "Install Vibe for Code",
+        "Work within the monthly free budget"
+      ],
+      "url": "https://mistral.ai",
+      "code": null,
+      "card": false,
+      "expires": null,
+      "src": "pricepertoken.com",
+      "srcUrl": "https://pricepertoken.com/free-ai-api",
+      "hot": false,
+      "isNew": false,
+      "tags": [
+        "no-card",
+        "cli"
+      ],
+      "color": "#FA520F",
+      "color2": "#FFD800",
+      "icon": "mistralai",
+      "mono": "Mi",
+      "added": "2026-12-10"
+    },
+    {
+      "id": "gcp-300",
+      "name": "Google Cloud $300",
+      "brand": "Google Cloud",
+      "cat": "cloud",
+      "kind": "credits",
+      "value": "$300",
+      "valueNote": "90 days",
+      "usd": 300,
+      "pitch": "$300 for new customers plus an always-free e2-micro VM.",
+      "details": "New Google Cloud customers get $300 in credits for 90 days, plus always-free products such as an e2-micro VM with a 30GB disk. Credits granted after March 2, 2026 reportedly cannot pay for Gemini API or AI Studio usage.",
+      "perks": [
+        "$300 credit",
+        "Always-free e2-micro",
+        "Not for Gemini API (post-Mar 2026)"
+      ],
+      "steps": [
+        "Go to cloud.google.com/free",
+        "Start the free trial",
+        "Set a budget alert on day one"
+      ],
+      "url": "https://cloud.google.com/free",
+      "code": null,
+      "card": true,
+      "expires": null,
+      "src": "cloud.google.com",
+      "srcUrl": "https://cloud.google.com/free",
+      "hot": false,
+      "isNew": false,
+      "tags": [
+        "new-accounts"
+      ],
+      "color": "#4285F4",
+      "color2": "#34A853",
+      "icon": "googlecloud",
+      "mono": "GC",
+      "added": "2026-12-10"
+    },
+    {
+      "id": "aws-free-plan",
+      "name": "AWS Free Plan credits",
+      "brand": "AWS",
+      "cat": "cloud",
+      "kind": "credits",
+      "value": "$200",
+      "valueNote": "$100 + $100",
+      "usd": 200,
+      "pitch": "$100 at signup and up to $100 more for trying core services.",
+      "details": "Since July 2025 new AWS accounts get a credit-based Free Plan: $100 immediately and up to another $100 for completing onboarding activities. AWS revised the onboarding flow again in October 2026, so the activity list may differ.",
+      "perks": [
+        "$100 on signup",
+        "Earn up to $100 more",
+        "Free Plan guardrails"
+      ],
+      "steps": [
+        "Create a new AWS account on aws.amazon.com/free",
+        "Choose the Free Plan",
+        "Complete activities to earn extra credit"
+      ],
+      "url": "https://aws.amazon.com/free/",
+      "code": null,
+      "card": true,
+      "expires": null,
+      "src": "builder.aws.com",
+      "srcUrl": "https://builder.aws.com/content/3MXUWjsmMo1m00Kt7axEHh0UU5P/gcp-vs-azure-vs-aws-a-students-guide-to-free-cloud-credits-student-plans-learning-cloud-computing-in",
+      "hot": false,
+      "isNew": false,
+      "tags": [
+        "new-accounts"
+      ],
+      "color": "#232F3E",
+      "color2": "#FF9900",
+      "icon": "amazonwebservices",
+      "mono": "AWS",
+      "added": "2026-12-10"
+    },
+    {
+      "id": "azure-200",
+      "name": "Azure free account",
+      "brand": "Microsoft Azure",
+      "cat": "cloud",
+      "kind": "credits",
+      "value": "$200",
+      "valueNote": "30 days",
+      "usd": 200,
+      "pitch": "$200 for 30 days, 12 months of popular services, 40+ always-free.",
+      "details": "Azure's free account comes with $200 credit for 30 days (usable on Azure OpenAI too), 12 months of popular services and 40+ always-free products. Needs a card and phone verification.",
+      "perks": [
+        "$200 credit",
+        "Works on Azure OpenAI",
+        "40+ always-free services"
+      ],
+      "steps": [
+        "Go to azure.microsoft.com/free",
+        "Verify phone + card",
+        "Spend the $200 within 30 days"
+      ],
+      "url": "https://azure.microsoft.com/free",
+      "code": null,
+      "card": true,
+      "expires": null,
+      "src": "pricepertoken.com",
+      "srcUrl": "https://pricepertoken.com/free-ai-api",
+      "hot": false,
+      "isNew": false,
+      "tags": [
+        "new-accounts"
+      ],
+      "color": "#0078D4",
+      "color2": "#50E6FF",
+      "icon": "microsoftazure",
+      "mono": "Az",
+      "added": "2026-12-10"
+    },
+    {
+      "id": "oracle-always-free",
+      "name": "Oracle Always Free",
+      "brand": "Oracle Cloud",
+      "cat": "cloud",
+      "kind": "free",
+      "value": "FREE",
+      "valueNote": "forever",
+      "usd": 0,
+      "pitch": "Ampere ARM VMs, storage and databases that never expire.",
+      "details": "Oracle Cloud's Always Free tier has no time limit: Ampere A1 ARM compute, block storage and Autonomous Database, with some limits. One account per person; a card is used for identity verification.",
+      "perks": [
+        "ARM VMs, no expiry",
+        "Autonomous DB",
+        "Great for side projects"
+      ],
+      "steps": [
+        "Sign up at oracle.com/cloud/free",
+        "Pick a home region with A1 capacity",
+        "Launch an Always Free instance"
+      ],
+      "url": "https://www.oracle.com/cloud/free/",
+      "code": null,
+      "card": true,
+      "expires": null,
+      "src": "oracle.com",
+      "srcUrl": "https://www.oracle.com/cloud/free/",
+      "hot": false,
+      "isNew": false,
+      "tags": [
+        "forever"
+      ],
+      "color": "#C74634",
+      "color2": "#F5A49A",
+      "icon": "oracle",
+      "mono": "OCI",
+      "added": "2026-12-10"
+    },
+    {
+      "id": "modal-30",
+      "name": "Modal $30 every month",
+      "brand": "Modal",
+      "cat": "cloud",
+      "kind": "credits",
+      "value": "$30",
+      "valueNote": "every month",
+      "usd": 30,
+      "pitch": "$30 of serverless GPU compute, every month. About 12 A100 hours.",
+      "details": "Modal's Starter plan includes $30 of compute credit each month, roughly 50 T4 hours, 27 A10 hours or 12 A100 hours. Code-first and serverless, not a notebook.",
+      "perks": [
+        "Recurring monthly",
+        "A100/H100 available",
+        "Pay only past $30"
+      ],
+      "steps": [
+        "Sign up at modal.com",
+        "pip install modal && modal setup",
+        "Deploy a function with gpu=\"A100\""
+      ],
+      "url": "https://modal.com/pricing",
+      "code": null,
+      "card": false,
+      "expires": null,
+      "src": "modal.com",
+      "srcUrl": "https://modal.com/resources/best-free-cloud-gpu-tiers",
+      "hot": true,
+      "isNew": false,
+      "tags": [
+        "gpu",
+        "recurring"
+      ],
+      "color": "#62DE61",
+      "color2": "#0E3B12",
+      "icon": null,
+      "mono": "Mo",
+      "added": "2026-12-10"
+    },
+    {
+      "id": "kaggle-gpu",
+      "name": "Kaggle 30 GPU hours/week",
+      "brand": "Kaggle",
+      "cat": "cloud",
+      "kind": "free",
+      "value": "30h",
+      "valueNote": "GPU / week",
+      "usd": 0,
+      "pitch": "A fixed 30-hour weekly GPU quota, 12-hour headless runs.",
+      "details": "Kaggle notebooks get about 30 GPU hours per week on a fixed quota that resets weekly and does not fluctuate with demand. Sessions run up to roughly 12 hours, good for unattended training.",
+      "perks": [
+        "Fixed weekly quota",
+        "12h sessions",
+        "Datasets built in"
+      ],
+      "steps": [
+        "Create a Kaggle account and verify your phone",
+        "New Notebook, Accelerator: GPU",
+        "Save & Run All for headless jobs"
+      ],
+      "url": "https://www.kaggle.com/code",
+      "code": null,
+      "card": false,
+      "expires": null,
+      "src": "modal.com / gpuperhour",
+      "srcUrl": "https://gpuperhour.com/blog/free-cloud-gpus-and-credits",
+      "hot": false,
+      "isNew": false,
+      "tags": [
+        "gpu",
+        "no-card"
+      ],
+      "color": "#20BEFF",
+      "color2": "#9BE3FF",
+      "icon": "kaggle",
+      "mono": "K",
+      "added": "2026-12-10"
+    },
+    {
+      "id": "colab-free",
+      "name": "Colab free GPU",
+      "brand": "Google Colab",
+      "cat": "cloud",
+      "kind": "free",
+      "value": "T4",
+      "valueNote": "GPU, dynamic",
+      "usd": 0,
+      "pitch": "Free T4 notebooks. Dynamic quota, roughly 10–15 hours a week.",
+      "details": "Colab's free tier has no published quota. Access is dynamic and can be throttled at peak hours; estimates put it around 10 to 15 GPU hours a week.",
+      "perks": [
+        "Zero setup",
+        "T4 GPU",
+        "Drive integration"
+      ],
+      "steps": [
+        "Open colab.research.google.com",
+        "Runtime, Change runtime type, T4 GPU",
+        "Save checkpoints to Drive"
+      ],
+      "url": "https://colab.research.google.com",
+      "code": null,
+      "card": false,
+      "expires": null,
+      "src": "modal.com / gpuperhour",
+      "srcUrl": "https://gpuperhour.com/blog/free-cloud-gpus-and-credits",
+      "hot": false,
+      "isNew": false,
+      "tags": [
+        "gpu",
+        "no-card"
+      ],
+      "color": "#F9AB00",
+      "color2": "#E8710A",
+      "icon": "googlecolab",
+      "mono": "Co",
+      "added": "2026-12-10"
+    },
+    {
+      "id": "lightning-ai",
+      "name": "Lightning AI Studios",
+      "brand": "Lightning AI",
+      "cat": "cloud",
+      "kind": "free",
+      "value": "Monthly",
+      "valueNote": "free credits",
+      "usd": 0,
+      "pitch": "Free monthly credits for cloud Studios with interruptible GPUs.",
+      "details": "Lightning AI's free plan includes monthly credits (third-party sources disagree on the exact amount) and one active Studio that restarts after a few hours.",
+      "perks": [
+        "VS Code in the browser",
+        "Interruptible GPUs",
+        "Persistent storage"
+      ],
+      "steps": [
+        "Sign up at lightning.ai",
+        "Create a Studio",
+        "Switch the machine to a GPU"
+      ],
+      "url": "https://lightning.ai",
+      "code": null,
+      "card": false,
+      "expires": null,
+      "src": "aimultiple / gpuperhour",
+      "srcUrl": "https://gpuperhour.com/blog/free-cloud-gpus-and-credits",
+      "hot": false,
+      "isNew": false,
+      "tags": [
+        "gpu"
+      ],
+      "color": "#792EE5",
+      "color2": "#C9A2FF",
+      "icon": "lightning",
+      "mono": "⚡",
+      "added": "2026-12-10"
+    },
+    {
+      "id": "hf-zerogpu",
+      "name": "ZeroGPU Spaces",
+      "brand": "Hugging Face",
+      "cat": "cloud",
+      "kind": "free",
+      "value": "FREE",
+      "valueNote": "shared GPU",
+      "usd": 0,
+      "pitch": "Shared GPUs for short inference demos on Spaces.",
+      "details": "Hugging Face ZeroGPU gives Spaces dynamic access to shared GPUs for short inference calls. Great for demos, not for training.",
+      "perks": [
+        "Host demos free",
+        "Gradio friendly",
+        "Shareable URL"
+      ],
+      "steps": [
+        "Create a Space on huggingface.co",
+        "Pick ZeroGPU hardware",
+        "Decorate your function with @spaces.GPU"
+      ],
+      "url": "https://huggingface.co/docs/hub/spaces-zerogpu",
+      "code": null,
+      "card": false,
+      "expires": null,
+      "src": "gpuperhour",
+      "srcUrl": "https://gpuperhour.com/blog/free-cloud-gpus-and-credits",
+      "hot": false,
+      "isNew": false,
+      "tags": [
+        "gpu",
+        "demo"
+      ],
+      "color": "#FFD21E",
+      "color2": "#FF9D00",
+      "icon": "huggingface",
+      "mono": "HF",
+      "added": "2026-12-10"
+    },
+    {
+      "id": "cloudflare-free",
+      "name": "Workers & Pages free",
+      "brand": "Cloudflare",
+      "cat": "stack",
+      "kind": "free",
+      "value": "100K",
+      "valueNote": "requests / day",
+      "usd": 0,
+      "pitch": "100K Worker requests a day, unlimited static bandwidth, R2 and D1.",
+      "details": "Cloudflare's free plan covers 100,000 Worker requests a day, Pages with unlimited static bandwidth, plus free allowances on R2 object storage, D1, KV and Workers AI. These very sites run on it.",
+      "perks": [
+        "Unlimited static bandwidth",
+        "R2 + D1 + KV",
+        "Global edge"
+      ],
+      "steps": [
+        "Sign up at dash.cloudflare.com",
+        "npx wrangler pages deploy ./dist",
+        "Add a custom domain"
+      ],
+      "url": "https://pages.cloudflare.com",
+      "code": null,
+      "card": false,
+      "expires": null,
+      "src": "cloudflare.com",
+      "srcUrl": "https://www.cloudflare.com/plans/developer-platform/",
+      "hot": false,
+      "isNew": false,
+      "tags": [
+        "no-card",
+        "hosting"
+      ],
+      "color": "#F38020",
+      "color2": "#FFD3A6",
+      "icon": "cloudflare",
+      "mono": "CF",
+      "added": "2026-12-10"
+    },
+    {
+      "id": "vercel-hobby",
+      "name": "Vercel Hobby",
+      "brand": "Vercel",
+      "cat": "stack",
+      "kind": "free",
+      "value": "FREE",
+      "valueNote": "personal projects",
+      "usd": 0,
+      "pitch": "Git-push deploys, previews and functions for personal projects.",
+      "details": "Vercel's Hobby plan is free for personal, non-commercial projects: automatic deployments, preview URLs, serverless and edge functions with usage limits.",
+      "perks": [
+        "Preview deployments",
+        "Edge functions",
+        "Next.js native"
+      ],
+      "steps": [
+        "Import a repo at vercel.com/new",
+        "Push to deploy",
+        "Watch usage in the dashboard"
+      ],
+      "url": "https://vercel.com/pricing",
+      "code": null,
+      "card": false,
+      "expires": null,
+      "src": "vercel.com",
+      "srcUrl": "https://vercel.com/pricing",
+      "hot": false,
+      "isNew": false,
+      "tags": [
+        "no-card",
+        "hosting"
+      ],
+      "color": "#000000",
+      "color2": "#6B7280",
+      "icon": "vercel",
+      "mono": "▲",
+      "added": "2026-12-10"
+    },
+    {
+      "id": "supabase-free",
+      "name": "Supabase Free",
+      "brand": "Supabase",
+      "cat": "stack",
+      "kind": "free",
+      "value": "2",
+      "valueNote": "free projects",
+      "usd": 0,
+      "pitch": "Postgres, auth, storage and realtime. Two free projects.",
+      "details": "The free plan gives 2 projects with a 0.5GB Postgres database, auth, storage and edge functions. Projects pause after a week of inactivity. Turso announced in October it is joining Supabase.",
+      "perks": [
+        "Postgres + Auth",
+        "Storage + Realtime",
+        "Pauses when idle"
+      ],
+      "steps": [
+        "Sign in at supabase.com with GitHub",
+        "Create a project",
+        "Ping it weekly or upgrade to avoid pausing"
+      ],
+      "url": "https://supabase.com/pricing",
+      "code": null,
+      "card": false,
+      "expires": null,
+      "src": "dev.to / activepieces",
+      "srcUrl": "https://www.activepieces.com/blog/free-database-hosting-limits-compared-2026-guide",
+      "hot": false,
+      "isNew": false,
+      "tags": [
+        "no-card",
+        "database"
+      ],
+      "color": "#3ECF8E",
+      "color2": "#1F7A55",
+      "icon": "supabase",
+      "mono": "Sb",
+      "added": "2026-12-10"
+    },
+    {
+      "id": "neon-free",
+      "name": "Neon Free",
+      "brand": "Neon",
+      "cat": "stack",
+      "kind": "free",
+      "value": "100",
+      "valueNote": "CU-hours / mo",
+      "usd": 0,
+      "pitch": "Serverless Postgres with branching. Compute allowance doubled to 100 CU-hours.",
+      "details": "Neon's free plan doubled its monthly compute to 100 CU-hours and still listed 100 as of early December 2026, with about 0.5GB storage per project and scale-to-zero with auto-resume.",
+      "perks": [
+        "Database branching",
+        "Scale to zero",
+        "100 CU-hours/mo"
+      ],
+      "steps": [
+        "Sign up at neon.com",
+        "Create a project",
+        "Use branches for previews"
+      ],
+      "url": "https://neon.com/pricing",
+      "code": null,
+      "card": false,
+      "expires": null,
+      "src": "activepieces",
+      "srcUrl": "https://www.activepieces.com/blog/free-database-hosting-limits-compared-2026-guide",
+      "hot": false,
+      "isNew": false,
+      "tags": [
+        "no-card",
+        "database"
+      ],
+      "color": "#00E599",
+      "color2": "#0A3D2E",
+      "icon": "neon",
+      "mono": "Ne",
+      "added": "2026-12-10"
+    },
+    {
+      "id": "turso-free",
+      "name": "Turso Free",
+      "brand": "Turso",
+      "cat": "stack",
+      "kind": "free",
+      "value": "100",
+      "valueNote": "databases",
+      "usd": 0,
+      "pitch": "100 SQLite databases, 5GB and 500M row reads a month.",
+      "details": "Turso's free tier is the largest of the hosted databases: 100 databases, 5GB and 500 million rows read per month. Turso announced it is joining Supabase on October 2, 2026, so watch for plan changes.",
+      "perks": [
+        "100 databases",
+        "Edge replicas",
+        "Joining Supabase"
+      ],
+      "steps": [
+        "Install the Turso CLI",
+        "turso auth signup",
+        "turso db create my-app"
+      ],
+      "url": "https://turso.tech/pricing",
+      "code": null,
+      "card": false,
+      "expires": null,
+      "src": "activepieces",
+      "srcUrl": "https://www.activepieces.com/blog/free-database-hosting-limits-compared-2026-guide",
+      "hot": false,
+      "isNew": false,
+      "tags": [
+        "no-card",
+        "database"
+      ],
+      "color": "#1E3A3A",
+      "color2": "#4FF8D2",
+      "icon": "turso",
+      "mono": "Tu",
+      "added": "2026-12-10"
+    },
+    {
+      "id": "mongodb-m0",
+      "name": "Atlas M0 cluster",
+      "brand": "MongoDB",
+      "cat": "stack",
+      "kind": "free",
+      "value": "FREE",
+      "valueNote": "512MB forever",
+      "usd": 0,
+      "pitch": "A free-forever shared MongoDB cluster.",
+      "details": "MongoDB Atlas M0 is a free-forever shared cluster with 512MB of storage, on AWS, Google Cloud or Azure.",
+      "perks": [
+        "Free forever",
+        "Pick your cloud",
+        "Vector search"
+      ],
+      "steps": [
+        "Sign up at mongodb.com/atlas",
+        "Deploy an M0 cluster",
+        "Copy the connection string"
+      ],
+      "url": "https://www.mongodb.com/pricing",
+      "code": null,
+      "card": false,
+      "expires": null,
+      "src": "mongodb.com",
+      "srcUrl": "https://www.mongodb.com/pricing",
+      "hot": false,
+      "isNew": false,
+      "tags": [
+        "no-card",
+        "database"
+      ],
+      "color": "#13AA52",
+      "color2": "#00684A",
+      "icon": "mongodb",
+      "mono": "M",
+      "added": "2026-12-10"
+    },
+    {
+      "id": "netlify-free",
+      "name": "Netlify Free",
+      "brand": "Netlify",
+      "cat": "stack",
+      "kind": "free",
+      "value": "300",
+      "valueNote": "credits / mo",
+      "usd": 0,
+      "pitch": "Credit-based free plan for static sites and functions.",
+      "details": "Netlify moved its free plan to monthly credits (about 300, roughly 15GB of bandwidth), tighter than the old 100GB. Still great for small static sites and forms.",
+      "perks": [
+        "Deploy previews",
+        "Forms + functions",
+        "Credit-based"
+      ],
+      "steps": [
+        "Connect a repo at app.netlify.com",
+        "Deploy",
+        "Watch credit usage"
+      ],
+      "url": "https://www.netlify.com/pricing/",
+      "code": null,
+      "card": false,
+      "expires": null,
+      "src": "activepieces",
+      "srcUrl": "https://www.activepieces.com/blog/free-database-hosting-limits-compared-2026-guide",
+      "hot": false,
+      "isNew": false,
+      "tags": [
+        "no-card",
+        "hosting"
+      ],
+      "color": "#014847",
+      "color2": "#32E6E2",
+      "icon": "netlify",
+      "mono": "N",
+      "added": "2026-12-10"
+    },
+    {
+      "id": "posthog-free",
+      "name": "PostHog free tier",
+      "brand": "PostHog",
+      "cat": "stack",
+      "kind": "free",
+      "value": "1M",
+      "valueNote": "events / mo",
+      "usd": 0,
+      "pitch": "Product analytics, session replay and flags with a 1M-event free tier.",
+      "details": "PostHog's free tier resets monthly: 1M analytics events plus free allowances for session replay, feature flags and surveys.",
+      "perks": [
+        "1M events/mo",
+        "Session replay",
+        "Feature flags"
+      ],
+      "steps": [
+        "Sign up at posthog.com",
+        "Drop in the snippet",
+        "Set billing limits to stay free"
+      ],
+      "url": "https://posthog.com/pricing",
+      "code": null,
+      "card": false,
+      "expires": null,
+      "src": "posthog.com",
+      "srcUrl": "https://posthog.com/pricing",
+      "hot": false,
+      "isNew": false,
+      "tags": [
+        "no-card",
+        "analytics"
+      ],
+      "color": "#F54E00",
+      "color2": "#F9BD2B",
+      "icon": "posthog",
+      "mono": "PH",
+      "added": "2026-12-10"
+    },
+    {
+      "id": "github-student-pack",
+      "name": "Student Developer Pack",
+      "brand": "GitHub Education",
+      "cat": "student",
+      "kind": "program",
+      "value": "100+",
+      "valueNote": "partner offers",
+      "usd": 0,
+      "pitch": "Free GitHub Pro, Copilot Student and 100+ partner offers.",
+      "details": "Verified students get GitHub Pro free while enrolled, the Copilot Student plan, and a catalog of 100+ partner offers: cloud credits, domains, courses and IDEs.",
+      "perks": [
+        "GitHub Pro",
+        "Copilot Student",
+        "Cloud credits + domains"
+      ],
+      "steps": [
+        "Go to education.github.com/pack",
+        "Verify with your school email or ID",
+        "Claim offers one by one"
+      ],
+      "url": "https://education.github.com/pack",
+      "code": null,
+      "card": false,
+      "expires": null,
+      "src": "education.github.com",
+      "srcUrl": "https://education.github.com/pack",
+      "hot": true,
+      "isNew": false,
+      "tags": [
+        "students"
+      ],
+      "color": "#24292F",
+      "color2": "#8957E5",
+      "icon": "github",
+      "mono": "GH",
+      "added": "2026-12-10"
+    },
+    {
+      "id": "copilot-student",
+      "name": "Copilot Student plan",
+      "brand": "GitHub",
+      "cat": "student",
+      "kind": "free",
+      "value": "FREE",
+      "valueNote": "verified students",
+      "usd": 0,
+      "pitch": "Unlimited completions and more than Copilot Free, for verified students.",
+      "details": "Since March 12, 2026, verified students get the Copilot Student plan: unlimited completions and more features than Copilot Free, fewer than Pro.",
+      "perks": [
+        "Unlimited completions",
+        "Premium chat models",
+        "Free while enrolled"
+      ],
+      "steps": [
+        "Get verified via GitHub Education",
+        "Open Copilot settings",
+        "Activate the Student plan"
+      ],
+      "url": "https://github.com/education/students",
+      "code": null,
+      "card": false,
+      "expires": null,
+      "src": "GitHub community",
+      "srcUrl": "https://github.com/orgs/community/discussions/111352",
+      "hot": false,
+      "isNew": false,
+      "tags": [
+        "students",
+        "ide"
+      ],
+      "color": "#2F81F7",
+      "color2": "#8957E5",
+      "icon": "githubcopilot",
+      "mono": "Cp",
+      "added": "2026-12-10"
+    },
+    {
+      "id": "jetbrains-edu",
+      "name": "JetBrains for students",
+      "brand": "JetBrains",
+      "cat": "student",
+      "kind": "free",
+      "value": "ALL",
+      "valueNote": "IDEs free",
+      "usd": 0,
+      "pitch": "Every JetBrains IDE free for students and teachers, AI Free included.",
+      "details": "Students and teachers at accredited institutions get all JetBrains IDEs free for non-commercial education, renewable yearly while enrolled. Educational licenses include the AI Free tier.",
+      "perks": [
+        "All paid IDEs",
+        "AI Free included",
+        "Renews yearly"
+      ],
+      "steps": [
+        "Apply at jetbrains.com/student",
+        "Verify with uni email, ISIC or GitHub Pack",
+        "Activate in any IDE"
+      ],
+      "url": "https://www.jetbrains.com/student/",
+      "code": null,
+      "card": false,
+      "expires": null,
+      "src": "jetbrains.com",
+      "srcUrl": "https://jetbrains.com/student",
+      "hot": false,
+      "isNew": false,
+      "tags": [
+        "students",
+        "ide"
+      ],
+      "color": "#FF318C",
+      "color2": "#087CFA",
+      "icon": "jetbrains",
+      "mono": "JB",
+      "added": "2026-12-10"
+    },
+    {
+      "id": "jetbrains-noncommercial",
+      "name": "JetBrains non-commercial",
+      "brand": "JetBrains",
+      "cat": "student",
+      "kind": "free",
+      "value": "FREE",
+      "valueNote": "hobby use",
+      "usd": 0,
+      "pitch": "WebStorm, Rider, RustRover, CLion and more, free for hobby projects.",
+      "details": "Individuals can use WebStorm, Rider, CLion, RustRover, RubyMine, DataGrip and others free for non-commercial work. Licenses are per product.",
+      "perks": [
+        "No student status needed",
+        "Per-product license",
+        "Hobby + learning"
+      ],
+      "steps": [
+        "Download the IDE",
+        "Choose Non-commercial use at startup",
+        "Sign in with a JetBrains account"
+      ],
+      "url": "https://sales.jetbrains.com/hc/articles/18950890312210-The-free-non-commercial-licensing-FAQ",
+      "code": null,
+      "card": false,
+      "expires": null,
+      "src": "jetbrains.com",
+      "srcUrl": "https://sales.jetbrains.com/hc/articles/18950890312210-The-free-non-commercial-licensing-FAQ",
+      "hot": false,
+      "isNew": false,
+      "tags": [
+        "ide"
+      ],
+      "color": "#087CFA",
+      "color2": "#21D789",
+      "icon": "jetbrains",
+      "mono": "JB",
+      "added": "2026-12-10"
+    },
+    {
+      "id": "lovable-edu",
+      "name": "Lovable for classrooms",
+      "brand": "Lovable",
+      "cat": "student",
+      "kind": "free",
+      "value": "FREE",
+      "valueNote": "through 2026",
+      "usd": 0,
+      "pitch": "Free for students and teachers in classroom settings until Dec 31.",
+      "details": "Lovable made its vibe-coding platform free for teachers and students using it in classroom settings through the end of 2026.",
+      "perks": [
+        "Full builder",
+        "Classroom use",
+        "Ends Dec 31"
+      ],
+      "steps": [
+        "Visit lovable.dev",
+        "Apply through the education program",
+        "Set up your class workspace"
+      ],
+      "url": "https://lovable.dev",
+      "code": null,
+      "card": false,
+      "expires": "2026-12-31",
+      "src": "masaischool / dev.to",
+      "srcUrl": "https://dev.to/ainews/free-ai-coding-tools-every-student-should-try-in-2026-1dob",
+      "hot": false,
+      "isNew": false,
+      "tags": [
+        "students",
+        "educators"
+      ],
+      "color": "#FF4F8B",
+      "color2": "#FF9E4F",
+      "icon": null,
+      "mono": "Lv",
+      "added": "2026-12-10"
+    },
+    {
+      "id": "azure-students",
+      "name": "Azure for Students",
+      "brand": "Microsoft Azure",
+      "cat": "student",
+      "kind": "credits",
+      "value": "$100",
+      "valueNote": "no card",
+      "usd": 100,
+      "pitch": "$100 of Azure credit for students, no credit card.",
+      "details": "Students verify with a school email and get $100 of Azure credit plus free services, renewable each year while eligible. No card required.",
+      "perks": [
+        "$100 credit",
+        "No card",
+        "Renews yearly"
+      ],
+      "steps": [
+        "Open azure.microsoft.com/free/students",
+        "Verify with your school email",
+        "Activate the credit"
+      ],
+      "url": "https://azure.microsoft.com/free/students",
+      "code": null,
+      "card": false,
+      "expires": null,
+      "src": "masaischool",
+      "srcUrl": "https://www.masaischool.com/resources/tools/free-cloud-credits-for-students",
+      "hot": false,
+      "isNew": false,
+      "tags": [
+        "students",
+        "no-card"
+      ],
+      "color": "#0078D4",
+      "color2": "#7FBA00",
+      "icon": "microsoftazure",
+      "mono": "Az",
+      "added": "2026-12-10"
+    },
+    {
+      "id": "upstage-edu",
+      "name": "Solar API for education",
+      "brand": "Upstage",
+      "cat": "student",
+      "kind": "free",
+      "value": "1 yr",
+      "valueNote": "for schools",
+      "usd": 0,
+      "pitch": "Solar API free for approved schools, universities, hospitals and nonprofits.",
+      "details": "Upstage offers its Solar API free for up to a year to approved schools, universities, hospitals and nonprofits; solar-pro-4 access runs until March 31, 2027.",
+      "perks": [
+        "solar-pro-4",
+        "Up to 1 year",
+        "Institutions"
+      ],
+      "steps": [
+        "Apply on Upstage's education page",
+        "Get approved",
+        "Use the API key"
+      ],
+      "url": "https://www.upstage.ai",
+      "code": null,
+      "card": false,
+      "expires": "2027-03-31",
+      "src": "awesome-free-ai-coding",
+      "srcUrl": "https://github.com/mvalentsev/awesome-free-ai-coding",
+      "hot": false,
+      "isNew": false,
+      "tags": [
+        "educators",
+        "llm"
+      ],
+      "color": "#805AF5",
+      "color2": "#C9B8FF",
+      "icon": null,
+      "mono": "Up",
+      "added": "2026-12-10"
+    },
+    {
+      "id": "google-startups-ai",
+      "name": "Google for Startups: AI",
+      "brand": "Google Cloud",
+      "cat": "startup",
+      "kind": "program",
+      "value": "$350K",
+      "valueNote": "over 2 years",
+      "usd": 350000,
+      "pitch": "Up to $350,000 in Google Cloud credits for AI-first startups.",
+      "details": "The AI tier of the Google for Startups Cloud Program offers up to $350,000 in credits over two years for eligible AI startups, at Google's discretion.",
+      "perks": [
+        "Up to $350K",
+        "Gemini + GPUs/TPUs",
+        "Technical support"
+      ],
+      "steps": [
+        "Read cloud.google.com/startup/ai",
+        "Check funding-stage eligibility",
+        "Apply with your company details"
+      ],
+      "url": "https://cloud.google.com/startup/ai",
+      "code": null,
+      "card": false,
+      "expires": null,
+      "src": "cloud.google.com",
+      "srcUrl": "https://cloud.google.com/startup/ai",
+      "hot": true,
+      "isNew": false,
+      "tags": [
+        "founders"
+      ],
+      "color": "#4285F4",
+      "color2": "#EA4335",
+      "icon": "googlecloud",
+      "mono": "G",
+      "added": "2026-12-10"
+    },
+    {
+      "id": "aws-activate",
+      "name": "AWS Activate",
+      "brand": "AWS",
+      "cat": "startup",
+      "kind": "program",
+      "value": "$100K",
+      "valueNote": "Portfolio, up to",
+      "usd": 100000,
+      "pitch": "$1,000 for bootstrapped founders; up to $100K via a partner.",
+      "details": "AWS Activate Founders gives self-funded startups $1,000 in credits. The Portfolio tier, through an accelerator, VC or partner, goes up to $100,000.",
+      "perks": [
+        "$1K Founders tier",
+        "Up to $100K Portfolio",
+        "Bedrock eligible"
+      ],
+      "steps": [
+        "Go to aws.amazon.com/startups",
+        "Apply as Founders, or get an Org ID from your VC",
+        "Credits land in your AWS account"
+      ],
+      "url": "https://aws.amazon.com/startups/credits",
+      "code": null,
+      "card": false,
+      "expires": null,
+      "src": "fin.ai",
+      "srcUrl": "https://fin.ai/learn/startup-credit-programs",
+      "hot": false,
+      "isNew": false,
+      "tags": [
+        "founders"
+      ],
+      "color": "#232F3E",
+      "color2": "#FFB443",
+      "icon": "amazonwebservices",
+      "mono": "AWS",
+      "added": "2026-12-10"
+    },
+    {
+      "id": "ms-startups",
+      "name": "Microsoft for Startups",
+      "brand": "Microsoft",
+      "cat": "startup",
+      "kind": "program",
+      "value": "$150K",
+      "valueNote": "Azure, up to",
+      "usd": 150000,
+      "pitch": "Staged Azure credits for startups, reported up to $150K.",
+      "details": "Microsoft for Startups grants staged Azure credits (reported up to $150,000) plus dev tools and support. Direct OpenAI credit bundling was discontinued in 2025; Azure OpenAI usage still counts.",
+      "perks": [
+        "Staged Azure credits",
+        "Azure OpenAI eligible",
+        "GitHub + M365 perks"
+      ],
+      "steps": [
+        "Sign up at microsoft.com/startups",
+        "Verify your company",
+        "Unlock credit stages as you grow"
+      ],
+      "url": "https://www.microsoft.com/en-us/startups",
+      "code": null,
+      "card": false,
+      "expires": null,
+      "src": "fin.ai",
+      "srcUrl": "https://fin.ai/learn/startup-credit-programs",
+      "hot": false,
+      "isNew": false,
+      "tags": [
+        "founders"
+      ],
+      "color": "#F25022",
+      "color2": "#00A4EF",
+      "icon": null,
+      "mono": "MS",
+      "added": "2026-12-10"
+    },
+    {
+      "id": "cloudflare-startups",
+      "name": "Cloudflare for Startups",
+      "brand": "Cloudflare",
+      "cat": "startup",
+      "kind": "program",
+      "value": "$250K",
+      "valueNote": "credits, up to",
+      "usd": 250000,
+      "pitch": "Up to $250K of Cloudflare credits, tiered by stage.",
+      "details": "Cloudflare's startup program offers tiered credits, up to $250,000, toward Workers, R2, D1, Workers AI and enterprise features.",
+      "perks": [
+        "Up to $250K",
+        "Workers AI included",
+        "Enterprise features"
+      ],
+      "steps": [
+        "Open cloudflare.com/forstartups",
+        "Apply with your company info",
+        "Credits apply to your account"
+      ],
+      "url": "https://www.cloudflare.com/forstartups/",
+      "code": null,
+      "card": false,
+      "expires": null,
+      "src": "cloudflare.com",
+      "srcUrl": "https://www.cloudflare.com/forstartups/",
+      "hot": false,
+      "isNew": false,
+      "tags": [
+        "founders"
+      ],
+      "color": "#F38020",
+      "color2": "#FFE0C2",
+      "icon": "cloudflare",
+      "mono": "CF",
+      "added": "2026-12-10"
+    },
+    {
+      "id": "nvidia-inception",
+      "name": "NVIDIA Inception",
+      "brand": "NVIDIA",
+      "cat": "startup",
+      "kind": "program",
+      "value": "FREE",
+      "valueNote": "to join",
+      "usd": 0,
+      "pitch": "Free program: partner cloud credits, training and hardware discounts.",
+      "details": "NVIDIA Inception is free for AI startups: partner cloud credit offers, Deep Learning Institute training, hardware discounts and VC exposure.",
+      "perks": [
+        "Partner credits",
+        "DLI training",
+        "Hardware discounts"
+      ],
+      "steps": [
+        "Apply at nvidia.com/startups",
+        "Get accepted",
+        "Browse the member benefits"
+      ],
+      "url": "https://www.nvidia.com/en-us/startups/",
+      "code": null,
+      "card": false,
+      "expires": null,
+      "src": "nvidia.com",
+      "srcUrl": "https://www.nvidia.com/en-us/startups/",
+      "hot": false,
+      "isNew": false,
+      "tags": [
+        "founders"
+      ],
+      "color": "#1A1A1A",
+      "color2": "#76B900",
+      "icon": "nvidia",
+      "mono": "NV",
+      "added": "2026-12-10"
+    },
+    {
+      "id": "anthropic-startups",
+      "name": "Claude for Startups",
+      "brand": "Anthropic",
+      "cat": "startup",
+      "kind": "program",
+      "value": "VC",
+      "valueNote": "partner route",
+      "usd": 0,
+      "pitch": "Direct cohort is full; Claude API credits still come via VC partners.",
+      "details": "As of November 2026 the direct Claude Startups cohort is full and not accepting applications. Founders can still get Claude API credits through eligible VC partners. Credits apply to the first-party Claude API only, not Claude via AWS, Google Cloud or Azure.",
+      "perks": [
+        "Claude API credits",
+        "Via VC partners",
+        "First-party API only"
+      ],
+      "steps": [
+        "Ask your VC if they are an Anthropic partner",
+        "Apply through their perks portal",
+        "Credits land on your Claude Console org"
+      ],
+      "url": "https://www.anthropic.com",
+      "code": null,
+      "card": false,
+      "expires": null,
+      "src": "X / founder posts",
+      "srcUrl": "https://x.com/AvinashSingh_20/status/2120668261645971864",
+      "hot": false,
+      "isNew": false,
+      "tags": [
+        "founders",
+        "llm"
+      ],
+      "color": "#CC785C",
+      "color2": "#F0E1CF",
+      "icon": "anthropic",
+      "mono": "A",
+      "added": "2026-12-10"
+    },
+    {
+      "id": "mojoauth-bf2026",
+      "name": "MojoAuth 20% off",
+      "brand": "MojoAuth",
+      "cat": "perk",
+      "kind": "discount",
+      "value": "-20%",
+      "valueNote": "code BF2026",
+      "usd": 0,
+      "pitch": "Passwordless login: 20% off with BF2026 until Dec 15.",
+      "details": "MojoAuth's Black Friday code BF2026 still gives 20% off through December 15, 2026. The same code also works on sister product SSOJet (B2B single sign-on).",
+      "perks": [
+        "20% off",
+        "Also on SSOJet",
+        "Ends Dec 15"
+      ],
+      "steps": [
+        "Pick a plan on mojoauth.com",
+        "Enter BF2026 at checkout",
+        "Done before Dec 15"
+      ],
+      "url": "https://mojoauth.com",
+      "code": "BF2026",
+      "card": true,
+      "expires": "2026-12-15",
+      "src": "mojoauth.com",
+      "srcUrl": "https://mojoauth.com/blog/black-friday-deals",
+      "hot": true,
+      "isNew": false,
+      "tags": [
+        "auth",
+        "code"
+      ],
+      "color": "#5B5BD6",
+      "color2": "#A9A9F7",
+      "icon": null,
+      "mono": "Mj",
+      "added": "2026-12-10"
+    },
+    {
+      "id": "novita-referral",
+      "name": "Novita referral credits",
+      "brand": "Novita AI",
+      "cat": "perk",
+      "kind": "credits",
+      "value": "$10",
+      "valueNote": "each side",
+      "usd": 10,
+      "pitch": "Refer a friend and you both get $10 in LLM API credits.",
+      "details": "Novita AI's referral program gives $10 of API credit to both sides, capped at $500 per referrer. New users also get a documented first-time voucher.",
+      "perks": [
+        "$10 for you + friend",
+        "Up to $500 total",
+        "First-time voucher"
+      ],
+      "steps": [
+        "Sign up at novita.ai",
+        "Grab your referral link",
+        "Share it with your team"
+      ],
+      "url": "https://novita.ai",
+      "code": null,
+      "card": false,
+      "expires": null,
+      "src": "novita.ai",
+      "srcUrl": "https://blogs.novita.ai/free-llm-api-comparison-2026/",
+      "hot": false,
+      "isNew": false,
+      "tags": [
+        "referral",
+        "llm"
+      ],
+      "color": "#16A34A",
+      "color2": "#86EFAC",
+      "icon": null,
+      "mono": "Nv",
+      "added": "2026-12-10"
+    },
+    {
+      "id": "retool-holiday",
+      "name": "Holiday Shipping Spree",
+      "brand": "Retool",
+      "cat": "perk",
+      "kind": "program",
+      "value": "Prizes",
+      "valueNote": "December",
+      "usd": 0,
+      "pitch": "Ship internal tools all December and compete for prizes.",
+      "details": "Retool's Holiday Shipping Spree is a December build challenge: ship apps on Retool's free plan and compete for prizes. Not a discount, but free stuff.",
+      "perks": [
+        "Free plan works",
+        "Prizes",
+        "Runs all December"
+      ],
+      "steps": [
+        "Read the Retool blog post",
+        "Build on the free plan",
+        "Submit before the deadline"
+      ],
+      "url": "https://retool.com/blog/holiday-shipping-spree",
+      "code": null,
+      "card": false,
+      "expires": "2026-12-31",
+      "src": "retool.com",
+      "srcUrl": "https://retool.com/blog/holiday-shipping-spree",
+      "hot": false,
+      "isNew": true,
+      "tags": [
+        "challenge"
+      ],
+      "color": "#1A1A1A",
+      "color2": "#F5A623",
+      "icon": "retool",
+      "mono": "Rt",
+      "added": "2026-12-10"
+    },
+    {
+      "id": "perplexity-partners",
+      "name": "Perplexity Pro via partners",
+      "brand": "Perplexity",
+      "cat": "perk",
+      "kind": "free",
+      "value": "12 mo",
+      "valueNote": "Pro, regional",
+      "usd": 200,
+      "pitch": "A free year of Perplexity Pro through Xfinity (US) or Airtel (India).",
+      "details": "Xfinity customers in the US and Airtel users in India can claim a year of Perplexity Pro through partner programs. Check your provider's rewards app.",
+      "perks": [
+        "12 months of Pro",
+        "Xfinity or Airtel",
+        "Check your rewards app"
+      ],
+      "steps": [
+        "Open your Xfinity or Airtel Thanks app",
+        "Find the Perplexity offer",
+        "Link your Perplexity account"
+      ],
+      "url": "https://www.perplexity.ai/pro",
+      "code": null,
+      "card": false,
+      "expires": null,
+      "src": "Tom's Guide / Digit",
+      "srcUrl": "https://www.tomsguide.com/ai/perplexity/how-to-get-perplexity-pro-for-free-3-ways-you-can-get-a-year-at-no-cost",
+      "hot": false,
+      "isNew": false,
+      "tags": [
+        "regional"
+      ],
+      "color": "#20808D",
+      "color2": "#9BE7F0",
+      "icon": "perplexity",
+      "mono": "Px",
+      "added": "2026-12-10"
+    }
+  ]
+}

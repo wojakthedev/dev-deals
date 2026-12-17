@@ -1,0 +1,246 @@
+{
+  "source": "Hacker News via Algolia",
+  "updated": "2026-12-10T16:18:37.122Z",
+  "items": [
+    {
+      "id": "50718402",
+      "title": "Amazon Ergo: A fast, cost-effective open-weights model",
+      "url": "https://www.aboutamazon.com/amazon-ergo",
+      "hn": "https://news.ycombinator.com/item?id=50718402",
+      "points": 1839,
+      "comments": 717,
+      "at": "2026-12-01T17:52:30Z",
+      "host": "aboutamazon.com"
+    },
+    {
+      "id": "50748168",
+      "title": "How far behind are open-weight models?",
+      "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
+      "hn": "https://news.ycombinator.com/item?id=50748168",
+      "points": 832,
+      "comments": 633,
+      "at": "2026-12-03T16:22:57Z",
+      "host": "sebastianraschka.com"
+    },
+    {
+      "id": "50747624",
+      "title": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model",
+      "url": "https://github.com/MiniMax-AI/MiniMax-M4",
+      "hn": "https://news.ycombinator.com/item?id=50747624",
+      "points": 569,
+      "comments": 206,
+      "at": "2026-12-03T15:52:34Z",
+      "host": "github.com"
+    },
+    {
+      "id": "50718410",
+      "title": "Amazon releases its first open-weight model, Ergo",
+      "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
+      "hn": "https://news.ycombinator.com/item?id=50718410",
+      "points": 177,
+      "comments": 4,
+      "at": "2026-12-01T17:52:57Z",
+      "host": "techcrunch.com"
+    },
+    {
+      "id": "50838343",
+      "title": "Show HN: 24M open-weight on-device voice ASR and MT models for any device",
+      "url": "https://huggingface.co/voxnexusai",
+      "hn": "https://news.ycombinator.com/item?id=50838343",
+      "points": 3,
+      "comments": 2,
+      "at": "2026-12-10T14:03:02Z",
+      "host": "huggingface.co"
+    },
+    {
+      "id": "50836589",
+      "title": "Ideogram – First open-weight image model for precise edits",
+      "url": "https://ideogram.ai/models/4.6-dev/",
+      "hn": "https://news.ycombinator.com/item?id=50836589",
+      "points": 5,
+      "comments": 0,
+      "at": "2026-12-10T11:12:37Z",
+      "host": "ideogram.ai"
+    },
+    {
+      "id": "50825231",
+      "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
+      "url": "https://techgenerous.com",
+      "hn": "https://news.ycombinator.com/item?id=50825231",
+      "points": 5,
+      "comments": 3,
+      "at": "2026-12-09T17:00:32Z",
+      "host": "techgenerous.com"
+    },
+    {
+      "id": "50754944",
+      "title": "Certificate Transparency Search: All CT Logs, Free JSON API",
+      "url": "https://ctlogs.dev/",
+      "hn": "https://news.ycombinator.com/item?id=50754944",
+      "points": 41,
+      "comments": 3,
+      "at": "2026-12-04T01:05:36Z",
+      "host": "ctlogs.dev"
+    },
+    {
+      "id": "50718441",
+      "title": "Amazon Ergo open weight foundation model is now available on Amazon Bedrock",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-ergo-open-weight-foundation-model-amazon-bedrock/",
+      "hn": "https://news.ycombinator.com/item?id=50718441",
+      "points": 26,
+      "comments": 2,
+      "at": "2026-12-01T17:55:18Z",
+      "host": "aws.amazon.com"
+    },
+    {
+      "id": "50796763",
+      "title": "Show HN: Photon – a tiny open-weights model that flags log anomalies on a CPU",
+      "url": "https://superlog.sh/blog/introducing-photon",
+      "hn": "https://news.ycombinator.com/item?id=50796763",
+      "points": 6,
+      "comments": 3,
+      "at": "2026-12-07T15:58:09Z",
+      "host": "superlog.sh"
+    },
+    {
+      "id": "50588396",
+      "title": "Anyone can easily use private, open weight models",
+      "url": "https://micahflee.com/heres-how-anyone-can-easily-use-private-open-weight-models/",
+      "hn": "https://news.ycombinator.com/item?id=50588396",
+      "points": 29,
+      "comments": 8,
+      "at": "2026-11-21T12:11:54Z",
+      "host": "micahflee.com"
+    },
+    {
+      "id": "50829819",
+      "title": "Vercel: Open-weight models went from 7% to 62% of AI Gateway tokens in 2026",
+      "url": "https://vercel.com/blog/the-state-of-production-ai-in-2026",
+      "hn": "https://news.ycombinator.com/item?id=50829819",
+      "points": 3,
+      "comments": 0,
+      "at": "2026-12-09T22:16:17Z",
+      "host": "vercel.com"
+    },
+    {
+      "id": "50810320",
+      "title": "Open-weight models don't read PDFs. Their providers do, differently",
+      "url": "https://olivares.cl/blog/2026/12/07/open-weight-models-don-t-read-pdfs-their-providers-do-differently/",
+      "hn": "https://news.ycombinator.com/item?id=50810320",
+      "points": 6,
+      "comments": 0,
+      "at": "2026-12-08T16:19:39Z",
+      "host": "olivares.cl"
+    },
+    {
+      "id": "50713441",
+      "title": "Free pilot: BitSong AI, a music generator studio built on an open-weight model",
+      "url": "https://news.ycombinator.com/item?id=50713441",
+      "hn": "https://news.ycombinator.com/item?id=50713441",
+      "points": 9,
+      "comments": 5,
+      "at": "2026-12-01T11:13:25Z",
+      "host": "news.ycombinator.com"
+    },
+    {
+      "id": "50828051",
+      "title": "Ideogram 4.6 Dev: Open-Weights Image Editing Model",
+      "url": "https://ideogram.ai/models/4.6-dev/",
+      "hn": "https://news.ycombinator.com/item?id=50828051",
+      "points": 3,
+      "comments": 0,
+      "at": "2026-12-09T20:04:55Z",
+      "host": "ideogram.ai"
+    },
+    {
+      "id": "50722022",
+      "title": "Why Open-Weight AI Models Are Critical for Freedom – Journal of Democracy",
+      "url": "https://www.journalofdemocracy.org/online-exclusive/why-open-weight-ai-models-are-critical-for-freedom/",
+      "hn": "https://news.ycombinator.com/item?id=50722022",
+      "points": 12,
+      "comments": 1,
+      "at": "2026-12-01T22:33:58Z",
+      "host": "journalofdemocracy.org"
+    },
+    {
+      "id": "50613084",
+      "title": "Kolibri 1.1: English-German open-weight model with sparse attention",
+      "url": "https://aleph-alpha.com/en/blog/kolibri-1-1/",
+      "hn": "https://news.ycombinator.com/item?id=50613084",
+      "points": 19,
+      "comments": 2,
+      "at": "2026-11-23T15:08:43Z",
+      "host": "aleph-alpha.com"
+    },
+    {
+      "id": "50623038",
+      "title": "Show HN: FireVoice, free open-source voice studio on your own GPU",
+      "url": "https://firevoice.fabwaseem.com",
+      "hn": "https://news.ycombinator.com/item?id=50623038",
+      "points": 15,
+      "comments": 3,
+      "at": "2026-11-24T02:58:20Z",
+      "host": "firevoice.fabwaseem.com"
+    },
+    {
+      "id": "50614327",
+      "title": "Show HN: A free creative suite, built in Rust, for AI collaboration",
+      "url": "https://codeyam.com/apps/cadyam",
+      "hn": "https://news.ycombinator.com/item?id=50614327",
+      "points": 5,
+      "comments": 8,
+      "at": "2026-11-23T16:17:11Z",
+      "host": "codeyam.com"
+    },
+    {
+      "id": "50718438",
+      "title": "AWS Reveals Open-Weight Model Ergo",
+      "url": "https://huggingface.co/Amazon-FMR/Ergo",
+      "hn": "https://news.ycombinator.com/item?id=50718438",
+      "points": 10,
+      "comments": 1,
+      "at": "2026-12-01T17:55:08Z",
+      "host": "huggingface.co"
+    },
+    {
+      "id": "50812305",
+      "title": "World Labs Atlas model will be open weights: Reconstruct and generate 3D worlds",
+      "url": "https://twitter.com/theworldlabs/status/2130362451237748764",
+      "hn": "https://news.ycombinator.com/item?id=50812305",
+      "points": 3,
+      "comments": 0,
+      "at": "2026-12-08T18:28:39Z",
+      "host": "twitter.com"
+    },
+    {
+      "id": "50718595",
+      "title": "Show HN: Qualia: real, creative autoresearch agents and 50 free GPU-hours",
+      "url": "https://news.ycombinator.com/item?id=50718595",
+      "hn": "https://news.ycombinator.com/item?id=50718595",
+      "points": 4,
+      "comments": 2,
+      "at": "2026-12-01T18:05:57Z",
+      "host": "news.ycombinator.com"
+    },
+    {
+      "id": "50731239",
+      "title": "A 44M open-weights model for log anomalies that works on logs it has never seen",
+      "url": "https://superlog.sh/blog/introducing-photon",
+      "hn": "https://news.ycombinator.com/item?id=50731239",
+      "points": 3,
+      "comments": 2,
+      "at": "2026-12-02T16:21:38Z",
+      "host": "superlog.sh"
+    },
+    {
+      "id": "50699128",
+      "title": "Chinese giants use only local tech on best open-weight model to date",
+      "url": "https://www.theregister.com/ai-and-ml/2026/11/30/chinese-giants-use-only-local-tech-on-best-open-weight-model-to-date/5313239",
+      "hn": "https://news.ycombinator.com/item?id=50699128",
+      "points": 6,
+      "comments": 1,
+      "at": "2026-11-30T12:51:10Z",
+      "host": "theregister.com"
+    }
+  ]
+}

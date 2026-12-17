@@ -1,0 +1,519 @@
+[
+ {
+  "name": "Oracle Cloud Always Free",
+  "url": "https://www.oracle.com/cloud/free/",
+  "type": "vps",
+  "card": "yes",
+  "tag": "VPS",
+  "key": "2 OCPUs + 12 GB RAM total (Ampere A1)",
+  "blurb": "The biggest free VPS deal. Real VMs with a public IP and no time limit.",
+  "pills": [
+   "Card needed"
+  ],
+  "specs": {
+   "Arm VM": "2 OCPUs + 12 GB RAM total (Ampere A1)",
+   "AMD VM": "up to 2 × E2.1.Micro, 1 GB RAM each",
+   "Disk": "200 GB boot + block storage total",
+   "Extras": "5 volume backups, 1 network load balancer"
+  },
+  "catch": "Card needed to verify you (a temporary hold, no charge; no prepaid or virtual cards). Idle VMs can be reclaimed if CPU, network and (on Arm) memory stay under 20% for 7 days. One account per person.",
+  "steps": [
+   "Sign up at oracle.com/cloud/free and verify with a credit or debit card.",
+   "In the Console open Compute → Instances → Create instance.",
+   "Click Change shape and pick an Always Free shape: VM.Standard.A1.Flex (Arm, up to 2 OCPU / 12 GB) or VM.Standard.E2.1.Micro (AMD).",
+   "Paste your SSH public key (or let it make one), then create. Copy the public IP.",
+   "Log in. On Ubuntu images the user is ubuntu."
+  ]
+ },
+ {
+  "name": "Google Cloud e2-micro",
+  "url": "https://cloud.google.com/free/docs/free-cloud-features",
+  "type": "vps",
+  "card": "yes",
+  "tag": "VPS",
+  "key": "1 non-preemptible e2-micro per month",
+  "blurb": "One small always-on Linux VM every month on Google's Free Tier.",
+  "pills": [
+   "Card needed"
+  ],
+  "specs": {
+   "VM": "1 non-preemptible e2-micro per month",
+   "Regions": "us-west1, us-central1, us-east1 only",
+   "Disk": "30 GB-months standard persistent disk",
+   "Traffic": "1 GB outbound from North America / month"
+  },
+  "catch": "A card or other payment method is required at sign-up. Only those 3 US regions are free, and outbound traffic past 1 GB is billed. GPUs are never free.",
+  "steps": [
+   "Sign up for Google Cloud and add a payment method.",
+   "Install the gcloud CLI (or use Cloud Shell, it already has it) and pick your project.",
+   "Create the free VM in a free region with a standard disk.",
+   "SSH in."
+  ]
+ },
+ {
+  "name": "InstaBox",
+  "url": "https://instabox.sh/pricing",
+  "type": "dev",
+  "card": "?",
+  "tag": "Dev boxes",
+  "key": "1 machine, 4 vCPU / 8 GiB",
+  "blurb": "A cloud Linux machine for you or your AI agent, started with one command. Docker, Node, Python, Go and a desktop come preinstalled.",
+  "pills": [
+   "Card: not stated"
+  ],
+  "specs": {
+   "Machine": "1 machine, 4 vCPU / 8 GiB",
+   "Disk": "20 GiB disk",
+   "Snapshots": "5",
+   "Traffic": "100 GiB egress / month"
+  },
+  "catch": "Pauses after 30 minutes idle. Each run starts with a 120 minute cap that grows with use up to 480 minutes. Upload speed is capped at about 50 Mbit/s after a burst.",
+  "steps": [
+   "Install the CLI. The same command signs you in.",
+   "Start a machine.",
+   "Open a shell on it, or run one command.",
+   "Pause it when you're done. Files, memory and processes are kept."
+  ]
+ },
+ {
+  "name": "GitHub Codespaces",
+  "url": "https://docs.github.com/en/billing/concepts/product-billing/github-codespaces",
+  "type": "dev",
+  "card": "no",
+  "tag": "Dev boxes",
+  "key": "120 hrs / month (GitHub Free)",
+  "blurb": "A cloud dev container for any repo, in the browser or over SSH. Every personal GitHub account gets a free quota.",
+  "pills": [
+   "No card"
+  ],
+  "specs": {
+   "Compute": "120 hrs / month (GitHub Free)",
+   "Storage": "15 GB-month",
+   "GitHub Pro": "180 hrs + 20 GB-month"
+  },
+  "catch": "Bigger machines burn the quota faster (cost grows with core count). Without a payment method on file, usage just stops when the quota runs out. Org plans get no free quota.",
+  "steps": [
+   "Install the GitHub CLI and log in.",
+   "Create a codespace for one of your repos.",
+   "SSH into it (or open it from the repo's Code → Codespaces tab).",
+   "Stop it when you're done so it doesn't use your hours."
+  ]
+ },
+ {
+  "name": "Google Cloud Shell",
+  "url": "https://cloud.google.com/shell/pricing",
+  "type": "dev",
+  "card": "?",
+  "tag": "Dev boxes",
+  "key": "free with a Google Cloud account",
+  "blurb": "A free Debian VM in your browser with 5 GB of home folder that stays between sessions.",
+  "pills": [
+   "Card: not stated"
+  ],
+  "specs": {
+   "Price": "free with a Google Cloud account",
+   "Home": "5 GB persistent $HOME",
+   "Quota": "50 hours / week",
+   "Session": "up to 12 hours"
+  },
+  "catch": "For interactive use only. The VM is thrown away after 40 minutes of inactivity, and $HOME is deleted if you don't open Cloud Shell for 120 days. Mining and network scanning break the terms.",
+  "steps": [
+   "Open shell.cloud.google.com and sign in with your Google account.",
+   "Wait for the session to start. You get a Debian terminal with the gcloud CLI ready.",
+   "Keep files you care about under ~ (your 5 GB $HOME). Everything else resets.",
+   "Check your weekly hours from Session information → Usage quota."
+  ]
+ },
+ {
+  "name": "Fly.io",
+  "url": "https://fly.io/docs/about/pricing/",
+  "type": "apps",
+  "card": "no",
+  "tag": "Apps & containers",
+  "key": "$1 of credit",
+  "blurb": "Runs your Docker image as small VMs (Machines) close to users. New accounts start on the Free plan.",
+  "pills": [
+   "No card"
+  ],
+  "specs": {
+   "No card": "$1 of credit",
+   "With a card": "$5 of usage every month",
+   "Limit": "up to 3 Machines",
+   "Always free": "10 GB snapshots, shared IPv4, inbound data"
+  },
+  "catch": "The cheapest always-on Machine (256 MB) costs $2.19 per 30 days, so $1 alone won't keep one up all month. The $5 monthly usage needs a card.",
+  "steps": [
+   "Install flyctl.",
+   "Create your account.",
+   "In your app folder (with a Dockerfile or a supported framework), create the app.",
+   "Ship updates."
+  ]
+ },
+ {
+  "name": "Render",
+  "url": "https://render.com/docs/free",
+  "type": "apps",
+  "card": "?",
+  "tag": "Apps & containers",
+  "key": "512 MB RAM, $0/month",
+  "blurb": "Push a repo or a Docker image and get a free web service with HTTPS.",
+  "pills": [
+   "Card: not stated"
+  ],
+  "specs": {
+   "Web service": "512 MB RAM, $0/month",
+   "Hours": "750 free instance hours / month",
+   "Also free": "Postgres and Key Value instances"
+  },
+  "catch": "A free web service sleeps after 15 minutes without traffic and takes about a minute to wake. Local files are lost when it sleeps. Free Postgres expires 30 days after you create it.",
+  "steps": [
+   "Sign up at render.com.",
+   "In the Dashboard click New → Web Service and connect your repo (or pick an image).",
+   "Under compute plan choose Free.",
+   "Deploy. Render gives the service its own public URL."
+  ]
+ },
+ {
+  "name": "Koyeb",
+  "url": "https://www.koyeb.com/docs/reference/instances",
+  "type": "apps",
+  "card": "?",
+  "tag": "Apps & containers",
+  "key": "512 MB RAM, 0.1 vCPU, 2 GB SSD",
+  "blurb": "One free instance for a web service, deployed from Git or a Docker image.",
+  "pills": [
+   "Card: not stated"
+  ],
+  "specs": {
+   "Instance": "512 MB RAM, 0.1 vCPU, 2 GB SSD",
+   "Limit": "1 free instance per organization",
+   "Regions": "Frankfurt or Washington, D.C."
+  },
+  "catch": "Web services only, no workers, no volumes, no custom scaling. It scales to zero after 1 hour without traffic.",
+  "steps": [
+   "Sign up at koyeb.com.",
+   "Create a Web Service from your GitHub repo or a Docker image.",
+   "Pick the Free instance and the Frankfurt or Washington, D.C. region.",
+   "Deploy and watch the build logs."
+  ]
+ },
+ {
+  "name": "Railway",
+  "url": "https://docs.railway.com/reference/pricing/free-trial",
+  "type": "apps",
+  "card": "no",
+  "tag": "Apps & containers",
+  "key": "$1 of usage every month",
+  "blurb": "Deploy apps and one-click databases (Postgres, Redis, MySQL, MongoDB) with no card.",
+  "pills": [
+   "No card"
+  ],
+  "specs": {
+   "Credit": "$1 of usage every month",
+   "Projects": "1 project, up to 3 services",
+   "Per service": "up to 1 vCPU / 0.5 GB RAM",
+   "Storage": "1 volume (0.5 GB) + 1 bucket (10 GB)"
+  },
+  "catch": "Services sleep after 5 to 10 minutes with no outbound traffic and wake on the next request. When the $1 is used up, services stop until next month. New accounts also get a one-time $5, 30-day trial.",
+  "steps": [
+   "Install the CLI.",
+   "Log in.",
+   "In your project folder, create a project.",
+   "Deploy it."
+  ]
+ },
+ {
+  "name": "Back4App Containers",
+  "url": "https://www.back4app.com/pricing/container-as-a-service",
+  "type": "apps",
+  "card": "no",
+  "tag": "Apps & containers",
+  "key": "0.25 shared CPU",
+  "blurb": "Run any Docker container from a GitHub repo, free, no card.",
+  "pills": [
+   "No card"
+  ],
+  "specs": {
+   "CPU": "0.25 shared CPU",
+   "RAM": "256 MB",
+   "Traffic": "100 GB transfer",
+   "Region": "USA"
+  },
+  "catch": "Small: 256 MB RAM and a quarter of a shared CPU. Community support only.",
+  "steps": [
+   "Sign up at back4app.com (no card).",
+   "Open containers.back4app.com and click New container.",
+   "Connect GitHub and pick a repo that has a Dockerfile.",
+   "Deploy and watch the logs. The app gets a public URL."
+  ]
+ },
+ {
+  "name": "Northflank Sandbox",
+  "url": "https://northflank.com/pricing",
+  "type": "apps",
+  "card": "yes",
+  "tag": "Apps & containers",
+  "key": "up to $20 / month of resources",
+  "blurb": "Free sandbox for services, cron jobs and a database. Does not sleep.",
+  "pills": [
+   "Card needed"
+  ],
+  "specs": {
+   "Credit": "up to $20 / month of resources",
+   "Includes": "2 services, 2 jobs, 1 database",
+   "Uptime": "always on, no sleeping"
+  },
+  "catch": "A valid payment method is required to stop abuse. The card is only verified, not charged, unless you go past the free resources.",
+  "steps": [
+   "Sign up at northflank.com and add a card for verification.",
+   "Create a project, then a service from your Git repo or a Docker image.",
+   "Pick a small plan that fits inside the free resources.",
+   "Deploy. You get a code.run URL with free TLS."
+  ]
+ },
+ {
+  "name": "Wasmer Edge",
+  "url": "https://wasmer.io/pricing",
+  "type": "apps",
+  "card": "no",
+  "tag": "Apps & containers",
+  "key": "150 GB / month",
+  "blurb": "Free Hobby plan for sites and apps, WordPress included, on a global edge network.",
+  "pills": [
+   "No card"
+  ],
+  "specs": {
+   "Bandwidth": "150 GB / month",
+   "CPU": "6 active CPU hours / month",
+   "Seats": "1",
+   "Deploy": "repo import with CI/CD"
+  },
+  "catch": "Personal, noncommercial projects only (ads count as commercial). If you go over a limit the app is paused until the allowance resets.",
+  "steps": [
+   "Install the Wasmer CLI.",
+   "Log in or create an account.",
+   "From your app folder, deploy. It walks you through creating the app."
+  ]
+ },
+ {
+  "name": "Cloudflare Workers",
+  "url": "https://developers.cloudflare.com/workers/platform/pricing/",
+  "type": "apps",
+  "card": "?",
+  "tag": "Apps & containers",
+  "key": "100,000 / day",
+  "blurb": "Serverless code on Cloudflare's network. Good for APIs, webhooks and bot backends.",
+  "pills": [
+   "Card: not stated"
+  ],
+  "specs": {
+   "Requests": "100,000 / day",
+   "CPU": "10 ms per request",
+   "Memory": "128 MB",
+   "KV": "100k reads, 1k writes / day, 1 GB"
+  },
+  "catch": "Not a server: no SSH and no long-running process, and each request gets 10 ms of CPU time.",
+  "steps": [
+   "Create a Worker project (needs Node.js).",
+   "Go into the folder and test locally.",
+   "Deploy. It asks you to log in to Cloudflare the first time."
+  ]
+ },
+ {
+  "name": "Serv00",
+  "url": "https://www.serv00.com/",
+  "type": "shell",
+  "card": "?",
+  "tag": "Web & shell",
+  "key": "3 GB SSD",
+  "blurb": "Free shared hosting with SSH access, cron, databases and your own ports. No ads.",
+  "pills": [
+   "Card: not stated"
+  ],
+  "specs": {
+   "Disk": "3 GB SSD",
+   "RAM": "512 MB",
+   "Limits": "15 processes, 3 TCP/UDP ports, 100 sites",
+   "Databases": "10 MySQL, 3 PostgreSQL, 3 MongoDB"
+  },
+  "catch": "A shared account, not root. Support is forum only and there is no SLA. Servers are in the EU.",
+  "steps": [
+   "Create an account at serv00.com.",
+   "SSH in with your account login (SSH and SSH tunneling are included).",
+   "Use the web panel to add sites, databases, ports and cron jobs.",
+   "Your site runs on a free subdomain with Let's Encrypt."
+  ]
+ },
+ {
+  "name": "alwaysdata Free",
+  "url": "https://www.alwaysdata.com/en/pricing/",
+  "type": "shell",
+  "card": "?",
+  "tag": "Web & shell",
+  "key": "1 GB SSD",
+  "blurb": "A small hosting plan that is free for life and ad-free, with email on your own domain.",
+  "pills": [
+   "Card: not stated"
+  ],
+  "specs": {
+   "Disk": "1 GB SSD",
+   "RAM": "256 MB",
+   "CPU": "¼",
+   "Backups": "3 days"
+  },
+  "catch": "Tiny: 1 GB disk and 256 MB RAM. Meant for personal projects.",
+  "steps": [
+   "Register at alwaysdata.com and choose the Free plan.",
+   "In the admin panel add a site and set how it runs.",
+   "Upload your files, then open the site's address."
+  ]
+ },
+ {
+  "name": "Vortexa Cloud",
+  "url": "https://admin.vortexa.cloud/products/discord-bots/free-nodejs-plan",
+  "type": "bots",
+  "card": "?",
+  "tag": "Bots & game servers",
+  "key": "$0.00",
+  "blurb": "Free Node.js, Java and Lavalink plans for Discord bots and small apps.",
+  "pills": [
+   "Card: not stated"
+  ],
+  "specs": {
+   "Price": "$0.00",
+   "RAM": "256 MB",
+   "CPU": "25%",
+   "Storage": "2048 MB"
+  },
+  "catch": "One free account per person and one Discord bot per server. The free tier is tied to ad partners, so adult content and ad blockers are banned.",
+  "steps": [
+   "Open the free plan page (Node.js, Java or Lavalink) and order it for $0.00.",
+   "Create an account when asked.",
+   "Upload your bot files in the panel and set the start command.",
+   "Start it and watch the console."
+  ]
+ },
+ {
+  "name": "Weirdhost",
+  "url": "https://weirdhost.xyz/",
+  "type": "bots",
+  "card": "?",
+  "tag": "Bots & game servers",
+  "key": "4 GB",
+  "blurb": "Korean host with free Minecraft Java servers and free Python / Node.js bot servers.",
+  "pills": [
+   "Card: not stated"
+  ],
+  "specs": {
+   "RAM": "4 GB",
+   "Storage": "15 GB",
+   "Runs": "Minecraft Java, Python, Node.js",
+   "Extra": "free DDoS protection"
+  },
+  "catch": "You must renew by hand. Minecraft: every 24 hours, deleted after 120 hours without renewal. Python / Node.js: every week, deleted after more than a week. Site and docs are in Korean.",
+  "steps": [
+   "Make an account at weirdhost.xyz.",
+   "For a bot, open hub.weirdhost.xyz and pick Node.js or Python.",
+   "Click 서버 만들기 (Create server) and wait a moment.",
+   "Upload your code with the web uploader or SFTP, then press start.",
+   "Come back and renew on time (24 h for Minecraft, weekly for bots)."
+  ]
+ },
+ {
+  "name": "HidenCloud Free",
+  "url": "https://www.hidencloud.com/free-server",
+  "type": "bots",
+  "card": "?",
+  "tag": "Bots & game servers",
+  "key": "2 cores, Arm64 (Cobalt 100)",
+  "blurb": "A free weekly server for Minecraft, Discord bots, Node.js, Python or C#.",
+  "pills": [
+   "Card: not stated"
+  ],
+  "specs": {
+   "CPU": "2 cores, Arm64 (Cobalt 100)",
+   "RAM": "3 GB DDR5 + 1.5 GB swap",
+   "Disk": "15 GB + 10 GB backup",
+   "Extras": "2 databases, 2 ports"
+  },
+  "catch": "One free server per person. You press renew in the dashboard every week. It is Arm64, so x86-only software won't run, and only Minecraft among games.",
+  "steps": [
+   "Sign up at hidencloud.com and open the dashboard.",
+   "Create the free server and choose what it runs (Minecraft, Node.js, Python or C#).",
+   "Upload your files and press Start.",
+   "Each week press the renew button so it keeps running."
+  ]
+ },
+ {
+  "name": "HN Hosting",
+  "url": "https://hnhost.net/",
+  "type": "bots",
+  "card": "?",
+  "tag": "Bots & game servers",
+  "key": "$0, no end date",
+  "blurb": "Free Pterodactyl panel hosting for small Minecraft servers, Discord bots (Node.js, Go, Java, Python), databases and Nginx sites.",
+  "pills": [
+   "Card: not stated"
+  ],
+  "specs": {
+   "Price": "$0, no end date",
+   "RAM": "2048 MB",
+   "Storage": "5120 MB",
+   "Extras": "5 backups, 3 TB bandwidth"
+  },
+  "catch": "Self-service: they don't promise your data is safe and servers go down for maintenance. Site is in Chinese; news and help are on their Discord.",
+  "steps": [
+   "Open hnhost.net and click 開啟你的「免費伺服器」之旅 (start your free server).",
+   "Create your server in the Pterodactyl panel and pick the egg (Node.js, Python, Minecraft...).",
+   "Upload files, set the startup command and start it."
+  ]
+ },
+ {
+  "name": "MCServerHost",
+  "url": "https://www.mcserverhost.com/",
+  "type": "bots",
+  "card": "no",
+  "tag": "Bots & game servers",
+  "key": "4 GB",
+  "blurb": "A free Minecraft server with plugins, modpacks, SFTP and a full panel.",
+  "pills": [
+   "No card"
+  ],
+  "specs": {
+   "RAM": "4 GB",
+   "Setup": "under 60 seconds",
+   "Access": "file manager, console, SFTP"
+  },
+  "catch": "Free servers sleep when nobody is on (auto-start brings them back). Only paid servers run 24/7.",
+  "steps": [
+   "Sign up at mcserverhost.com (no card).",
+   "Click Create Server and pick the free plan.",
+   "Choose your server software (Paper, Spigot, Forge, Fabric) and version.",
+   "Start it and share the address with friends."
+  ]
+ },
+ {
+  "name": "FreeMCHost",
+  "url": "https://freemchost.com/",
+  "type": "bots",
+  "card": "no",
+  "tag": "Bots & game servers",
+  "key": "1 vCPU, 1 GB storage",
+  "blurb": "Three free Minecraft plans with no card: Free, Free (mini) and Free (fast).",
+  "pills": [
+   "No card"
+  ],
+  "specs": {
+   "Free": "1 vCPU, 1 GB storage",
+   "Free (fast)": "1.5 vCPU, 768 MB storage",
+   "Free (mini)": "0.75 vCPU, 448 MB storage",
+   "RAM": "shared"
+  },
+  "catch": "Every free slot was full when we checked, so you join a queue. Free (mini) needs a manual renewal every 48 hours.",
+  "steps": [
+   "Create an account at freemchost.com (no payment details).",
+   "Pick a free plan and click Join the free queue.",
+   "When your slot opens, install plugins or a modpack and start the server."
+  ]
+ }
+]

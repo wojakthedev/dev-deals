@@ -1,0 +1,15 @@
+/*
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+  X-Frame-Options: SAMEORIGIN
+  Permissions-Policy: camera=(), microphone=(), geolocation=()
+
+/data/*
+  Cache-Control: public, max-age=600
+  Access-Control-Allow-Origin: *
+
+/brand/*
+  Cache-Control: public, max-age=86400
+
+/logos/*
+  Cache-Control: public, max-age=604800

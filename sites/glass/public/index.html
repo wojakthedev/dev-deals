@@ -1,0 +1,359 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>DevDeals: free AI credits, open models and dev perks in one store</title>
+<meta name="description" content="DevDeals tracks free AI API tiers, credit grants, open-weight models, GPU hours, hosting free tiers, student packs and startup credits. Grab what you need into one bag and claim it.">
+<meta name="theme-color" content="#F2F1EE">
+<meta property="og:type" content="website">
+<meta property="og:title" content="DevDeals: the developer deal store">
+<meta property="og:description" content="Free AI credits, open models, GPU hours and dev perks. Verified, sorted, ready to claim.">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&family=Inter+Tight:wght@400;500;600;700;800&display=swap">
+<link rel="stylesheet" href="/css/glass.css">
+<script>window.DD_SITE = 'glass';</script>
+<script src="/data/deals.js" defer></script>
+<script src="/js/core.js" defer></script>
+<script src="/js/app.js" defer></script>
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"}}</script>
+<script type="module" src="/js/hero3d.js"></script>
+</head>
+<body>
+<a class="skip" href="#store">Skip to the store</a>
+
+<div class="bg" aria-hidden="true">
+  <i class="blob b1"></i><i class="blob b2"></i><i class="blob b3"></i><i class="blob b4"></i>
+  <div class="grain"></div>
+</div>
+
+<header class="nav-wrap">
+  <nav class="nav glass" aria-label="Main">
+    <a class="brand" href="/" aria-label="DevDeals home">
+      <svg class="brand-mark" viewBox="0 0 64 64" width="30" height="30" aria-hidden="true"><path fill="currentColor" fill-rule="evenodd" transform="translate(2.25 0)" d="M21 9H33A23 23 0 0 1 33 55H21A2.5 2.5 0 0 1 18.9825 53.9763L3.9825 33.4763A2.5 2.5 0 0 1 3.9825 30.5237L18.9825 10.0237A2.5 2.5 0 0 1 21 9ZM23.4 32A4.4 4.4 0 1 0 14.6 32A4.4 4.4 0 1 0 23.4 32ZM32.83 44.16L43.83 22.16A2.6 2.6 0 0 0 39.17 19.84L28.17 41.84A2.6 2.6 0 0 0 32.83 44.16ZM48.6 40A3.6 3.6 0 1 0 41.4 40A3.6 3.6 0 1 0 48.6 40Z"/></svg>
+      <span>DevDeals</span>
+    </a>
+    <div class="nav-links">
+      <a href="/explore/">Explore</a>
+      <a href="/store/">Store</a>
+      <a href="/students/">Students</a>
+      <a href="/servers/">Servers</a>
+      <a href="/ai-apis/">AI APIs</a>
+      <a href="/#radar">Radar</a>
+    </div>
+    <div class="nav-actions">
+      <button class="search-btn" type="button" data-action="palette" aria-label="Search deals">
+        <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="M20 20l-4-4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+        <span>Search deals</span><kbd data-kbd>Ctrl K</kbd>
+      </button>
+      <button class="bag-btn" type="button" data-action="bag" aria-label="Open your bag">
+        <svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true"><path d="M6 8h12l-1 12H7L6 8z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M9 8V6.5a3 3 0 0 1 6 0V8" fill="none" stroke="currentColor" stroke-width="2"/></svg>
+        <span class="bag-label">Bag</span>
+        <b class="bag-count" data-bag-count>0</b>
+      </button>
+    </div>
+  </nav>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="hero-copy">
+      <p class="eyebrow glass"><i class="pulse" aria-hidden="true"></i><span><b data-stat="deals">0</b> live deals</span><span class="dot" aria-hidden="true"></span><span>checked <span data-stat="updated"></span></span></p>
+      <h1 class="display">
+        Every dev deal,<br>
+        <span class="sel"><em>grabbed</em><i class="h h1"></i><i class="h h2"></i><i class="h h3"></i><i class="h h4"></i><span class="sel-tag" aria-hidden="true"><svg viewBox="0 0 16 16" width="14" height="14"><path d="M2 1l11 6-5 1.5L6 14z" fill="currentColor"/></svg>you</span></span> in one bag.
+      </h1>
+      <p class="lede">Free AI API tiers, credit grants, open-weight models, GPU hours and student perks. Checked, sorted and ready to claim. Pick what you need, drop it in your bag, claim it all in one go.</p>
+      <form class="prompt glass" role="search" data-hero-search>
+        <span class="prompt-ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20"><path d="M12 2l1.8 6.2L20 10l-6.2 1.8L12 18l-1.8-6.2L4 10l6.2-1.8z" fill="currentColor"/></svg></span>
+        <input type="search" name="q" autocomplete="off" placeholder="Try “free GPU”, “students” or “open weights”" aria-label="Search the store">
+        <button type="submit" class="prompt-go" aria-label="Search">
+          <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+      </form>
+      <div class="quick" aria-label="Popular filters">
+        <button type="button" data-quick="nocard">No card needed</button>
+        <button type="button" data-quick="open">Open weights</button>
+        <button type="button" data-quick="student">For students</button>
+        <button type="button" data-quick="startup">$100K+ credits</button>
+      </div>
+      <a class="btn btn-dark explore-cta" href="/explore/"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><rect x="13.5" y="3.5" width="7" height="7" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><rect x="3.5" y="13.5" width="7" height="7" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><rect x="13.5" y="13.5" width="7" height="7" rx="2" fill="none" stroke="currentColor" stroke-width="2"/></svg>Explore all <b data-stat="deals">0</b> deals <span aria-hidden="true">→</span></a>
+    </div>
+
+    <div class="hero-stage" data-stage>
+      <div class="stage-ring" aria-hidden="true"></div>
+      <canvas id="hero3d" aria-hidden="true"></canvas>
+      <div class="stage-fallback" aria-hidden="true">
+        <svg viewBox="0 0 64 64" width="220" height="220"><defs><linearGradient id="fbg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFB38A"/><stop offset=".5" stop-color="#C9A8FF"/><stop offset="1" stop-color="#7CC6FF"/></linearGradient></defs><path fill="url(#fbg)" fill-rule="evenodd" transform="translate(2.25 0)" d="M21 9H33A23 23 0 0 1 33 55H21A2.5 2.5 0 0 1 18.9825 53.9763L3.9825 33.4763A2.5 2.5 0 0 1 3.9825 30.5237L18.9825 10.0237A2.5 2.5 0 0 1 21 9ZM23.4 32A4.4 4.4 0 1 0 14.6 32A4.4 4.4 0 1 0 23.4 32ZM32.83 44.16L43.83 22.16A2.6 2.6 0 0 0 39.17 19.84L28.17 41.84A2.6 2.6 0 0 0 32.83 44.16ZM48.6 40A3.6 3.6 0 1 0 41.4 40A3.6 3.6 0 1 0 48.6 40Z"/></svg>
+      </div>
+      <div class="tiles" data-hero-tiles></div>
+    </div>
+
+    <dl class="stats">
+      <div class="stat"><dt>Credits tracked</dt><dd data-count="usd">$0</dd></div>
+      <div class="stat"><dt>No card needed</dt><dd data-count="nocard">0</dd></div>
+      <div class="stat"><dt>Open models</dt><dd data-count="open">0</dd></div>
+      <div class="stat"><dt>New this week</dt><dd data-count="fresh">0</dd></div>
+    </dl>
+  </section>
+
+  <section id="picks" class="section picks">
+    <header class="sec-head">
+      <div>
+        <p class="kicker">N° 01 <span>Top picks</span></p>
+        <h2>The <em>premium</em> cards.</h2>
+        <p class="sec-sub">The biggest and freshest offers right now. Swipe through, grab the ones you want.</p>
+      </div>
+      <div class="arrows">
+        <button type="button" class="arrow" data-rail="-1" aria-label="Previous picks"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M15 6l-6 6 6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+        <button type="button" class="arrow" data-rail="1" aria-label="Next picks"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M9 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+      </div>
+    </header>
+    <div class="rail" data-picks tabindex="0" aria-label="Top picks, scroll sideways"></div>
+  </section>
+
+  <section class="brands" aria-label="Brands with live deals">
+    <p class="brands-label">Deals from</p>
+    <div class="marquee"><div class="marquee-track" data-brands></div></div>
+  </section>
+
+  <section id="explore" class="section xph-wrap" aria-labelledby="xph-title">
+    <div class="xp-home">
+      <aside class="xph-side" aria-label="Explore by category">
+        <p class="xp-label">Categories</p>
+        <div class="xp-cats" data-xph-cats></div>
+      </aside>
+      <div class="xph-main">
+        <div class="xph-head">
+          <span class="xp-head-ico" data-xph-ico aria-hidden="true"></span>
+          <div class="xph-copy">
+            <h2 id="xph-title" data-xph-title>All deals</h2>
+            <p><span data-xph-blurb>Every deal in DevDeals.</span> · <span data-xph-n></span></p>
+          </div>
+          <a class="xph-open" href="/explore/" data-xph-open>Explore all <span aria-hidden="true">→</span></a>
+        </div>
+        <div class="xp-grid" data-xph-grid></div>
+        <a class="xp-more xph-more" href="/explore/" data-xph-more>See every deal in Explore</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="store" class="section store">
+    <header class="sec-head">
+      <div>
+        <p class="kicker">N° 02 <span>The store</span></p>
+        <h2>Pick your <em>freebies</em>.</h2>
+        <p class="sec-sub" data-cat-blurb>Everything we track, in one shelf. Each category has its own page.</p>
+      </div>
+      <a class="btn btn-glass store-all" href="/explore/">Explore everything <span aria-hidden="true">→</span></a>
+    </header>
+
+    <div class="cats" role="tablist" aria-label="Categories" data-cats></div>
+
+    <div class="toolbar glass">
+      <label class="tb-search">
+        <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="M20 20l-4-4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+        <input type="search" placeholder="Search deals, brands, tags" data-store-q aria-label="Search deals">
+      </label>
+      <label class="tb-select">
+        <span>Type</span>
+        <select data-store-kind aria-label="Deal type"></select>
+      </label>
+      <label class="tb-select">
+        <span>Sort</span>
+        <select data-store-sort aria-label="Sort deals">
+          <option value="hot">Hot first</option>
+          <option value="value">Biggest value</option>
+          <option value="new">Newest</option>
+          <option value="ending">Ending soon</option>
+          <option value="az">A to Z</option>
+        </select>
+      </label>
+      <label class="switch">
+        <input type="checkbox" data-store-nocard>
+        <span class="switch-ui" aria-hidden="true"></span>
+        <span>No card</span>
+      </label>
+      <p class="tb-count" data-store-count aria-live="polite"></p>
+    </div>
+
+    <div class="grid" data-grid></div>
+    <div class="more-wrap"><button type="button" class="btn btn-glass" data-more hidden>Show more</button></div>
+  </section>
+
+  <section id="drops" class="section drops">
+    <header class="sec-head">
+      <div>
+        <p class="kicker">N° 03 <span>Drops</span></p>
+        <h2>Fresh this week, <em>gone</em> soon.</h2>
+      </div>
+    </header>
+    <div class="drops-grid">
+      <article class="panel glass">
+        <header class="panel-head"><h3>Fresh drops</h3><span class="panel-tag">New</span></header>
+        <ol class="fresh" data-fresh></ol>
+      </article>
+      <article class="panel glass">
+        <header class="panel-head"><h3>Ending soon</h3><span class="panel-tag warn">Clock’s ticking</span></header>
+        <ul class="ending" data-ending></ul>
+      </article>
+    </div>
+  </section>
+
+  <section id="radar" class="section radar">
+    <header class="sec-head">
+      <div>
+        <p class="kicker">N° 04 <span>Radar</span></p>
+        <h2>What devs are <em>sharing</em> now.</h2>
+        <p class="sec-sub">Deal chatter pulled from Hacker News every 15 minutes: open weights, free tiers, credits, price cuts.</p>
+      </div>
+      <p class="radar-status" data-radar-status><i class="pulse"></i> Loading</p>
+    </header>
+    <ol class="radar-list glass" data-radar></ol>
+  </section>
+
+  <section class="section how" aria-labelledby="how-title">
+    <header class="sec-head">
+      <div>
+        <p class="kicker">N° 05 <span>How it works</span></p>
+        <h2 id="how-title">Three taps to <em>free</em>.</h2>
+      </div>
+    </header>
+    <ol class="how-grid">
+      <li class="how-card glass">
+        <span class="how-n">01</span>
+        <div class="how-art a1" aria-hidden="true"><i></i><i></i><i></i></div>
+        <h3>Browse</h3>
+        <p>Filter by APIs, open models, GPUs, hosting, students or startup programs. Every deal says what you get and whether a card is needed.</p>
+      </li>
+      <li class="how-card glass">
+        <span class="how-n">02</span>
+        <div class="how-art a2" aria-hidden="true"><i>+</i></div>
+        <h3>Grab</h3>
+        <p>Hit + to drop a deal in your bag. Your bag lives in this browser. No account, no email, no tracking.</p>
+      </li>
+      <li class="how-card glass">
+        <span class="how-n">03</span>
+        <div class="how-art a3" aria-hidden="true"><i></i></div>
+        <h3>Claim</h3>
+        <p>Open your bag and claim each deal on the provider’s site. Tick them off as you go, or copy the bag as a checklist.</p>
+      </li>
+    </ol>
+  </section>
+
+  <section id="faq" class="section faq">
+    <header class="sec-head">
+      <div>
+        <p class="kicker">N° 06 <span>FAQ</span></p>
+        <h2>Good <em>questions</em>.</h2>
+      </div>
+    </header>
+    <div class="faq-list">
+      <details class="glass" open>
+        <summary>Is everything here actually free?</summary>
+        <p>Every listing is a free tier, a credit grant, an open-weight model, a free trial or a real discount. The value shows the credit or saving you can get, and FREE means a usable free tier. Limits and eligibility change often, so read the provider’s page before you build on it.</p>
+      </details>
+      <details class="glass">
+        <summary>How fresh is the data?</summary>
+        <p>Each deal was checked against provider pages, changelogs and developer posts on <span data-stat="updated"></span>. The Radar pulls new deal chatter from Hacker News every 15 minutes.</p>
+      </details>
+      <details class="glass">
+        <summary>What happens when I grab a deal?</summary>
+        <p>It goes into your bag, which is saved in this browser only. Open the bag to claim deals one by one, tick them off, or copy the whole bag as a Markdown checklist.</p>
+      </details>
+      <details class="glass">
+        <summary>Do I need a credit card?</summary>
+        <p>Most deals don’t ask for one. Look for the “No card” tag, or turn on the No card switch in the store.</p>
+      </details>
+      <details class="glass">
+        <summary>Where does the data come from?</summary>
+        <p>Provider pricing pages and docs, official announcements on X, Hacker News threads, and curated lists like pricepertoken.com and awesome-free-ai-coding. Every deal links to its source.</p>
+      </details>
+      <details class="glass">
+        <summary>Why isn’t my favorite offer listed?</summary>
+        <p>Some popular offers have closed. Amazon Q Developer stopped taking new free accounts, Cursor’s free student year ended in June 2026, and the ChatGPT Plus student promo closed on October 31, 2026. We only list what you can still claim.</p>
+      </details>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="foot-top">
+    <div class="foot-brand">
+      <img src="/brand/devdeals-logo.svg" alt="DevDeals" width="180" height="38">
+      <p>The developer deal store. Free credits, open models and perks, checked and sorted.</p>
+      <a class="foot-gh" href="https://github.com/wojakthedev" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M12 .3a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 0-.8.4-1.3.7-1.6-2.7-.3-5.5-1.3-5.5-6 0-1.2.5-2.3 1.3-3.1-.2-.4-.6-1.6 0-3.2 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0C17.3 4.6 18.3 5 18.3 5c.6 1.6.2 2.8.1 3.2.8.8 1.3 1.9 1.3 3.1 0 4.6-2.8 5.6-5.5 5.9.5.4.9 1.1.9 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .3"/></svg><span>github.com/wojakthedev</span></a>
+      <a class="foot-gh" href="https://x.com/wojakthedev" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M18.9 1.2h3.7l-8 9.2 9.4 12.4h-7.4l-5.8-7.6-6.6 7.6H.5L9 13 0 1.2h7.6l5.2 6.9zm-1.3 19.4h2L6.5 3.3H4.3z"/></svg><span>x.com/wojakthedev</span></a>
+    </div>
+    <nav class="foot-cols" aria-label="Footer">
+      <div>
+        <h4>Store</h4>
+        <ul data-foot-cats></ul>
+      </div>
+      <div>
+        <h4>Data</h4>
+        <ul>
+          <li><a href="/data/deals.json">Deals JSON feed</a></li>
+          <li><a href="/api/radar">Radar API</a></li>
+          <li><a href="/#radar">Live radar</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>More</h4>
+        <ul>
+          <li><a href="/students/">Student deals</a></li>
+          <li><a href="https://github.com/wojakthedev" target="_blank" rel="noopener">GitHub</a></li>
+          <li><a href="https://x.com/wojakthedev" target="_blank" rel="noopener">X (Twitter)</a></li>
+        </ul>
+      </div>
+    </nav>
+  </div>
+  <p class="foot-note">Deals checked <span data-stat="updated"></span>. Offers change fast, so confirm on the provider’s site before you rely on one. Brand names and logos belong to their owners. Icons by Simple Icons (CC0). Built by <a href="https://github.com/wojakthedev" target="_blank" rel="noopener">@wojakthedev</a> · <a href="https://x.com/wojakthedev" target="_blank" rel="noopener">X</a>.</p>
+  <div class="foot-word" aria-hidden="true">DevDeals</div>
+</footer>
+
+<nav class="dock" aria-label="Quick actions">
+  <a href="/" aria-label="Home"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M4 11l8-7 8 7v9h-5v-6H9v6H4z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg></a>
+  <a href="/store/" aria-label="Store"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><rect x="4" y="4" width="7" height="7" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><rect x="13" y="4" width="7" height="7" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><rect x="4" y="13" width="7" height="7" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><rect x="13" y="13" width="7" height="7" rx="2" fill="none" stroke="currentColor" stroke-width="2"/></svg></a>
+  <button type="button" data-action="palette" aria-label="Search"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="M20 20l-4-4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+  <button type="button" class="dock-bag" data-action="bag" aria-label="Open your bag"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M6 8h12l-1 12H7L6 8z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M9 8V6.5a3 3 0 0 1 6 0V8" fill="none" stroke="currentColor" stroke-width="2"/></svg><b data-bag-count>0</b></button>
+</nav>
+
+<div class="sheet" data-sheet hidden>
+  <div class="sheet-backdrop" data-action="close-sheet"></div>
+  <article class="sheet-panel" role="dialog" aria-modal="true" aria-labelledby="sheet-title" data-sheet-panel></article>
+</div>
+
+<div class="drawer" data-drawer hidden>
+  <div class="drawer-backdrop" data-action="close-bag"></div>
+  <aside class="drawer-panel" role="dialog" aria-modal="true" aria-labelledby="bag-title" data-drawer-panel>
+    <header class="drawer-head">
+      <h2 id="bag-title">Your <em>bag</em></h2>
+      <button type="button" class="icon-btn" data-action="close-bag" aria-label="Close bag"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg></button>
+    </header>
+    <div class="bag-sum" data-bag-sum></div>
+    <ul class="bag-list" data-bag-list></ul>
+    <div class="bag-empty" data-bag-empty>
+      <div class="bag-empty-art" aria-hidden="true"><svg viewBox="0 0 64 64" width="56" height="56"><path fill="currentColor" fill-rule="evenodd" transform="translate(2.25 0)" d="M21 9H33A23 23 0 0 1 33 55H21A2.5 2.5 0 0 1 18.9825 53.9763L3.9825 33.4763A2.5 2.5 0 0 1 3.9825 30.5237L18.9825 10.0237A2.5 2.5 0 0 1 21 9ZM23.4 32A4.4 4.4 0 1 0 14.6 32A4.4 4.4 0 1 0 23.4 32ZM32.83 44.16L43.83 22.16A2.6 2.6 0 0 0 39.17 19.84L28.17 41.84A2.6 2.6 0 0 0 32.83 44.16ZM48.6 40A3.6 3.6 0 1 0 41.4 40A3.6 3.6 0 1 0 48.6 40Z"/></svg></div>
+      <h3>Your bag is empty</h3>
+      <p>Tap + on any deal to grab it. Everything stays in this browser.</p>
+      <button type="button" class="btn btn-dark" data-action="go-store">Browse the store</button>
+    </div>
+    <footer class="drawer-foot" data-bag-foot>
+      <button type="button" class="btn btn-dark" data-action="claim-next">Claim next deal <span aria-hidden="true">↗</span></button>
+      <div class="drawer-foot-row">
+        <button type="button" class="btn btn-glass" data-action="copy-list">Copy checklist</button>
+        <button type="button" class="btn btn-ghost" data-action="clear-bag">Clear bag</button>
+      </div>
+    </footer>
+  </aside>
+</div>
+
+<div class="toasts" data-toasts aria-live="polite" aria-atomic="false"></div>
+<noscript><p class="noscript">DevDeals needs JavaScript to load the deal store.</p></noscript>
+</body>
+</html>

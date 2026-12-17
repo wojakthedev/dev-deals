@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>DevDeals Orbit: every free credit, model and perk for developers</title>
+  <meta name="description" content="A 3D map of every developer deal worth grabbing: free AI API tiers, open-weight models, GPU credits, student packs and startup programs. Checked by hand.">
+  <meta name="theme-color" content="#07070A">
+  <meta property="og:title" content="DevDeals Orbit">
+  <meta property="og:description" content="Every free credit, model and perk for developers, in one orbit.">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter+Tight:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/orbit.css">
+  <script>window.DD_SITE = 'orbit';</script>
+  <script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"}}</script>
+  <script defer src="/data/deals.js"></script>
+  <script defer src="/js/core.js"></script>
+  <script defer src="/js/app.js"></script>
+  <script type="module" src="/js/orbit3d.js"></script>
+</head>
+<body>
+  <a class="skip" href="#store">Skip to the store</a>
+
+  <header class="nav">
+    <a class="nav-logo" href="#top" aria-label="DevDeals home">
+      <svg viewBox="0 0 64 64" aria-hidden="true"><path fill="currentColor" fill-rule="evenodd" transform="translate(2.25 0)" d="M21 9H33A23 23 0 0 1 33 55H21A2.5 2.5 0 0 1 18.9825 53.9763L3.9825 33.4763A2.5 2.5 0 0 1 3.9825 30.5237L18.9825 10.0237A2.5 2.5 0 0 1 21 9ZM23.4 32A4.4 4.4 0 1 0 14.6 32A4.4 4.4 0 1 0 23.4 32ZM32.83 44.16L43.83 22.16A2.6 2.6 0 0 0 39.17 19.84L28.17 41.84A2.6 2.6 0 0 0 32.83 44.16ZM48.6 40A3.6 3.6 0 1 0 41.4 40A3.6 3.6 0 1 0 48.6 40Z"/></svg>
+      <span>DevDeals<i>orbit</i></span>
+    </a>
+    <nav class="nav-links" aria-label="Main">
+      <a href="#index"><small>01</small>Index</a>
+      <a href="#store"><small>02</small>Store</a>
+      <a href="#radar"><small>03</small>Radar</a>
+      <a href="#faq"><small>04</small>FAQ</a>
+    </nav>
+    <div class="nav-actions">
+      <button type="button" class="nav-btn nav-search" data-action="palette" aria-label="Search deals">
+        <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="m20 20-3.5-3.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+        <span>Search</span><kbd data-kbd>Ctrl K</kbd>
+      </button>
+      <button type="button" class="nav-btn nav-vault" data-action="bag" aria-label="Open your vault">
+        <span>Vault</span><b data-bag-count>0</b>
+      </button>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero" data-stage aria-labelledby="hero-title">
+      <canvas id="orbit3d" aria-hidden="true"></canvas>
+      <svg class="o-lines" data-lines aria-hidden="true"></svg>
+      <div class="o-labels" data-labels></div>
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="pulse"></span><b data-stat="deals">76</b> live deals · checked <span data-stat="updated">today</span></p>
+        <h1 id="hero-title">Every free credit,<br><em>in orbit.</em></h1>
+        <p class="hero-sub">Free AI API tiers, open-weight models, GPU hours, student packs and startup money, mapped in one system. Pick a planet to open its shelf.</p>
+        <div class="hero-ctas">
+          <a class="btn btn-light" href="#store">Explore the store <span aria-hidden="true">→</span></a>
+          <button type="button" class="btn btn-ghost" data-action="palette">Search <kbd data-kbd>Ctrl K</kbd></button>
+        </div>
+      </div>
+      <dl class="hero-stats">
+        <div><dt>Credits tracked</dt><dd data-count="usd">$0</dd></div>
+        <div><dt>No card needed</dt><dd data-count="nocard">0</dd></div>
+        <div><dt>Open models</dt><dd data-count="open">0</dd></div>
+        <div><dt>New this week</dt><dd data-count="fresh">0</dd></div>
+      </dl>
+      <p class="hero-hint" aria-hidden="true">Drag to rotate · click a planet</p>
+    </section>
+
+    <section id="index" class="block" aria-labelledby="index-title">
+      <header class="bhead">
+        <p class="kicker">N° 01 — The Deal Index</p>
+        <h2 id="index-title">The whole market, <em>at a glance.</em></h2>
+      </header>
+      <div class="bento">
+        <article class="panel p-credits">
+          <p class="p-no">N° 01</p>
+          <h3>Credits on the table</h3>
+          <p class="huge" data-count="usd">$0</p>
+          <p class="p-sub">Sum of credit grants across <b data-stat="credit-n">0</b> programs. Free tiers and open models are on top of that.</p>
+          <ol class="toplist" data-top-credits></ol>
+        </article>
+        <article class="panel p-alloc">
+          <p class="p-no">N° 02</p>
+          <h3>Allocation by shelf</h3>
+          <div class="matrix" data-matrix aria-hidden="true"></div>
+          <ul class="legend" data-legend></ul>
+        </article>
+        <article class="panel p-ring">
+          <p class="p-no">N° 03</p>
+          <h3>No card needed</h3>
+          <div class="ring" data-ring></div>
+          <p class="p-sub">Sign up with an email or a GitHub account. No payment details.</p>
+        </article>
+        <article class="panel p-ending">
+          <p class="p-no">N° 04</p>
+          <h3>Countdown</h3>
+          <ul class="countdown" data-ending></ul>
+        </article>
+        <article class="panel p-fresh">
+          <p class="p-no">N° 05</p>
+          <h3>Fresh drops</h3>
+          <ol class="fresh" data-fresh></ol>
+        </article>
+      </div>
+    </section>
+
+    <section id="store" class="block" aria-labelledby="store-title">
+      <header class="bhead">
+        <p class="kicker">N° 02 — The Store</p>
+        <h2 id="store-title">Pick a shelf. <em>Grab what you need.</em></h2>
+        <p class="bhead-sub" data-cat-blurb></p>
+      </header>
+      <div class="filters">
+        <div class="chips" data-cats role="group" aria-label="Category"></div>
+        <div class="controls">
+          <label class="field field-search"><span class="sr">Search the store</span>
+            <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="m20 20-3.5-3.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+            <input type="search" data-store-q placeholder="Search deals, brands, tags" autocomplete="off">
+          </label>
+          <label class="field"><span>Type</span><select data-store-kind></select></label>
+          <label class="field"><span>Sort</span>
+            <select data-store-sort>
+              <option value="hot">Hottest</option>
+              <option value="value">Biggest value</option>
+              <option value="new">Newest</option>
+              <option value="ending">Ending soon</option>
+              <option value="az">A to Z</option>
+            </select>
+          </label>
+          <label class="toggle"><input type="checkbox" data-store-nocard><span class="toggle-ui" aria-hidden="true"></span>No card</label>
+        </div>
+        <p class="count" data-store-count aria-live="polite"></p>
+      </div>
+      <div class="grid" data-grid></div>
+      <div class="more-wrap"><button type="button" class="btn btn-ghost" data-more hidden>Load more</button></div>
+    </section>
+
+    <section id="radar" class="block" aria-labelledby="radar-title">
+      <header class="bhead">
+        <p class="kicker">N° 03 — Radar</p>
+        <h2 id="radar-title">Signals from <em>the wire.</em></h2>
+        <p class="bhead-sub">Deal chatter from Hacker News, refreshed every 15 minutes. <b class="radar-status" data-radar-status>Loading…</b></p>
+      </header>
+      <ol class="radar" data-radar></ol>
+    </section>
+
+    <section id="faq" class="block" aria-labelledby="faq-title">
+      <header class="bhead">
+        <p class="kicker">N° 04 — FAQ</p>
+        <h2 id="faq-title">Questions, <em>answered.</em></h2>
+      </header>
+      <div class="faq">
+        <details open><summary>Is all of this actually free?</summary><p>Every listing is a free tier, a credit grant, an open-weight model, a free trial or a real discount. The big number is what you get. Limits change often, so read the provider's page before you build on it.</p></details>
+        <details><summary>How fresh is the data?</summary><p>The list was last checked by hand on <span data-stat="updated">today</span>. The radar feed refreshes automatically every 15 minutes.</p></details>
+        <details><summary>What is the vault?</summary><p>Your shortlist. Add deals, then claim them one by one from the vault. It lives in this browser only. Nothing is sent anywhere.</p></details>
+        <details><summary>Do I need a credit card?</summary><p>Most deals don't. Turn on “No card” in the store to see only those.</p></details>
+        <details><summary>Where do the deals come from?</summary><p>Official pricing and program pages, launch posts, developer threads on X and Hacker News, and community lists such as pricepertoken.com and awesome-free-ai-coding.</p></details>
+        <details><summary>Why is my favorite freebie missing?</summary><p>It may have ended. Amazon Q Developer closed free sign-ups, Cursor's free student year ended in June 2026, and the ChatGPT Plus student promo ended on October 31, 2026.</p></details>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <div class="foot-grid">
+      <div><p class="foot-h">DevDeals Orbit</p><p>The developer deal store, mapped in 3D. Free credits, open models and perks, checked and stacked.</p></div>
+      <div><p class="foot-h">Data</p><a href="/data/deals.json">deals.json ↗</a><a href="/api/radar">/api/radar ↗</a></div>
+      <div><p class="foot-h">Other editions</p><a href="https://devdeals.pages.dev/">Glass edition ↗</a><a href="https://devdeals-brutal.pages.dev/">Brutal edition ↗</a></div>
+      <div><p class="foot-h">Fine print</p><p>Checked <span data-stat="updated">today</span>. Offers change fast; confirm on the provider's site. Brands belong to their owners. Icons: Simple Icons, CC0.</p></div>
+    </div>
+    <p class="foot-word" aria-hidden="true">Dev<em>Deals</em></p>
+  </footer>
+
+  <div class="drawer" data-sheet hidden>
+    <div class="drawer-backdrop" data-action="close-sheet"></div>
+    <article class="drawer-panel sheet" data-sheet-panel role="dialog" aria-modal="true" aria-labelledby="sheet-title"></article>
+  </div>
+
+  <div class="drawer" data-drawer hidden>
+    <div class="drawer-backdrop" data-action="close-bag"></div>
+    <aside class="drawer-panel vault" data-drawer-panel role="dialog" aria-modal="true" aria-labelledby="bag-title">
+      <header class="v-head">
+        <div><p class="kicker">Your vault</p><h2 id="bag-title">Saved for launch</h2></div>
+        <button type="button" class="x" data-action="close-bag" aria-label="Close vault">✕</button>
+      </header>
+      <div class="v-sum" data-bag-sum></div>
+      <ul class="v-list" data-bag-list></ul>
+      <div class="v-empty" data-bag-empty>
+        <p>Your vault is empty.</p>
+        <button type="button" class="btn btn-light" data-action="go-store">Browse the store</button>
+      </div>
+      <footer class="v-foot" data-bag-foot>
+        <button type="button" class="btn btn-light btn-wide" data-action="claim-next">Claim next</button>
+        <div class="v-row">
+          <button type="button" class="btn btn-ghost" data-action="copy-list">Copy checklist</button>
+          <button type="button" class="btn btn-ghost" data-action="clear-bag">Clear</button>
+        </div>
+      </footer>
+    </aside>
+  </div>
+
+  <div class="toasts" data-toasts aria-live="polite"></div>
+  <noscript><p class="noscript">DevDeals needs JavaScript for the store. The raw data is at <a href="/data/deals.json">/data/deals.json</a>.</p></noscript>
+</body>
+</html>

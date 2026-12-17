@@ -1,0 +1,748 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "Student Offers Public API",
+    "version": "1.1.0",
+    "description": "Public machine-readable endpoints for Student Offers content and agent discovery. All endpoints are read-only, unauthenticated, and rate limited to 60 requests/minute per IP (RateLimit headers on every response, Retry-After on 429s). Versioned entrypoint: /api/v1/offers. Errors use the typed Error schema documented under components.schemas.Error.",
+    "contact": {
+      "email": "hello@studentoffers.co"
+    }
+  },
+  "servers": [
+    {
+      "url": "https://www.studentoffers.co"
+    }
+  ],
+  "paths": {
+    "/api/offers": {
+      "get": {
+        "operationId": "listOffers",
+        "summary": "List public offers",
+        "description": "Returns the public offers directory as JSON. Send Accept: text/markdown for a compact markdown export, or ?full=1 for rows that include alt_links, discount_codes, long_description, and faq. Responses vary on the Accept header (Vary: Accept).",
+        "parameters": [
+          {
+            "name": "full",
+            "in": "query",
+            "required": false,
+            "description": "Set to 1 to include the heavy per-offer fields.",
+            "schema": {
+              "type": "string",
+              "enum": [
+                "1"
+              ]
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Offer directory response",
+            "headers": {
+              "RateLimit-Limit": {
+                "$ref": "#/components/headers/RateLimit-Limit"
+              },
+              "RateLimit-Remaining": {
+                "$ref": "#/components/headers/RateLimit-Remaining"
+              },
+              "RateLimit-Reset": {
+                "$ref": "#/components/headers/RateLimit-Reset"
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/Offer"
+                  }
+                }
+              },
+              "text/markdown": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            }
+          },
+          "429": {
+            "description": "Rate limited — see Retry-After and the RateLimit-* headers",
+            "headers": {
+              "RateLimit-Limit": {
+                "$ref": "#/components/headers/RateLimit-Limit"
+              },
+              "RateLimit-Remaining": {
+                "$ref": "#/components/headers/RateLimit-Remaining"
+              },
+              "RateLimit-Reset": {
+                "$ref": "#/components/headers/RateLimit-Reset"
+              },
+              "Retry-After": {
+                "$ref": "#/components/headers/Retry-After"
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "500": {
+            "description": "Internal error fetching offers",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/offers": {
+      "get": {
+        "operationId": "listOffersV1",
+        "summary": "Versioned alias of the offers list",
+        "description": "Stable versioned entrypoint. Currently responds with a 307 redirect to /api/offers with query parameters preserved — follow the redirect. Breaking payload changes will surface here as /api/v2/ with a Sunset header on the old version.",
+        "responses": {
+          "307": {
+            "description": "Redirect to /api/offers with the same query string",
+            "headers": {
+              "Location": {
+                "description": "Canonical /api/offers URL for this request",
+                "schema": {
+                  "type": "string"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/offers/{id}": {
+      "get": {
+        "operationId": "getOfferById",
+        "summary": "Get a single offer by numeric id",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "minimum": 1
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Full offer row (including alt_links, discount_codes, long_description, faq when present)",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Offer"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Invalid id",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "No offer with that id",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "429": {
+            "description": "Rate limited",
+            "headers": {
+              "Retry-After": {
+                "$ref": "#/components/headers/Retry-After"
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "500": {
+            "description": "Internal error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/offers/by-slug/{slug}": {
+      "get": {
+        "operationId": "getOfferBySlug",
+        "summary": "Get a single offer by its URL slug",
+        "parameters": [
+          {
+            "name": "slug",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "pattern": "^[a-z0-9][a-z0-9-]{0,98}[a-z0-9]$"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Full offer row",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Offer"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Invalid slug",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "No offer with that slug",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "429": {
+            "description": "Rate limited",
+            "headers": {
+              "Retry-After": {
+                "$ref": "#/components/headers/Retry-After"
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "500": {
+            "description": "Internal error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/markdown": {
+      "get": {
+        "operationId": "getMarkdownPage",
+        "summary": "Get any markdown-enabled page as markdown",
+        "description": "Returns the markdown twin of a page. The same content is served at <path>.md URLs and via Accept: text/markdown negotiation on the page itself — this endpoint is the explicit form. Supported paths are listed in /llms.txt.",
+        "parameters": [
+          {
+            "name": "path",
+            "in": "query",
+            "required": false,
+            "description": "Canonical page path, e.g. / or /tools or /offer/<slug>.",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Page content as markdown",
+            "headers": {
+              "RateLimit-Limit": {
+                "$ref": "#/components/headers/RateLimit-Limit"
+              },
+              "RateLimit-Remaining": {
+                "$ref": "#/components/headers/RateLimit-Remaining"
+              },
+              "RateLimit-Reset": {
+                "$ref": "#/components/headers/RateLimit-Reset"
+              }
+            },
+            "content": {
+              "text/markdown": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "No markdown twin for that path",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "429": {
+            "description": "Rate limited",
+            "headers": {
+              "Retry-After": {
+                "$ref": "#/components/headers/Retry-After"
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/health": {
+      "get": {
+        "operationId": "getHealth",
+        "summary": "Health status (checks the database connection)",
+        "responses": {
+          "200": {
+            "description": "Healthy",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "status": {
+                      "type": "string",
+                      "enum": [
+                        "ok",
+                        "degraded"
+                      ]
+                    },
+                    "supabase": {
+                      "type": "string",
+                      "enum": [
+                        "ok",
+                        "error"
+                      ]
+                    },
+                    "timestamp": {
+                      "type": "string",
+                      "format": "date-time"
+                    },
+                    "responseTimeMs": {
+                      "type": "integer"
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "429": {
+            "description": "Rate limited",
+            "headers": {
+              "Retry-After": {
+                "$ref": "#/components/headers/Retry-After"
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "503": {
+            "description": "Degraded — database unreachable"
+          }
+        }
+      }
+    },
+    "/mcp": {
+      "get": {
+        "operationId": "describeAgentEndpoint",
+        "summary": "Describe the JSON-RPC agent endpoint",
+        "description": "Capability card for the MCP-style JSON-RPC endpoint. Not a full MCP Streamable HTTP server — tools are plain JSON-RPC methods over HTTP.",
+        "responses": {
+          "200": {
+            "description": "Endpoint metadata",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "operationId": "invokeAgentJsonRpc",
+        "summary": "Invoke a JSON-RPC method (initialize, tools/list, tools/call)",
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "required": [
+                  "jsonrpc",
+                  "method"
+                ],
+                "properties": {
+                  "jsonrpc": {
+                    "type": "string",
+                    "enum": [
+                      "2.0"
+                    ]
+                  },
+                  "id": {
+                    "type": [
+                      "string",
+                      "integer",
+                      "null"
+                    ]
+                  },
+                  "method": {
+                    "type": "string",
+                    "enum": [
+                      "initialize",
+                      "tools/list",
+                      "tools/call"
+                    ]
+                  },
+                  "params": {
+                    "type": "object"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "JSON-RPC success response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Invalid JSON body",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "JSON-RPC error response (unknown method or page)",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          },
+          "413": {
+            "description": "Body exceeds the 64KB limit",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "429": {
+            "description": "Rate limited",
+            "headers": {
+              "Retry-After": {
+                "$ref": "#/components/headers/Retry-After"
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "components": {
+    "schemas": {
+      "Offer": {
+        "type": "object",
+        "description": "A verified student offer. List responses return this shape; detail responses may additionally include alt_links, discount_codes, long_description, and faq.",
+        "properties": {
+          "id": {
+            "type": "integer",
+            "description": "Stable numeric id."
+          },
+          "name": {
+            "type": "string",
+            "description": "Brand or product name, e.g. \"GitHub\"."
+          },
+          "offer": {
+            "type": "string",
+            "description": "One-line summary of the student offer."
+          },
+          "description": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "Longer explanation of the offer."
+          },
+          "claim_url": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "Official page where the offer is claimed."
+          },
+          "logo": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "Logo image URL."
+          },
+          "location": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "Region restriction if any (e.g. \"India\", \"US\")."
+          },
+          "github_offer": {
+            "type": [
+              "boolean",
+              "null"
+            ],
+            "description": "Whether the offer is part of the GitHub Student Developer Pack."
+          },
+          "hidden_gem_order": {
+            "type": [
+              "integer",
+              "null"
+            ],
+            "description": "Sort position in the Hidden Gems section, if featured there."
+          },
+          "featured_order": {
+            "type": [
+              "integer",
+              "null"
+            ],
+            "description": "Sort position in the Featured section, if featured there."
+          },
+          "is_underrated": {
+            "type": [
+              "boolean",
+              "null"
+            ],
+            "description": "Flagged as an underrated perk."
+          },
+          "has_details_modal": {
+            "type": [
+              "boolean",
+              "null"
+            ],
+            "description": "Extra detail available (fetched on demand from /api/offers/{id})."
+          },
+          "has_alt_links": {
+            "type": [
+              "boolean",
+              "null"
+            ],
+            "description": "Region-specific claim links available."
+          },
+          "has_discount_codes": {
+            "type": [
+              "boolean",
+              "null"
+            ],
+            "description": "Discount codes available."
+          },
+          "extra_info": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "Additional eligibility notes."
+          },
+          "urgency_badge": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "Time-sensitivity badge text, if any."
+          },
+          "tag1": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "tag2": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "tag3": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "category_main": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "Primary category, e.g. \"Development Tools\"."
+          },
+          "category_sub": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "Secondary category."
+          },
+          "slug": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "Canonical URL slug; page lives at /offer/{slug}."
+          },
+          "verification_status": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "Verification state; \"expired\" rows are excluded from lists."
+          },
+          "tags": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "description": "tag1..tag3 with empties removed."
+          }
+        }
+      },
+      "Error": {
+        "type": "object",
+        "description": "Typed error model returned by all documented endpoints. code is machine-readable; message is human-readable; hint (optional) says how to recover.",
+        "required": [
+          "error"
+        ],
+        "properties": {
+          "error": {
+            "type": "object",
+            "required": [
+              "code",
+              "message"
+            ],
+            "properties": {
+              "code": {
+                "type": "string",
+                "description": "Machine-readable error code.",
+                "enum": [
+                  "invalid_id",
+                  "invalid_slug",
+                  "invalid_json",
+                  "not_found",
+                  "payload_too_large",
+                  "rate_limited",
+                  "internal_error"
+                ]
+              },
+              "message": {
+                "type": "string",
+                "description": "Human-readable description of the failure."
+              },
+              "hint": {
+                "type": "string",
+                "description": "Optional recovery guidance (e.g. valid values, retry timing)."
+              }
+            }
+          }
+        }
+      }
+    },
+    "headers": {
+      "RateLimit-Limit": {
+        "description": "Requests allowed per minute per IP (RFC 9331).",
+        "schema": {
+          "type": "integer"
+        }
+      },
+      "RateLimit-Remaining": {
+        "description": "Requests remaining in the current window (RFC 9331).",
+        "schema": {
+          "type": "integer"
+        }
+      },
+      "RateLimit-Reset": {
+        "description": "Seconds until the window resets (RFC 9331).",
+        "schema": {
+          "type": "integer"
+        }
+      },
+      "Retry-After": {
+        "description": "Seconds to wait before retrying (on 429 responses).",
+        "schema": {
+          "type": "integer"
+        }
+      }
+    }
+  }
+}

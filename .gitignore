@@ -1,0 +1,20 @@
+﻿
+# --- added: keep secrets, builds and local tooling out of the repo ---
+node_modules/
+.env*
+!.env.example
+.dev.vars*
+!.dev.vars.example
+.wrangler/
+.vercel/
+.next/
+.open-next/
+.venv/
+__pycache__/
+.claude/
+.data/
+*.keystore
+*.jks
+*.p12
+*.pem
+*.log

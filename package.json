@@ -1,0 +1,19 @@
+{
+  "name": "devdeals",
+  "private": true,
+  "type": "module",
+  "description": "DevDeals: a store for free AI credits, open models and developer perks. Three skins on one data set.",
+  "scripts": {
+    "icons": "node scripts/fetch-icons.mjs",
+    "radar": "node scripts/radar-snapshot.mjs",
+    "build": "node scripts/build.mjs",
+    "refresh": "node scripts/fetch-icons.mjs && node scripts/radar-snapshot.mjs && node scripts/build.mjs",
+    "serve:glass": "node scripts/serve.mjs sites/glass/public 5501",
+    "serve:brutal": "node scripts/serve.mjs sites/brutal/public 5502",
+    "serve:orbit": "node scripts/serve.mjs sites/orbit/public 5503",
+    "deploy:glass": "node scripts/build.mjs glass && cd sites/glass && npx -y wrangler@latest pages deploy public --project-name=devdeals --branch=main --commit-dirty=true",
+    "deploy:brutal": "node scripts/build.mjs brutal && cd sites/brutal && npx -y wrangler@latest pages deploy public --project-name=devdeals-brutal --branch=main --commit-dirty=true",
+    "deploy:orbit": "node scripts/build.mjs orbit && cd sites/orbit && npx -y wrangler@latest pages deploy public --project-name=devdeals-orbit --branch=main --commit-dirty=true",
+    "deploy": "npm run deploy:glass && npm run deploy:brutal && npm run deploy:orbit"
+  }
+}
