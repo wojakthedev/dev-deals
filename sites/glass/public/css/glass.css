@@ -1033,3 +1033,14 @@ html.gated, html.gated body { overflow: hidden; }
 .dp-run, .dp-ways, .dp-way, .dp-pre { min-width: 0; max-width: 100%; }
 .sh-steps code, .dp-run p code { font: 500 12.5px/1 var(--mono); padding: 2px 6px; border-radius: 6px; background: rgba(11,11,15,.07); }
 .sh-steps a { color: inherit; text-decoration: underline; text-underline-offset: 2px; }
+
+/* Explore/category pages: crawlable deal list + FAQ */
+.xp-seo { margin: 40px 0 8px; padding: 28px; border-radius: 28px; background: rgba(255, 255, 255, .55); border: 1px solid var(--line); }
+.xp-seo h2 { margin: 0 0 12px; font-size: 22px; letter-spacing: -.02em; }
+.xp-seo h2 + .dp-faq { margin-top: 4px; }
+.xp-seo-intro { max-width: 72ch; margin: 0 0 18px; font-size: 15px; line-height: 1.6; color: var(--muted); }
+.xp-seo-list { list-style: none; margin: 0 0 26px; padding: 0; columns: 3 240px; column-gap: 24px; }
+.xp-seo-list li { break-inside: avoid; padding: 5px 0; font-size: 14px; line-height: 1.35; }
+.xp-seo-list a { color: inherit; font-weight: 600; text-decoration: none; }
+.xp-seo-list a:hover { text-decoration: underline; }
+.xp-seo-list span { color: var(--muted); font-size: 12.5px; }

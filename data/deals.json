@@ -136,7 +136,8 @@
       "icon": "hostinger",
       "mono": "H",
       "added": "2026-12-12",
-      "premium": true
+      "premium": true,
+      "seoTitle": "Hostinger Coupon Code: 20% Off with DEVDEALS"
     },
     {
       "id": "gemini-api",
@@ -175,7 +176,8 @@
       "color2": "#B07CF7",
       "icon": "googlegemini",
       "mono": "G",
-      "added": "2026-12-10"
+      "added": "2026-12-10",
+      "seoTitle": "Gemini API Free Tier: Free Gemini API Key & Limits"
     },
     {
       "id": "groq",
@@ -215,7 +217,8 @@
       "color2": "#FF9A70",
       "icon": "groq",
       "mono": "Gq",
-      "added": "2026-12-10"
+      "added": "2026-12-10",
+      "seoTitle": "Groq Free API: GroqCloud Free Plan Limits"
     },
     {
       "id": "openrouter-free",
@@ -255,7 +258,8 @@
       "color2": "#A5B4FC",
       "icon": "openrouter",
       "mono": "OR",
-      "added": "2026-12-10"
+      "added": "2026-12-10",
+      "seoTitle": "OpenRouter Free Models: Free LLM API Access"
     },
     {
       "id": "nvidia-nim",
@@ -294,7 +298,8 @@
       "color2": "#C8F542",
       "icon": "nvidia",
       "mono": "NV",
-      "added": "2026-12-10"
+      "added": "2026-12-10",
+      "seoTitle": "NVIDIA NIM Free API: Free Model Endpoints"
     },
     {
       "id": "workers-ai",
@@ -2796,7 +2801,8 @@
       "color2": "#A371F7",
       "icon": "githubcopilot",
       "mono": "Cp",
-      "added": "2026-12-10"
+      "added": "2026-12-10",
+      "seoTitle": "GitHub Copilot Free: Monthly Limits & How to Get It"
     },
     {
       "id": "antigravity",
@@ -4042,7 +4048,8 @@
       "color2": "#8957E5",
       "icon": "githubcopilot",
       "mono": "Cp",
-      "added": "2026-12-10"
+      "added": "2026-12-10",
+      "seoTitle": "GitHub Copilot Free for Students: How to Get Copilot Pro"
     },
     {
       "id": "jetbrains-edu",
@@ -4081,7 +4088,8 @@
       "color2": "#087CFA",
       "icon": "jetbrains",
       "mono": "JB",
-      "added": "2026-12-10"
+      "added": "2026-12-10",
+      "seoTitle": "JetBrains Student License: All IDEs Free for Students"
     },
     {
       "id": "jetbrains-noncommercial",
@@ -4197,7 +4205,8 @@
       "color2": "#7FBA00",
       "icon": "microsoftazure",
       "mono": "Az",
-      "added": "2026-12-10"
+      "added": "2026-12-10",
+      "seoTitle": "Azure for Students: $100 Free Credit, No Credit Card"
     },
     {
       "id": "upstage-edu",
@@ -4312,7 +4321,8 @@
       "color2": "#FFB443",
       "icon": "amazonwebservices",
       "mono": "AWS",
-      "added": "2026-12-10"
+      "added": "2026-12-10",
+      "seoTitle": "AWS Activate Credits: Up to $100K for Startups"
     },
     {
       "id": "ms-startups",
@@ -13659,7 +13669,8 @@
       "color2": "#FAD1C2",
       "icon": null,
       "mono": "GC",
-      "added": "2026-12-11"
+      "added": "2026-12-11",
+      "seoTitle": "Google Cloud Free Credits: $300 Free Trial"
     },
     {
       "id": "aws-free-tier-student",
@@ -21188,7 +21199,8 @@
       "color2": "#D1BEFB",
       "icon": null,
       "mono": "G",
-      "added": "2026-12-11"
+      "added": "2026-12-11",
+      "seoTitle": "GitHub Student Developer Pack: What's Included & How to Get It"
     },
     {
       "id": "jetbrains-all-products-pack-student",

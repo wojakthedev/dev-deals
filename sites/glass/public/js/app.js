@@ -12,6 +12,8 @@
   const PAGE_CAT = document.body.dataset.pageCat || '';  // set on /store/ ('all'), category pages and /explore/
   const IS_PAGE = !!PAGE_CAT;
   const IS_EXPLORE = document.body.hasAttribute('data-explore');
+  // the server-rendered (keyword) title, h1 and blurb, kept while the page shows its own category
+  const XP0 = IS_EXPLORE ? { cat: document.body.dataset.xpCat, tag: document.body.dataset.xpTag || '', title: document.title, h1: document.querySelector('[data-xp-title]')?.textContent, blurb: document.querySelector('[data-xp-blurb]')?.textContent } : null;
   const PAGE = IS_EXPLORE ? 48 : IS_PAGE ? 24 : 12;
   const pageHref = id => '/' + (((DD.cat(id) || {}).slug) || 'store') + '/';
 
@@ -263,7 +265,8 @@
   }
   function currentList() {
     if (state.cat === 'saved') return DD.filter({ ...state, cat: 'all' }).filter(d => DD.saved.has(d.id));
-    return DD.filter(state);
+    const list = DD.filter(state);
+    return XP0 && XP0.tag && state.cat === XP0.cat ? list.filter(d => (d.tags || []).includes(XP0.tag)) : list;
   }
   function xpCardHTML(d, i) {
     const dot = d.card === false ? 'ok' : d.card === true ? 'need' : '';
@@ -389,20 +392,21 @@
   function renderExploreHead(n) {
     const c = DD.cat(state.cat);
     const label = c ? c.label : state.cat === 'saved' ? 'Saved' : 'All deals';
-    $('[data-xp-title]').textContent = label;
+    const own = XP0 && state.cat === XP0.cat;
+    $('[data-xp-title]').textContent = own ? XP0.h1 : label;
     $('[data-xp-crumb]').textContent = label;
     $('[data-xp-ico]').innerHTML = catIco(state.cat, 24);
-    $('[data-xp-blurb]').textContent = c ? c.blurb : state.cat === 'saved' ? 'Deals you hearted, saved in this browser.' : 'Every deal in DevDeals.';
+    $('[data-xp-blurb]').textContent = own ? XP0.blurb : c ? c.blurb : state.cat === 'saved' ? 'Deals you hearted, saved in this browser.' : 'Every deal in DevDeals.';
     $('[data-xp-n]').textContent = n + ' listed';
     $('[data-store-q]').placeholder = `Filter ${label.toLowerCase()}…`;
-    document.title = state.cat === 'all' ? `All ${DD.deals.length} developer deals · DevDeals` : `${label}: ${n} developer deals · DevDeals`;
+    document.title = own ? XP0.title : state.cat === 'all' ? `All ${DD.deals.length} developer deals · DevDeals` : `${label}: ${n} developer deals · DevDeals`;
     const p = new URLSearchParams(location.search);
     let path = location.pathname;
     if (path.startsWith('/explore')) {
       if (state.cat === 'all') p.delete('cat'); else p.set('cat', c ? c.slug : state.cat);
     } else {
       // each category has its own page: keep the address on it
-      path = c ? `/${c.slug}/` : '/store/';
+      path = XP0 && XP0.tag && state.cat === XP0.cat ? location.pathname : c ? `/${c.slug}/` : '/store/';
       p.delete('cat');
       if (state.cat === 'saved') p.set('saved', '1'); else p.delete('saved');
       $$('.nav-links a').forEach(a => { if (a.getAttribute('href') === path) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current'); });

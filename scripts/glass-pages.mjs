@@ -63,6 +63,67 @@ export async function buildGlassPages(root, data) {
     </ol>
   </section>`;
 
+  // Keyword targets per page (Serpstat US volumes, Dec 2026) -> title, h1, intro, FAQ
+  const Y = new Date(data.updated).getUTCFullYear();
+  const SEO = {
+    'ai-api': { title: n => `Free AI API Keys & Free LLM APIs (${Y}): ${n} free tiers · DevDeals`, h1: 'Free AI APIs & free LLM API keys',
+      blurb: 'Every free AI API we track: LLM free tiers, free API keys, signup credits and daily free models. Most need no card.',
+      intro: 'Looking for a free AI API? These are the free LLM APIs and AI API keys you can use today: free tiers from model labs, free models on routers like OpenRouter and Groq, and signup credits from inference hosts. Each deal page shows the limits, how to get the key and a link to the official site.',
+      faq: [['Is there a free AI API?', 'Yes. Google Gemini, Groq, OpenRouter, NVIDIA NIM, Mistral and many inference hosts offer free tiers or free models with rate limits. The list above has every one we track, with its limits.'],
+        ['Can I get a free OpenAI or Claude API key?', 'OpenAI and Anthropic do not offer a permanent free API tier, but there are credit programs, startup and student grants, and routers that serve similar models for free. Check the deals tagged with OpenAI or Anthropic.'],
+        ['Which free LLM API is best for coding?', 'Free models on OpenRouter, Groq and NVIDIA NIM are popular for coding agents, and Gemini Flash has a generous free tier. Limits change often, so check each deal page.']] },
+    open: { title: n => `Free AI Models: ${n} open-weight & uncensored LLMs (${Y}) · DevDeals`, h1: 'Free AI models & open LLMs',
+      blurb: 'Free open-weight models you can download, plus uncensored builds and how to run each one.',
+      intro: 'Free AI models you can download and run yourself: open-weight LLMs like DeepSeek, Qwen, Gemma, GLM and Kimi, plus uncensored and abliterated builds. Each model page lists the license, size and the free ways to use it: chat online, a free API, or run it locally with LM Studio or Ollama.',
+      faq: [['What is the best free LLM?', 'It depends on your hardware. Large MoE models like DeepSeek V4.1 Flash and Kimi lead the open leaderboards, while Gemma 4 and Qwen3.8-27B are strong picks for a single GPU.'],
+        ['How do I run a free AI model locally?', 'Install LM Studio or Ollama, download a GGUF build of the model, and pick a size that fits your memory: roughly 0.6 GB per billion parameters at Q4.'],
+        ['Are there uncensored AI models?', 'Yes. See the uncensored AI models page for abliterated and uncensored builds, with free hosts and download links.']] },
+    coding: { title: n => `Free AI Coding Assistants (${Y}): Copilot Free, Cursor & ${n} more · DevDeals`, h1: 'Free AI coding assistants',
+      blurb: 'Coding agents, IDEs and review bots with real free plans: GitHub Copilot Free, Cursor Hobby, JetBrains AI and more.',
+      intro: 'The best free AI coding tools right now: GitHub Copilot Free, Cursor Hobby, JetBrains AI Free, Codex, Gemini CLI and dozens of coding agents with free plans. Each page shows the monthly limits and what you get without paying.',
+      faq: [['Is GitHub Copilot free?', 'Yes. Copilot Free gives a monthly allowance of completions and chat, and verified students get Copilot Pro free.'],
+        ['What is the best free AI coding assistant?', 'GitHub Copilot Free, Cursor Hobby and Gemini CLI are the most used free options. Compare their limits on the deal pages above.']] },
+    cloud: { title: n => `Free GPU & Free Cloud Credits: AWS, Google Cloud, Azure (${Y}) · DevDeals`, h1: 'Free GPU & cloud credits',
+      blurb: 'Free GPU hours and cloud credits: Google Cloud $300, Azure $200, AWS, Modal and GPU notebooks.',
+      intro: 'Free cloud credits and free GPU access for AI work: the Google Cloud $300 trial, Azure free credits, AWS credits, Modal\'s monthly credit and free GPU notebooks. Each deal page shows the amount, how long it lasts and whether a card is needed.',
+      faq: [['How do I get free AWS credits?', 'New accounts get the AWS Free Tier, startups can apply to AWS Activate for up to $100K, and students can use AWS Educate. All are listed here.'],
+        ['Where can I get a free GPU?', 'Google Colab, Kaggle, Hugging Face ZeroGPU and Paperspace offer free GPU time, and Modal gives $30 of compute every month.']] },
+    stack: { title: n => `Free Hosting & Free Database Hosting (${Y}): ${n} free tiers · DevDeals`, h1: 'Free hosting & databases',
+      blurb: 'Free tiers to host, store, email and ship your app: web hosting, Postgres, Redis, email APIs and more.',
+      intro: 'Free hosting for developers: static and full-stack hosting, free Postgres and database hosting, vector databases, email APIs and storage, each with its free-tier limits. Plus a 20% Hostinger coupon (code DEVDEALS) if you want paid hosting.',
+      faq: [['Where can I host a website for free?', 'Cloudflare Pages, Vercel, Netlify and GitHub Pages host static and full-stack sites for free. See the list above for limits.'],
+        ['Is there free Postgres hosting?', 'Yes. Neon, Supabase, Aiven and others have free Postgres tiers. Each deal page lists storage and compute limits.']] },
+    server: { title: n => `Free VPS Servers & Free Server Hosting (${Y}): ${n} options · DevDeals`, h1: 'Free VPS & free servers',
+      blurb: 'Free VPS, dev boxes, containers and bot or game servers: what you get, the catch, and whether a card is needed.',
+      intro: 'Free VPS servers and free server hosting you can actually use: Oracle Cloud Always Free, free container hosts, dev boxes and bot or game servers. Every deal page shows the CPU, RAM and storage, the catch, and whether you need a credit card.',
+      faq: [['Is there a truly free VPS?', 'Yes. Oracle Cloud Always Free is the best known, and several hosts offer free containers or small VMs. Most ask for a card to verify identity.'],
+        ['Can I get a free VPS without a credit card?', 'A few hosts do. Look for the "No card needed" tag on the deals above.']] },
+    student: { title: n => `Free Stuff for Students (${Y}): ${n} student developer deals · DevDeals`, h1: 'Free stuff for students',
+      blurb: 'Student developer deals: the GitHub Student Developer Pack, JetBrains, Azure for Students, Copilot, Notion and more.',
+      intro: 'The biggest list of free stuff for students who code: the GitHub Student Developer Pack, free JetBrains IDEs, Azure for Students ($100, no card), GitHub Copilot Pro, Notion, Figma, cloud credits and AI Pro plans. Verify once with your school email and claim the rest.',
+      faq: [['What is in the GitHub Student Developer Pack?', 'Free domains, cloud credit, IDEs, courses and Pro plans from dozens of partners. Apply at education.github.com with your school email or student ID.'],
+        ['Is JetBrains free for students?', 'Yes. Verified students get every JetBrains IDE free for a year, renewable while you study.'],
+        ['What AI tools are free for students?', 'GitHub Copilot Pro, Gemini, Perplexity and several AI coding tools have free student plans. Filter the list above for AI.']] },
+    startup: { title: n => `Startup Credits (${Y}): AWS Activate, free AI & cloud credits · DevDeals`, h1: 'Startup credits',
+      blurb: 'The big programs for founders: up to six figures in cloud and AI credit, from AWS Activate to AI labs.',
+      intro: 'Free credits for startups: AWS Activate, Google for Startups, Microsoft for Startups, NVIDIA Inception and AI lab programs that give API credit. Each page shows who qualifies and how much you can get.',
+      faq: [['How do I get AWS Activate credits?', 'Apply through AWS Activate. Founders in a partner accelerator can get up to $100K; others can get a smaller Founders package.']] },
+  };
+  const ldFaq = faq => ({ '@type': 'FAQPage', mainEntity: faq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) });
+  const seoBlock = (label, list, s) => `
+  <section class="xp-seo" aria-labelledby="xp-seo-h">
+    <h2 id="xp-seo-h">${esc(label)}</h2>
+    <p class="xp-seo-intro">${esc(s.intro)}</p>
+    <ul class="xp-seo-list">${list.map(d => `<li><a href="/${d.slug}">${esc(d.name)}</a> <span>${esc([d.value, d.valueNote].filter(Boolean).join(' '))}</span></li>`).join('')}</ul>
+    ${s.faq ? `<h2>Questions</h2><div class="dp-faq">${s.faq.map(([q, a]) => `<details><summary>${esc(q)}</summary><p>${esc(a)}</p></details>`).join('')}</div>` : ''}
+  </section>`;
+  const pageLd = (slug, name, list, s) => ({ '@context': 'https://schema.org', '@graph': [
+    { '@type': 'CollectionPage', name, url: `${SITE}/${slug}/`, isPartOf: { '@id': `${SITE}/#site` },
+      mainEntity: { '@type': 'ItemList', numberOfItems: list.length, itemListElement: list.slice(0, 100).map((d, i) => ({ '@type': 'ListItem', position: i + 1, name: d.name, url: `${SITE}/${d.slug}` })) } },
+    { '@type': 'BreadcrumbList', itemListElement: [{ '@type': 'ListItem', position: 1, name: 'DevDeals', item: SITE + '/' }, { '@type': 'ListItem', position: 2, name, item: `${SITE}/${slug}/` }] },
+    ...(s.faq ? [ldFaq(s.faq)] : [])] });
+  const sortForList = arr => [...arr].sort((a, b) => (b.hot ? 1 : 0) - (a.hot ? 1 : 0) || (b.usd || 0) - (a.usd || 0));
+
   const cats = [{ id: 'all', slug: 'store', label: 'All deals', blurb: 'Everything we track.' }, ...data.cats];
   const count = id => (id === 'all' ? data.deals.length : data.deals.filter(d => d.cat === id).length);
   let n = 0;
@@ -71,11 +132,12 @@ export async function buildGlassPages(root, data) {
     if (c.id === 'all') continue;
     const copy = COPY[c.id] || { h1: esc(c.label), lede: esc(c.blurb) };
     const label = c.id === 'all' ? 'Store' : c.label;
-    const title = c.id === 'all'
-      ? `The DevDeals store: all ${count('all')} free developer deals`
-      : `${c.label}: ${count(c.id)} free developer deals · DevDeals`;
-    const desc = `${copy.lede.replace(/<[^>]+>/g, '')} ${count(c.id)} deals, checked ${data.updated}.`;
-    catPages.push([c.slug, title, desc, c]);
+    const s = SEO[c.id];
+    const title = s ? s.title(count(c.id)) : `${c.label}: ${count(c.id)} free developer deals · DevDeals`;
+    const desc = `${(s ? s.blurb : copy.lede.replace(/<[^>]+>/g, ''))} ${count(c.id)} deals, checked ${data.updated}.`.slice(0, 300);
+    const list = sortForList(data.deals.filter(d => d.cat === c.id));
+    const ss = s || { intro: c.blurb };
+    catPages.push([c.slug, title, desc, c, { h1: s?.h1, blurb: s?.blurb, seo: seoBlock(`All ${list.length} ${c.label.toLowerCase()} deals`, list, ss), ld: pageLd(c.slug, s?.h1 || c.label, list, ss) }]);
   }
 
   // /explore/: sidebar + compact grid over every deal (app.js runs it in explore mode)
@@ -83,7 +145,7 @@ export async function buildGlassPages(root, data) {
   const ICO = p => `<svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">${p}</svg>`;
   const xTitle = `Explore all ${count('all')} developer deals · DevDeals`;
   const xDesc = `Browse every free tier, credit grant, open model, free server and student offer in DevDeals by category. ${count('all')} deals, checked ${data.updated}.`;
-  const xpPage = (slug, xTitle, xDesc, current, c = null) => `<!doctype html>
+  const xpPage = (slug, xTitle, xDesc, current, c = null, x = {}) => `<!doctype html>
 <html lang="en" class="xp-html">
 <head>
 <meta charset="utf-8">
@@ -120,8 +182,9 @@ export async function buildGlassPages(root, data) {
 <script src="/js/core.js" defer></script>
 <script src="/js/app.js" defer></script>
 <script src="/js/gate.js" defer></script>
+${x.ld ? `<script type="application/ld+json">${JSON.stringify(x.ld).replace(/</g, '\\u003c')}</script>` : ''}
 </head>
-<body class="is-explore" data-page-cat="all" data-explore data-xp-cat="${c ? c.id : 'all'}">
+<body class="is-explore" data-page-cat="all" data-explore data-xp-cat="${c ? c.id : 'all'}"${x.tag ? ` data-xp-tag="${esc(x.tag)}"` : ''}>
 <a class="skip" href="#store">Skip to the deals</a>
 
 ${bg}
@@ -139,8 +202,8 @@ ${header.replace(`href="/${current}/"`, `href="/${current}/" aria-current="page"
     <header class="xp-head">
       <span class="xp-head-ico" data-xp-ico aria-hidden="true"></span>
       <div>
-        <h1 data-xp-title>${c ? esc(c.label) : 'All deals'}</h1>
-        <p><span data-xp-blurb>${c ? esc(c.blurb) : 'Every deal in DevDeals.'}</span> · <span data-xp-n>${count(c ? c.id : 'all')} listed</span></p>
+        <h1 data-xp-title>${esc(x.h1 || (c ? c.label : 'All deals'))}</h1>
+        <p><span data-xp-blurb>${esc(x.blurb || (c ? c.blurb : 'Every deal in DevDeals.'))}</span> · <span data-xp-n>${x.n ?? count(c ? c.id : 'all')} listed</span></p>
       </div>
     </header>
     <div class="xp-bar">
@@ -163,7 +226,8 @@ ${header.replace(`href="/${current}/"`, `href="/${current}/" aria-current="page"
     </div>
     <div class="xp-grid" data-grid aria-live="polite"></div>
     <div class="more-wrap"><button type="button" class="xp-more" data-more hidden>Show more</button></div>
-${c && c.id === 'student' ? STUDENT_EXTRA : ''}
+${c && c.id === 'student' && !x.tag ? STUDENT_EXTRA : ''}
+${x.seo || ''}
   </main>
 </div>
 ${footless}</body>
@@ -173,9 +237,24 @@ ${footless}</body>
     ['explore', xTitle, xDesc],
     ['store', `The DevDeals store: all ${count('all')} free developer deals`, `Every free tier, credit grant, open model and perk we track, on one shelf. ${count('all')} deals, checked ${data.updated}.`],
   ];
-  for (const [slug, t, dsc, c] of [...pages, ...catPages]) {
+  {
+    const list = sortForList(data.deals.filter(d => (d.tags || []).includes('uncensored')));
+    const openCat = data.cats.find(c => c.id === 'open');
+    if (list.length && openCat) {
+      const s = { intro: `Free uncensored AI models and uncensored LLMs you can use right now: abliterated and Heretic builds of DeepSeek, GLM, Qwen, Gemma and Hermes, plus hosted uncensored chat and APIs. Each page shows the free ways to use the model and how to run it locally. Uncensored models answer without the usual refusals, so check each host's terms and use them responsibly.`,
+        faq: [['What is an uncensored AI model?', 'A model whose refusal behaviour has been removed or reduced, usually by fine-tuning or "abliteration" of an open-weight model, so it answers prompts a standard model would decline.'],
+          ['Are there free uncensored AI models?', `Yes. DevDeals lists ${list.length} free uncensored models: open weights you can download and run locally, plus hosts with free uncensored chat or API access.`],
+          ['What is the best uncensored LLM?', 'Uncensored builds of DeepSeek V4.1 Flash, GLM-5.3 and Qwen3.8-27B are the strongest right now. Gemma 4 31B Heretic and Dolphin Mistral 24B Venice are good picks for a single GPU.'],
+          ['How do I run an uncensored model locally?', 'Install LM Studio or Ollama, download a GGUF build of the model from Hugging Face, and pick a quant that fits your memory: about 0.6 GB per billion parameters at Q4.']] };
+      catPages.push(['uncensored-ai-models', `Uncensored AI Models: ${list.length} free uncensored LLMs (${Y}) · DevDeals`,
+        `${list.length} free uncensored AI models: abliterated and uncensored DeepSeek, GLM, Qwen, Gemma, Hermes and Venice, with free hosts and how to run each one locally.`,
+        openCat, { tag: 'uncensored', n: list.length, h1: 'Uncensored AI models', blurb: 'Free uncensored and abliterated LLMs, with free hosts and how to run each one.',
+          seo: seoBlock(`All ${list.length} free uncensored AI models`, list, s), ld: pageLd('uncensored-ai-models', 'Uncensored AI models', list, s) }]);
+    }
+  }
+  for (const [slug, t, dsc, c, x] of [...pages, ...catPages]) {
     await mkdir(path.join(pub, slug), { recursive: true });
-    await writeFile(path.join(pub, slug, 'index.html'), xpPage(slug, t, dsc, slug, c));
+    await writeFile(path.join(pub, slug, 'index.html'), xpPage(slug, t, dsc, slug, c, x));
   }
 
   /* ---------- one static page per deal: devdeals.site/<slug> ---------- */
@@ -206,7 +285,11 @@ ${footless}</body>
     const c = catOf(d.cat);
     const kind = (data.kinds && data.kinds[d.kind]) || '';
     const value = [d.value, d.valueNote].filter(Boolean).join(' ');
-    const title = `${d.name}: ${value} · DevDeals`;
+    const unc = (d.tags || []).includes('uncensored');
+    const title = d.seoTitle ? `${d.seoTitle} · DevDeals`
+      : unc ? `${d.name}: Free Uncensored Model & How to Run It`
+      : d.cat === 'open' ? `${d.name}: Free Open-Weight Model, License & How to Run It`
+      : `${d.name}: ${value} · DevDeals`;
     const desc = `${d.pitch} ${d.card === false ? 'No card needed. ' : ''}How to claim it, the catch, and the official link. Checked ${fmt(data.updated)}.`;
     const url = `${SITE}/${d.slug}`;
     const tags = [kind && `<span class="tag">${esc(kind)}</span>`,
@@ -363,6 +446,7 @@ Each deal page lives at ${SITE}/<deal-slug> and links only to the provider's off
 - [Home](${SITE}/): featured and premium deals
 - [Store](${SITE}/store/): every deal, filterable and sortable
 - [Explore](${SITE}/explore/): browse all deals by category
+- [Uncensored AI models](${SITE}/uncensored-ai-models/): free uncensored and abliterated LLMs with how to run them
 - [Sitemap](${SITE}/sitemap.xml): every URL on the site
 - [Full deal list for LLMs](${SITE}/llms-full.txt): every deal as one markdown line
 

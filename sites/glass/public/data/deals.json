@@ -137,6 +137,7 @@
       "mono": "H",
       "added": "2026-12-12",
       "premium": true,
+      "seoTitle": "Hostinger Coupon Code: 20% Off with DEVDEALS",
       "slug": "hostinger-20-off"
     },
     {
@@ -177,6 +178,7 @@
       "icon": "googlegemini",
       "mono": "G",
       "added": "2026-12-10",
+      "seoTitle": "Gemini API Free Tier: Free Gemini API Key & Limits",
       "slug": "google-ai-studio-gemini-api-free-tier"
     },
     {
@@ -218,6 +220,7 @@
       "icon": "groq",
       "mono": "Gq",
       "added": "2026-12-10",
+      "seoTitle": "Groq Free API: GroqCloud Free Plan Limits",
       "logo": "/logos/console.groq.com.png",
       "slug": "groqcloud-free-plan"
     },
@@ -260,6 +263,7 @@
       "icon": "openrouter",
       "mono": "OR",
       "added": "2026-12-10",
+      "seoTitle": "OpenRouter Free Models: Free LLM API Access",
       "slug": "openrouter-0-models"
     },
     {
@@ -300,6 +304,7 @@
       "icon": "nvidia",
       "mono": "NV",
       "added": "2026-12-10",
+      "seoTitle": "NVIDIA NIM Free API: Free Model Endpoints",
       "slug": "nvidia-nim-free-endpoints"
     },
     {
@@ -2883,6 +2888,7 @@
       "icon": "githubcopilot",
       "mono": "Cp",
       "added": "2026-12-10",
+      "seoTitle": "GitHub Copilot Free: Monthly Limits & How to Get It",
       "slug": "github-copilot-free"
     },
     {
@@ -4166,6 +4172,7 @@
       "icon": "githubcopilot",
       "mono": "Cp",
       "added": "2026-12-10",
+      "seoTitle": "GitHub Copilot Free for Students: How to Get Copilot Pro",
       "slug": "github-copilot-student-plan"
     },
     {
@@ -4206,6 +4213,7 @@
       "icon": "jetbrains",
       "mono": "JB",
       "added": "2026-12-10",
+      "seoTitle": "JetBrains Student License: All IDEs Free for Students",
       "slug": "jetbrains-for-students"
     },
     {
@@ -4325,6 +4333,7 @@
       "icon": "microsoftazure",
       "mono": "Az",
       "added": "2026-12-10",
+      "seoTitle": "Azure for Students: $100 Free Credit, No Credit Card",
       "slug": "microsoft-azure-azure-for-students"
     },
     {
@@ -4444,6 +4453,7 @@
       "icon": "amazonwebservices",
       "mono": "AWS",
       "added": "2026-12-10",
+      "seoTitle": "AWS Activate Credits: Up to $100K for Startups",
       "slug": "aws-activate"
     },
     {
@@ -14192,6 +14202,7 @@
       "icon": null,
       "mono": "GC",
       "added": "2026-12-11",
+      "seoTitle": "Google Cloud Free Credits: $300 Free Trial",
       "logo": "/logos/cloud.google.com.png",
       "slug": "google-cloud-free-trial"
     },
@@ -22038,6 +22049,7 @@
       "icon": null,
       "mono": "G",
       "added": "2026-12-11",
+      "seoTitle": "GitHub Student Developer Pack: What's Included & How to Get It",
       "logo": "/logos/education.github.com.png",
       "slug": "github-student-developer-pack"
     },
