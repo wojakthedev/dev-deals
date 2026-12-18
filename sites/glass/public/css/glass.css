@@ -1001,3 +1001,35 @@ html.gated, html.gated body { overflow: hidden; }
   .dp-panel .sh-hero { min-height: 280px; }
   .dp-panel .sh-body { padding: 28px 22px 0; }
 }
+
+/* Deal page: "How to run it" for model deals */
+.dp-run { margin-top: 8px; }
+.sh-body .dp-h3 { margin: 22px 0 10px; font: 600 16px/1.2 var(--sans, inherit); letter-spacing: -.01em; }
+.dp-facts { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 8px; margin: 12px 0 4px; }
+.dp-facts div { padding: 10px 13px; border-radius: 14px; background: rgba(255, 255, 255, .8); border: 1px solid var(--line); }
+.dp-facts dt { font: 500 10.5px/1 var(--mono); text-transform: uppercase; letter-spacing: .08em; color: var(--muted); }
+.dp-facts dd { margin: 6px 0 0; font-size: 14px; font-weight: 600; }
+.dp-ways { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+.dp-ways + .dp-ways { margin-top: 8px; }
+.dp-way { padding: 12px 14px; border-radius: 16px; background: rgba(255, 255, 255, .8); border: 1px solid var(--line); }
+.dp-way p { margin: 8px 0 0; font-size: 14px; line-height: 1.5; color: var(--ink-2, inherit); }
+.dp-way-h { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+.dp-way-h b { font-size: 15px; }
+.dp-kind { padding: 4px 9px; border-radius: 999px; font: 500 10.5px/1 var(--mono); text-transform: uppercase; letter-spacing: .06em; background: rgba(156, 140, 255, .16); color: #5B4BD6; }
+.dp-way-h a { margin-left: auto; display: inline-flex; align-items: center; gap: 4px; font-size: 13.5px; font-weight: 600; color: inherit; }
+.dp-way-h a svg { width: 13px; height: 13px; }
+.dp-cmd { display: flex; align-items: center; gap: 10px; margin-top: 10px; padding: 7px 7px 7px 12px; border-radius: 12px; background: #0B0B0F; color: #F2F1EE; }
+.dp-cmd span { font: 500 10px/1 var(--mono); text-transform: uppercase; letter-spacing: .08em; opacity: .6; white-space: nowrap; }
+.dp-cmd code { flex: 1; min-width: 0; overflow-x: auto; white-space: nowrap; font: 500 13px/1.4 var(--mono); }
+.dp-pre { position: relative; border-radius: 14px; background: #0B0B0F; color: #F2F1EE; }
+.dp-pre pre { margin: 0; padding: 16px 16px 52px; overflow-x: auto; font: 500 12.5px/1.6 var(--mono); }
+.dp-pre .btn { position: absolute; right: 8px; bottom: 8px; }
+.dp-list { margin: 0; padding-left: 18px; font-size: 14px; line-height: 1.6; }
+.dp-faq details { padding: 12px 14px; border-radius: 14px; background: rgba(255, 255, 255, .8); border: 1px solid var(--line); margin-bottom: 8px; }
+.dp-faq summary { cursor: pointer; font-weight: 600; font-size: 14.5px; }
+.dp-faq p { margin: 8px 0 0; font-size: 14px; line-height: 1.55; }
+.dp-note { margin-top: 14px; font-size: 13px; color: var(--muted); }
+.dp-panel .sh-body, .dp-panel .sh-hero { min-width: 0; }
+.dp-run, .dp-ways, .dp-way, .dp-pre { min-width: 0; max-width: 100%; }
+.sh-steps code, .dp-run p code { font: 500 12.5px/1 var(--mono); padding: 2px 6px; border-radius: 6px; background: rgba(11,11,15,.07); }
+.sh-steps a { color: inherit; text-decoration: underline; text-underline-offset: 2px; }

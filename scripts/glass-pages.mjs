@@ -223,6 +223,7 @@ ${footless}</body>
         { '@type': 'ListItem', position: 3, name: d.name, item: url }
       ]
     };
+    const ldAll = d.run?.faq ? [ld, { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: d.run.faq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) }] : ld;
     return `<!doctype html>
 <html lang="en">
 <head>
@@ -255,7 +256,7 @@ ${footless}</body>
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&family=Inter+Tight:wght@400;500;600;700;800&display=swap">
 <link rel="stylesheet" href="/css/glass.css">
-<script type="application/ld+json">${JSON.stringify(ld).replace(/</g, '\\u003c')}</script>
+<script type="application/ld+json">${JSON.stringify(ldAll).replace(/</g, '\\u003c')}</script>
 <script>window.DD_SITE = 'glass';</script>
 <script src="/data/deals.js" defer></script>
 <script src="/js/core.js" defer></script>
@@ -285,6 +286,7 @@ ${header}
       <h2 class="dp-h">How to claim</h2>
       <ol class="sh-steps">${(d.steps || []).map(x => `<li>${esc(x)}</li>`).join('')}</ol>
       ${d.code ? `<div class="sh-code"><span>Code</span><code>${esc(d.code)}</code><button type="button" class="btn btn-glass btn-sm" data-action="copy-code" data-code="${esc(d.code)}">Copy</button></div>` : ''}
+      ${runHtml(d)}
       <p class="sh-src">${d.src ? `Source: <a href="${esc(safe(d.srcUrl || d.url))}" target="_blank" rel="noopener">${esc(d.src)}</a> · ` : ''}checked ${esc(fmt(data.updated))}</p>
       <div class="sh-actions">
         <button type="button" class="btn btn-dark" data-action="grab" data-id="${esc(d.id)}" aria-pressed="false" data-on="In your bag" data-off="Add to bag" aria-label="Grab ${esc(d.name)}">${PLUS}<span>Add to bag</span></button>
@@ -303,6 +305,34 @@ ${tail}</body>
 </html>
 `;
   };
+  // "How to run it" for model deals (chat online / free API / download / one command, plus full guides)
+  const KIND = { web: 'Chat online', api: 'Free API', dl: 'Download', cmd: 'One command' };
+  const copyBtn = t => `<button type="button" class="btn btn-glass btn-sm" data-action="copy-code" data-code="${esc(t)}">Copy</button>`;
+  const runHtml = d => {
+    const r = d.run; if (!r) return '';
+    const way = w => w[0] === 'cmd'
+      ? `<li class="dp-way"><div class="dp-way-h"><b>${esc(w[1])}</b><span class="dp-kind">${KIND.cmd}</span></div><div class="dp-cmd"><code>${esc(w[2])}</code>${copyBtn(w[2])}</div></li>`
+      : `<li class="dp-way"><div class="dp-way-h"><b>${esc(w[1])}</b><span class="dp-kind">${KIND[w[0]] || 'Open'}</span><a href="${esc(safe(w[2]))}" target="_blank" rel="noopener nofollow">Open${OUT}</a></div></li>`;
+    const prov = p => `<li class="dp-way"><div class="dp-way-h"><b>${esc(p.name)}</b>${p.badge ? `<span class="dp-kind">${esc(p.badge)}</span>` : ''}${p.url ? `<a href="${esc(safe(p.url))}" target="_blank" rel="noopener nofollow">Open${OUT}</a>` : ''}</div>${p.text ? `<p>${esc(p.text)}</p>` : ''}${p.base ? `<div class="dp-cmd"><span>Base URL</span><code>${esc(p.base)}</code>${copyBtn(p.base)}</div>` : ''}${p.model ? `<div class="dp-cmd"><span>Model</span><code>${esc(p.model)}</code>${copyBtn(p.model)}</div>` : ''}${p.cmd ? `<div class="dp-cmd"><span>Command</span><code>${esc(p.cmd)}</code>${copyBtn(p.cmd)}</div>` : ''}</li>`;
+    let h = '<section class="dp-run" aria-label="How to run it"><h2 class="dp-h">How to run it</h2>';
+    const facts = [['Made by', r.by], r.size && ['Size', r.size], ...(r.facts || [])].filter(Boolean);
+    h += `<dl class="dp-facts">${facts.map(([k, v]) => `<div><dt>${esc(k)}</dt><dd>${esc(v)}</dd></div>`).join('')}</dl>`;
+    if (r.about) h += r.about.map(p => `<p class="sh-details">${esc(p)}</p>`).join('');
+    h += `<h3 class="dp-h3">Free ways to use it</h3><ul class="dp-ways">${(r.free || []).length ? r.free.map(prov).join('') : r.ways.map(way).join('')}</ul>`;
+    if (r.free && r.ways.some(w => w[0] === 'cmd')) h += `<ul class="dp-ways">${r.ways.filter(w => w[0] === 'cmd').map(way).join('')}</ul>`;
+    const dl = r.ways.find(w => w[0] === 'dl' && /huggingface\.co|ollama\.com/.test(w[2]));
+    if (dl && !r.steps) h += `<h3 class="dp-h3">Run it on your computer</h3><ol class="sh-steps">
+<li><span><b>Install a local runner.</b> <a href="https://lmstudio.ai" target="_blank" rel="noopener">LM Studio</a> (point and click) or <a href="https://ollama.com" target="_blank" rel="noopener">Ollama</a> (command line). Both are free.</span></li>
+<li><span><b>Get the weights.</b> Search for <code>${esc(d.name.replace(/\s*\(Uncensored\)$/, ''))}</code> in LM Studio, or open the <a href="${esc(safe(dl[2]))}" target="_blank" rel="noopener nofollow">${esc(dl[1])}</a> link and pick a GGUF build.</span></li>
+<li><span><b>Pick a size that fits.</b> A Q4 GGUF needs roughly 0.6 GB of GPU memory or RAM per billion parameters, so a 27B model wants about 16 GB and a 9B model about 6 GB.</span></li>
+<li><span><b>Chat or call it like an API.</b> LM Studio serves an OpenAI-compatible API at <code>http://localhost:1234/v1</code>, and Ollama at <code>http://localhost:11434/v1</code>.</span></li></ol>`;
+    if (r.steps) h += `<h3 class="dp-h3">Set up the free API</h3><ol class="sh-steps">${r.steps.map(([a, b]) => `<li><span><b>${esc(a)}.</b> ${esc(b)}</span></li>`).join('')}</ol>`;
+    if (r.code) h += `<h3 class="dp-h3">Try it</h3><div class="dp-pre"><pre><code>${esc(r.code)}</code></pre>${copyBtn(r.code)}</div>`;
+    if (r.limits) h += `<h3 class="dp-h3">Limits</h3><ul class="dp-list">${r.limits.map(x => `<li><span>${esc(x)}</span></li>`).join('')}</ul>`;
+    if (r.faq) h += `<h3 class="dp-h3">FAQ</h3><div class="dp-faq">${r.faq.map(([q, a]) => `<details><summary>${esc(q)}</summary><p>${esc(a)}</p></details>`).join('')}</div>`;
+    return h + '<p class="dp-note">Free offers change often, so check the provider before you rely on one.</p></section>';
+  };
+
   let dealCount = 0;
   for (const d of data.deals) {
     await writeFile(path.join(pub, d.slug + '.html'), dealPage(d));

@@ -1306,6 +1306,128 @@
       "icon": null,
       "mono": "DE",
       "added": "2026-12-18",
+      "run": {
+        "ways": [
+          [
+            "api",
+            "Experiential Labs (free)",
+            "https://platform.experientiallabs.ai/models/deepseek-v4.1-flash-1214-uncensored"
+          ],
+          [
+            "web",
+            "OpenCode (free)",
+            "https://opencode.ai/docs/zen/"
+          ],
+          [
+            "web",
+            "Unrestrictable chat",
+            "https://unrestrictable.ai/chat?model=deepseek-v4.1-flash-1214-abliterated"
+          ],
+          [
+            "dl",
+            "Hugging Face",
+            "https://huggingface.co/OpenUncensored/DeepSeek-V4.1-Flash-1214-Uncensored"
+          ],
+          [
+            "dl",
+            "GGUF",
+            "https://huggingface.co/AtomicChat/DeepSeek-V4.1-Flash-1214-Uncensored-GSQ-RCO-GGUF"
+          ]
+        ],
+        "size": "MoE · 1.05M context",
+        "by": "OpenUncensored",
+        "facts": [
+          [
+            "Free on",
+            "OpenCode + Experiential Labs"
+          ],
+          [
+            "Price now",
+            "$0 (launch promo)"
+          ],
+          [
+            "Context",
+            "1.05M (200K free in OpenCode)"
+          ],
+          [
+            "Released",
+            "14 Dec 2026"
+          ]
+        ],
+        "about": [
+          "DeepSeek shipped V4.1 Flash 1214 on 14 Dec 2026 as the update to the 1017 build. This is the uncensored version: OpenUncensored's build of the same weights with refusals removed. Text in, text out, with thinking on by default.",
+          "Right now you can use it for free in two places: OpenCode, the open-source coding agent, and Experiential Labs, which serves it on an OpenAI-compatible API during a free launch window."
+        ],
+        "free": [
+          {
+            "name": "OpenCode",
+            "badge": "Free",
+            "url": "https://opencode.ai/docs/zen/",
+            "text": "Free inside the OpenCode app for a limited time. Pick the free DeepSeek V4.1 Flash model in OpenCode Zen (model id deepseek-v4.1-flash-free). Free tier is capped at 200K context and 32K output, and only works inside OpenCode, not as a raw API.",
+            "cmd": "npm i -g opencode-ai && opencode"
+          },
+          {
+            "name": "Experiential Labs",
+            "badge": "Free API",
+            "url": "https://platform.experientiallabs.ai/models/deepseek-v4.1-flash-1214-uncensored",
+            "text": "$0 on the :free model id during the launch promo (announced 15 Dec, about 2 days, so it ends around 17 Dec 2026). Sign in with Google, GitHub or email. The promo asks for a payment method. Zero data retention on the free route.",
+            "base": "https://api.experientiallabs.ai/v1",
+            "model": "deepseek-v4.1-flash-1214-uncensored:free"
+          },
+          {
+            "name": "Unrestrictable",
+            "badge": "No account",
+            "url": "https://unrestrictable.ai/chat?model=deepseek-v4.1-flash-1214-abliterated",
+            "text": "Chat with the abliterated 1214 build in the browser. 5 free turns with no account, then 5 messages a day signed in."
+          },
+          {
+            "name": "Run it yourself",
+            "badge": "MIT",
+            "url": "https://huggingface.co/OpenUncensored/DeepSeek-V4.1-Flash-1214-Uncensored",
+            "text": "Open weights on Hugging Face, plus GGUF builds from AtomicChat. It's a very large MoE, so you need a lot of RAM or a multi-GPU rig."
+          }
+        ],
+        "steps": [
+          [
+            "Sign in",
+            "Open Experiential Labs and sign in with Google, GitHub or email."
+          ],
+          [
+            "Make a key",
+            "Go to Settings → API Keys and create a key. Save it as EXPLABS_API_KEY."
+          ],
+          [
+            "Call the :free model",
+            "Use any OpenAI-compatible client with the base URL and model id below."
+          ]
+        ],
+        "code": "curl https://api.experientiallabs.ai/v1/chat/completions \\\n  -H \"Authorization: Bearer $EXPLABS_API_KEY\" \\\n  -H \"Content-Type: application/json\" \\\n  -d '{\"model\": \"deepseek-v4.1-flash-1214-uncensored:free\", \"messages\": [{\"role\": \"user\", \"content\": \"Hello\"}]}'",
+        "limits": [
+          "Experiential Labs promo: 200M input + 50M output tokens in total, 50M in / 10M out per day, 15M in / 3M out per hour.",
+          "After the promo: $0.23 per 1M input, $0.022 per 1M cached input, $0.90 per 1M output.",
+          "OpenCode free tier: 200K context, 32K output, only inside the OpenCode app.",
+          "Free offers change fast. Check the provider before you rely on one."
+        ],
+        "faq": [
+          [
+            "Is it really free?",
+            "Yes, for now. OpenCode has it free for a limited time, and Experiential Labs' :free model id costs $0 until the launch promo ends, around 17 Dec 2026."
+          ],
+          [
+            "How is it different from the 1017 build?",
+            "1214 is DeepSeek's newer checkpoint from 14 Dec 2026. The 1017 uncensored build is still listed separately in the vault."
+          ],
+          [
+            "Uncensored or abliterated?",
+            "Experiential Labs and Hugging Face serve OpenUncensored's uncensored build. Unrestrictable runs an abliterated version of the same 1214 model."
+          ],
+          [
+            "Can I run it locally?",
+            "Yes, the weights are MIT-licensed with GGUF builds, but it is very large. Most people should use the free API."
+          ]
+        ],
+        "checked": "16 Dec 2026"
+      },
       "logo": "/logos/huggingface.co.png",
       "slug": "deepseek-v4-1-flash-1214-uncensored"
     },
@@ -1346,6 +1468,22 @@
       "icon": null,
       "mono": "DE",
       "added": "2026-12-18",
+      "run": {
+        "ways": [
+          [
+            "api",
+            "One AI API Key (free)",
+            "https://oneaiapikey.com/models/dealignai-deepseek-v4-1-flash-uncensored-fp8/"
+          ],
+          [
+            "web",
+            "One AI chat",
+            "https://oneaiapikey.com/chat?model=dealignai-deepseek-v4.1-flash-uncensored-fp8:free"
+          ]
+        ],
+        "size": "MoE · FP8 · 1.05M context",
+        "by": "DealignAI"
+      },
       "slug": "deepseek-v4-1-flash-uncensored"
     },
     {
@@ -1385,6 +1523,22 @@
       "icon": null,
       "mono": "DE",
       "added": "2026-12-18",
+      "run": {
+        "ways": [
+          [
+            "web",
+            "Unrestrictable chat",
+            "https://unrestrictable.ai/chat?model=deepseek-v3.2-uncensored"
+          ],
+          [
+            "api",
+            "Unrestrictable API",
+            "https://unrestrictable.ai"
+          ]
+        ],
+        "size": "164K context",
+        "by": "Unrestrictable"
+      },
       "slug": "deepseek-v3-2-uncensored"
     },
     {
@@ -1423,6 +1577,17 @@
       "icon": null,
       "mono": "AP",
       "added": "2026-12-18",
+      "run": {
+        "ways": [
+          [
+            "api",
+            "APIsFreeLLM",
+            "https://apisfreellm.com/"
+          ]
+        ],
+        "size": "~35B · 32K context",
+        "by": "APIsFreeLLM"
+      },
       "slug": "apisfreellm-free-ai-uncensored-no-key"
     },
     {
@@ -1461,6 +1626,17 @@
       "icon": null,
       "mono": "NE",
       "added": "2026-12-18",
+      "run": {
+        "ways": [
+          [
+            "api",
+            "One AI API Key (free)",
+            "https://oneaiapikey.com/models/nemotron-3-ultra-550b-a55b-uncensored"
+          ]
+        ],
+        "size": "550B MoE · 55B active",
+        "by": "One AI API Key"
+      },
       "slug": "nemotron-3-ultra-550b-uncensored"
     },
     {
@@ -1499,6 +1675,17 @@
       "icon": null,
       "mono": "K2",
       "added": "2026-12-18",
+      "run": {
+        "ways": [
+          [
+            "api",
+            "One AI API Key (free)",
+            "https://oneaiapikey.com/models/k2-horizon-375b-a23b-uncensored"
+          ]
+        ],
+        "size": "375B MoE · 23B active",
+        "by": "One AI API Key"
+      },
       "slug": "k2-horizon-375b-uncensored"
     },
     {
@@ -1538,6 +1725,22 @@
       "icon": null,
       "mono": "HU",
       "added": "2026-12-18",
+      "run": {
+        "ways": [
+          [
+            "api",
+            "Featherless",
+            "https://featherless.ai/models/huihui-ai/Huihui-Qwen3.8-27B-abliterated"
+          ],
+          [
+            "dl",
+            "Hugging Face",
+            "https://huggingface.co/models?search=Huihui-Qwen3.8-27B-abliterated"
+          ]
+        ],
+        "size": "27B dense",
+        "by": "huihui-ai"
+      },
       "logo": "/logos/huggingface.co.png",
       "slug": "huihui-qwen3-8-27b-abliterated"
     },
@@ -1578,6 +1781,22 @@
       "icon": null,
       "mono": "QW",
       "added": "2026-12-18",
+      "run": {
+        "ways": [
+          [
+            "api",
+            "Featherless",
+            "https://featherless.ai/models/OBLITERATUS/Qwen3.8-27B-OBLITERATED"
+          ],
+          [
+            "dl",
+            "Hugging Face",
+            "https://huggingface.co/models?search=Qwen3.8-27B-OBLITERATED"
+          ]
+        ],
+        "size": "27B dense",
+        "by": "OBLITERATUS"
+      },
       "logo": "/logos/huggingface.co.png",
       "slug": "qwen3-8-27b-obliterated"
     },
@@ -1619,6 +1838,32 @@
       "icon": null,
       "mono": "DE",
       "added": "2026-12-18",
+      "run": {
+        "ways": [
+          [
+            "web",
+            "Unrestrictable",
+            "https://unrestrictable.ai"
+          ],
+          [
+            "api",
+            "One AI API Key",
+            "https://oneaiapikey.com"
+          ],
+          [
+            "dl",
+            "Ollama builds",
+            "https://ollama.com/eriktonon/deepseek-v4.1-flash-1017/tags"
+          ],
+          [
+            "dl",
+            "Hugging Face",
+            "https://huggingface.co/models?search=deepseek-v4.1-flash%20uncensored"
+          ]
+        ],
+        "size": "MoE",
+        "by": "Community"
+      },
       "slug": "deepseek-v4-1-flash-1017-uncensored"
     },
     {
@@ -1659,6 +1904,27 @@
       "icon": null,
       "mono": "GL",
       "added": "2026-12-18",
+      "run": {
+        "ways": [
+          [
+            "api",
+            "One AI API Key (free)",
+            "https://oneaiapikey.com/models/dealignai-glm-5-3-uncensored-fp8"
+          ],
+          [
+            "web",
+            "Unrestrictable chat",
+            "https://unrestrictable.ai/chat?model=glm-5.3-uncensored"
+          ],
+          [
+            "dl",
+            "Hugging Face",
+            "https://huggingface.co/models?search=glm-5.3%20uncensored"
+          ]
+        ],
+        "size": "MoE",
+        "by": "Community"
+      },
       "logo": "/logos/huggingface.co.png",
       "slug": "glm-5-3-uncensored"
     },
@@ -1697,6 +1963,16 @@
       "icon": null,
       "mono": "IN",
       "added": "2026-12-18",
+      "run": {
+        "ways": [
+          [
+            "dl",
+            "Hugging Face",
+            "https://huggingface.co/models?search=inkling%202%20mini"
+          ]
+        ],
+        "by": "Community"
+      },
       "logo": "/logos/huggingface.co.png",
       "slug": "inkling-2-mini-uncensored"
     },
@@ -1737,6 +2013,22 @@
       "icon": null,
       "mono": "QW",
       "added": "2026-12-18",
+      "run": {
+        "ways": [
+          [
+            "api",
+            "Inferway (1.5M tok/day)",
+            "https://inferway.ai/model/qwen3.8-27b-uncensored"
+          ],
+          [
+            "dl",
+            "Hugging Face",
+            "https://huggingface.co/models?search=qwen3.8-27b%20abliterated"
+          ]
+        ],
+        "size": "27B dense",
+        "by": "Community"
+      },
       "logo": "/logos/huggingface.co.png",
       "slug": "qwen3-8-27b-abliterated"
     },
@@ -1777,6 +2069,22 @@
       "icon": null,
       "mono": "QW",
       "added": "2026-12-18",
+      "run": {
+        "ways": [
+          [
+            "dl",
+            "Hugging Face",
+            "https://huggingface.co/huihui-ai/Huihui-Qwen3.8-Flash-Next-abliterated"
+          ],
+          [
+            "dl",
+            "GGUF",
+            "https://huggingface.co/huihui-ai/Huihui-Qwen3.8-Flash-Next-abliterated-GGUF"
+          ]
+        ],
+        "size": "~177B MoE",
+        "by": "huihui-ai"
+      },
       "logo": "/logos/huggingface.co.png",
       "slug": "qwen3-8-flash-next-abliterated"
     },
@@ -1816,6 +2124,17 @@
       "icon": null,
       "mono": "GL",
       "added": "2026-12-18",
+      "run": {
+        "ways": [
+          [
+            "dl",
+            "Hugging Face",
+            "https://huggingface.co/models?search=glm-5.3-flash%20uncensored"
+          ]
+        ],
+        "size": "MoE",
+        "by": "Community"
+      },
       "logo": "/logos/huggingface.co.png",
       "slug": "glm-5-3-flash-uncensored"
     },
@@ -1856,6 +2175,22 @@
       "icon": null,
       "mono": "HY",
       "added": "2026-12-18",
+      "run": {
+        "ways": [
+          [
+            "dl",
+            "Hugging Face",
+            "https://huggingface.co/models?search=hy4%20flash"
+          ],
+          [
+            "api",
+            "OrcaRouter API",
+            "https://www.orcarouter.ai/models/orca/orcacyber-hy4-flash"
+          ]
+        ],
+        "size": "MoE",
+        "by": "Community"
+      },
       "logo": "/logos/huggingface.co.png",
       "slug": "hy4-flash-uncensored"
     },
@@ -1896,6 +2231,22 @@
       "icon": null,
       "mono": "DE",
       "added": "2026-12-18",
+      "run": {
+        "ways": [
+          [
+            "cmd",
+            "Ollama",
+            "ollama run tranhuythang9999/deepseek-v4-pro-9b-heretic"
+          ],
+          [
+            "dl",
+            "Hugging Face",
+            "https://huggingface.co/models?search=DeepSeek-V4-Pro-Qwen3.5-9B%20heretic"
+          ]
+        ],
+        "size": "9B dense",
+        "by": "Community"
+      },
       "logo": "/logos/huggingface.co.png",
       "slug": "deepseek-v4-pro-qwen3-5-9b-heretic"
     },
@@ -1936,6 +2287,22 @@
       "icon": null,
       "mono": "GE",
       "added": "2026-12-18",
+      "run": {
+        "ways": [
+          [
+            "dl",
+            "Hugging Face",
+            "https://huggingface.co/coder3101/gemma-4-31B-it-heretic"
+          ],
+          [
+            "dl",
+            "GGUF builds",
+            "https://huggingface.co/models?search=gemma-4-31B%20heretic%20gguf"
+          ]
+        ],
+        "size": "31B dense",
+        "by": "coder3101"
+      },
       "logo": "/logos/huggingface.co.png",
       "slug": "gemma-4-31b-heretic"
     },
@@ -1976,6 +2343,22 @@
       "icon": null,
       "mono": "VE",
       "added": "2026-12-18",
+      "run": {
+        "ways": [
+          [
+            "web",
+            "Venice AI",
+            "https://venice.ai"
+          ],
+          [
+            "dl",
+            "Hugging Face",
+            "https://huggingface.co/models?search=venice%20uncensored"
+          ]
+        ],
+        "size": "128K context",
+        "by": "Venice AI"
+      },
       "logo": "/logos/huggingface.co.png",
       "slug": "venice-uncensored-1-2"
     },
@@ -2015,6 +2398,17 @@
       "icon": null,
       "mono": "GE",
       "added": "2026-12-18",
+      "run": {
+        "ways": [
+          [
+            "dl",
+            "Hugging Face",
+            "https://huggingface.co/models?search=gemma-4%20heretic"
+          ]
+        ],
+        "size": "26B / 31B",
+        "by": "Community"
+      },
       "logo": "/logos/huggingface.co.png",
       "slug": "gemma-4-heretic"
     },
@@ -2055,6 +2449,22 @@
       "icon": null,
       "mono": "QW",
       "added": "2026-12-18",
+      "run": {
+        "ways": [
+          [
+            "api",
+            "Inferway (1.5M tok/day)",
+            "https://inferway.ai/model/qwen3.8-27b-uncensored"
+          ],
+          [
+            "dl",
+            "Hugging Face",
+            "https://huggingface.co/models?search=qwen3.8-27b%20uncensored"
+          ]
+        ],
+        "size": "27B dense",
+        "by": "Community / Inferway"
+      },
       "logo": "/logos/huggingface.co.png",
       "slug": "qwen3-8-27b-uncensored"
     },
@@ -2095,6 +2505,22 @@
       "icon": null,
       "mono": "DE",
       "added": "2026-12-18",
+      "run": {
+        "ways": [
+          [
+            "web",
+            "Unrestrictable",
+            "https://unrestrictable.ai"
+          ],
+          [
+            "api",
+            "One AI API Key",
+            "https://oneaiapikey.com"
+          ]
+        ],
+        "size": "MoE",
+        "by": "Unrestrictable"
+      },
       "slug": "deepseek-v4-1-flash-abliterated"
     },
     {
@@ -2134,6 +2560,22 @@
       "icon": null,
       "mono": "DO",
       "added": "2026-12-18",
+      "run": {
+        "ways": [
+          [
+            "cmd",
+            "Ollama",
+            "ollama run dolphin3"
+          ],
+          [
+            "dl",
+            "Hugging Face",
+            "https://huggingface.co/models?search=Dolphin3.0"
+          ]
+        ],
+        "size": "8B",
+        "by": "Cognitive Computations"
+      },
       "logo": "/logos/huggingface.co.png",
       "slug": "dolphin-3-0-uncensored"
     },
@@ -2174,6 +2616,22 @@
       "icon": null,
       "mono": "DO",
       "added": "2026-12-18",
+      "run": {
+        "ways": [
+          [
+            "web",
+            "Venice AI",
+            "https://venice.ai"
+          ],
+          [
+            "dl",
+            "Hugging Face",
+            "https://huggingface.co/cognitivecomputations/Dolphin-Mistral-24B-Venice-Edition"
+          ]
+        ],
+        "size": "24B dense",
+        "by": "Cognitive Computations"
+      },
       "logo": "/logos/huggingface.co.png",
       "slug": "dolphin-mistral-24b-venice-uncensored"
     },
@@ -2214,6 +2672,22 @@
       "icon": null,
       "mono": "GE",
       "added": "2026-12-18",
+      "run": {
+        "ways": [
+          [
+            "web",
+            "HF Space",
+            "https://huggingface.co/spaces/markpaulm/gemma-4-31B-it-abliterated"
+          ],
+          [
+            "dl",
+            "Hugging Face",
+            "https://huggingface.co/models?search=gemma-4-31b%20abliterated"
+          ]
+        ],
+        "size": "31B dense",
+        "by": "Community"
+      },
       "logo": "/logos/huggingface.co.png",
       "slug": "gemma-4-31b-abliterated"
     },
@@ -2253,6 +2727,17 @@
       "icon": null,
       "mono": "NE",
       "added": "2026-12-18",
+      "run": {
+        "ways": [
+          [
+            "dl",
+            "Hugging Face",
+            "https://huggingface.co/MarinaraSpaghetti/NemoMix-Unleashed-12B"
+          ]
+        ],
+        "size": "12B",
+        "by": "MarinaraSpaghetti"
+      },
       "logo": "/logos/huggingface.co.png",
       "slug": "nemomix-unleashed-12b-uncensored"
     },
@@ -2293,6 +2778,22 @@
       "icon": null,
       "mono": "HE",
       "added": "2026-12-18",
+      "run": {
+        "ways": [
+          [
+            "api",
+            "OpenRouter",
+            "https://openrouter.ai/models?max_price=0&q=hermes"
+          ],
+          [
+            "dl",
+            "Hugging Face",
+            "https://huggingface.co/NousResearch"
+          ]
+        ],
+        "size": "14B – 405B",
+        "by": "Nous Research"
+      },
       "logo": "/logos/huggingface.co.png",
       "slug": "hermes-4-uncensored"
     },
@@ -2331,6 +2832,16 @@
       "icon": null,
       "mono": "HE",
       "added": "2026-12-18",
+      "run": {
+        "ways": [
+          [
+            "dl",
+            "Hugging Face",
+            "https://huggingface.co/HemmingwayAI/Hemmingway-1-Unlocked"
+          ]
+        ],
+        "by": "HemmingwayAI"
+      },
       "logo": "/logos/huggingface.co.png",
       "slug": "hemmingwayai-hemmingway-1-unlocked-uncensored"
     },
