@@ -1230,6 +1230,1025 @@
       "added": "2026-12-10"
     },
     {
+      "id": "deepseek-v4-1-flash-1214-uncensored",
+      "name": "DeepSeek V4.1 Flash 1214 Uncensored",
+      "brand": "DeepSeek",
+      "cat": "open",
+      "kind": "open",
+      "value": "FREE",
+      "valueNote": "uncensored weights",
+      "usd": 0,
+      "pitch": "Uncensored build of DeepSeek's newest V4.1 Flash (14 Dec 2026).",
+      "details": "Uncensored build of DeepSeek's newest V4.1 Flash (14 Dec 2026). Free on OpenCode and on Experiential Labs' free API right now. Size: MoE · 1.05M context. License: MIT · open weights. Uncensored models answer without the usual refusals, so check each host's terms and use them responsibly.",
+      "perks": [
+        "Uncensored",
+        "MoE · 1.05M context",
+        "MIT · open weights"
+      ],
+      "steps": [
+        "Free API on Experiential Labs (free)",
+        "Chat free at OpenCode (free)",
+        "Chat free at Unrestrictable chat"
+      ],
+      "url": "https://huggingface.co/OpenUncensored/DeepSeek-V4.1-Flash-1214-Uncensored",
+      "code": null,
+      "card": false,
+      "expires": null,
+      "src": "huggingface.co",
+      "srcUrl": "https://huggingface.co/OpenUncensored/DeepSeek-V4.1-Flash-1214-Uncensored",
+      "hot": true,
+      "isNew": true,
+      "tags": [
+        "uncensored",
+        "weights"
+      ],
+      "color": "#2B2B33",
+      "color2": "#9C8CFF",
+      "icon": null,
+      "mono": "DE",
+      "added": "2026-12-18"
+    },
+    {
+      "id": "deepseek-v4-1-flash-uncensored",
+      "name": "DeepSeek V4.1 Flash Uncensored",
+      "brand": "DeepSeek",
+      "cat": "open",
+      "kind": "free",
+      "value": "FREE",
+      "valueNote": "uncensored, hosted",
+      "usd": 0,
+      "pitch": "DealignAI's uncensored FP8 build of DeepSeek V4.1 Flash for long chats and code.",
+      "details": "DealignAI's uncensored FP8 build of DeepSeek V4.1 Flash for long chats and code. Free API on One AI API Key (100 requests + 3M tokens a day). Size: MoE · FP8 · 1.05M context. License: Hosted free. Uncensored models answer without the usual refusals, so check each host's terms and use them responsibly.",
+      "perks": [
+        "Uncensored",
+        "MoE · FP8 · 1.05M context",
+        "Hosted free"
+      ],
+      "steps": [
+        "Free API on One AI API Key (free)",
+        "Chat free at One AI chat"
+      ],
+      "url": "https://oneaiapikey.com/models/dealignai-deepseek-v4-1-flash-uncensored-fp8/",
+      "code": null,
+      "card": false,
+      "expires": null,
+      "src": "oneaiapikey.com",
+      "srcUrl": "https://oneaiapikey.com/models/dealignai-deepseek-v4-1-flash-uncensored-fp8/",
+      "hot": true,
+      "isNew": true,
+      "tags": [
+        "uncensored",
+        "hosted"
+      ],
+      "color": "#2B2B33",
+      "color2": "#9C8CFF",
+      "icon": null,
+      "mono": "DE",
+      "added": "2026-12-18"
+    },
+    {
+      "id": "deepseek-v3-2-uncensored",
+      "name": "DeepSeek V3.2 Uncensored",
+      "brand": "DeepSeek",
+      "cat": "open",
+      "kind": "free",
+      "value": "FREE",
+      "valueNote": "uncensored, hosted",
+      "usd": 0,
+      "pitch": "Uncensored DeepSeek V3.2.",
+      "details": "Uncensored DeepSeek V3.2. 10 free browser turns a day with no account, plus an OpenAI-compatible API (deepseek-v3.2-uncensored). Size: 164K context. License: Free tier. Uncensored models answer without the usual refusals, so check each host's terms and use them responsibly.",
+      "perks": [
+        "Uncensored",
+        "164K context",
+        "Free tier"
+      ],
+      "steps": [
+        "Chat free at Unrestrictable chat",
+        "Free API on Unrestrictable API"
+      ],
+      "url": "https://unrestrictable.ai/chat?model=deepseek-v3.2-uncensored",
+      "code": null,
+      "card": false,
+      "expires": null,
+      "src": "unrestrictable.ai",
+      "srcUrl": "https://unrestrictable.ai/chat?model=deepseek-v3.2-uncensored",
+      "hot": false,
+      "isNew": true,
+      "tags": [
+        "uncensored",
+        "hosted"
+      ],
+      "color": "#2B2B33",
+      "color2": "#9C8CFF",
+      "icon": null,
+      "mono": "DE",
+      "added": "2026-12-18"
+    },
+    {
+      "id": "free-ai-no-key-uncensored",
+      "name": "APIsFreeLLM free-ai Uncensored (no key)",
+      "brand": "APIsFreeLLM",
+      "cat": "open",
+      "kind": "free",
+      "value": "FREE",
+      "valueNote": "uncensored, hosted",
+      "usd": 0,
+      "pitch": "Uncensored chat API with no key and no sign-up: send any string as the key.",
+      "details": "Uncensored chat API with no key and no sign-up: send any string as the key. 10,000 requests or 10M tokens a day per IP. Requests are logged, so keep it non-private. Size: ~35B · 32K context. License: Free, no key. Uncensored models answer without the usual refusals, so check each host's terms and use them responsibly.",
+      "perks": [
+        "Uncensored",
+        "~35B · 32K context",
+        "Free, no key"
+      ],
+      "steps": [
+        "Free API on APIsFreeLLM"
+      ],
+      "url": "https://apisfreellm.com/",
+      "code": null,
+      "card": false,
+      "expires": null,
+      "src": "apisfreellm.com",
+      "srcUrl": "https://apisfreellm.com/",
+      "hot": true,
+      "isNew": true,
+      "tags": [
+        "uncensored",
+        "hosted"
+      ],
+      "color": "#2B2B33",
+      "color2": "#9C8CFF",
+      "icon": null,
+      "mono": "AP",
+      "added": "2026-12-18"
+    },
+    {
+      "id": "nemotron-3-ultra-550b-uncensored",
+      "name": "Nemotron 3 Ultra 550B Uncensored",
+      "brand": "Nemotron",
+      "cat": "open",
+      "kind": "free",
+      "value": "FREE",
+      "valueNote": "uncensored, hosted",
+      "usd": 0,
+      "pitch": "NVIDIA's Nemotron 3 Ultra flagship, uncensored, on One AI API Key's free lane (nemotron-3-ultra-550b-a55b-uncensored:free).",
+      "details": "NVIDIA's Nemotron 3 Ultra flagship, uncensored, on One AI API Key's free lane (nemotron-3-ultra-550b-a55b-uncensored:free). Reported down at times. Size: 550B MoE · 55B active. License: Hosted free. Uncensored models answer without the usual refusals, so check each host's terms and use them responsibly.",
+      "perks": [
+        "Uncensored",
+        "550B MoE · 55B active",
+        "Hosted free"
+      ],
+      "steps": [
+        "Free API on One AI API Key (free)"
+      ],
+      "url": "https://oneaiapikey.com/models/nemotron-3-ultra-550b-a55b-uncensored",
+      "code": null,
+      "card": false,
+      "expires": null,
+      "src": "oneaiapikey.com",
+      "srcUrl": "https://oneaiapikey.com/models/nemotron-3-ultra-550b-a55b-uncensored",
+      "hot": false,
+      "isNew": true,
+      "tags": [
+        "uncensored",
+        "hosted"
+      ],
+      "color": "#2B2B33",
+      "color2": "#9C8CFF",
+      "icon": null,
+      "mono": "NE",
+      "added": "2026-12-18"
+    },
+    {
+      "id": "k2-horizon-375b-uncensored",
+      "name": "K2 Horizon 375B Uncensored",
+      "brand": "K2",
+      "cat": "open",
+      "kind": "free",
+      "value": "FREE",
+      "valueNote": "uncensored, hosted",
+      "usd": 0,
+      "pitch": "K2 Horizon 375B, uncensored, on One AI API Key's free lane (k2-horizon-375b-a23b-uncensored:free).",
+      "details": "K2 Horizon 375B, uncensored, on One AI API Key's free lane (k2-horizon-375b-a23b-uncensored:free). Reported down at times. Size: 375B MoE · 23B active. License: Hosted free. Uncensored models answer without the usual refusals, so check each host's terms and use them responsibly.",
+      "perks": [
+        "Uncensored",
+        "375B MoE · 23B active",
+        "Hosted free"
+      ],
+      "steps": [
+        "Free API on One AI API Key (free)"
+      ],
+      "url": "https://oneaiapikey.com/models/k2-horizon-375b-a23b-uncensored",
+      "code": null,
+      "card": false,
+      "expires": null,
+      "src": "oneaiapikey.com",
+      "srcUrl": "https://oneaiapikey.com/models/k2-horizon-375b-a23b-uncensored",
+      "hot": false,
+      "isNew": true,
+      "tags": [
+        "uncensored",
+        "hosted"
+      ],
+      "color": "#2B2B33",
+      "color2": "#9C8CFF",
+      "icon": null,
+      "mono": "K2",
+      "added": "2026-12-18"
+    },
+    {
+      "id": "huihui-qwen3-8-27b-abliterated",
+      "name": "Huihui Qwen3.8 27B Abliterated",
+      "brand": "Huihui",
+      "cat": "open",
+      "kind": "open",
+      "value": "FREE",
+      "valueNote": "uncensored weights",
+      "usd": 0,
+      "pitch": "Abliterated Qwen3.8 27B, good for uncensored coding chat.",
+      "details": "Abliterated Qwen3.8 27B, good for uncensored coding chat. Hosted on Featherless (flat monthly plan). Size: 27B dense. License: Open weights. Uncensored models answer without the usual refusals, so check each host's terms and use them responsibly.",
+      "perks": [
+        "Uncensored",
+        "27B dense",
+        "Open weights"
+      ],
+      "steps": [
+        "Free API on Featherless",
+        "Download from Hugging Face"
+      ],
+      "url": "https://huggingface.co/models?search=Huihui-Qwen3.8-27B-abliterated",
+      "code": null,
+      "card": false,
+      "expires": null,
+      "src": "huggingface.co",
+      "srcUrl": "https://huggingface.co/models?search=Huihui-Qwen3.8-27B-abliterated",
+      "hot": false,
+      "isNew": true,
+      "tags": [
+        "uncensored",
+        "weights"
+      ],
+      "color": "#2B2B33",
+      "color2": "#9C8CFF",
+      "icon": null,
+      "mono": "HU",
+      "added": "2026-12-18"
+    },
+    {
+      "id": "qwen3-8-27b-obliterated",
+      "name": "Qwen3.8 27B OBLITERATED",
+      "brand": "Qwen",
+      "cat": "open",
+      "kind": "open",
+      "value": "FREE",
+      "valueNote": "uncensored weights",
+      "usd": 0,
+      "pitch": "Refusal-removed Qwen3.8 27B tuned as an unrestricted coding assistant.",
+      "details": "Refusal-removed Qwen3.8 27B tuned as an unrestricted coding assistant. Hosted on Featherless. Size: 27B dense. License: Open weights. Uncensored models answer without the usual refusals, so check each host's terms and use them responsibly.",
+      "perks": [
+        "Uncensored",
+        "27B dense",
+        "Open weights"
+      ],
+      "steps": [
+        "Free API on Featherless",
+        "Download from Hugging Face"
+      ],
+      "url": "https://huggingface.co/models?search=Qwen3.8-27B-OBLITERATED",
+      "code": null,
+      "card": false,
+      "expires": null,
+      "src": "huggingface.co",
+      "srcUrl": "https://huggingface.co/models?search=Qwen3.8-27B-OBLITERATED",
+      "hot": false,
+      "isNew": true,
+      "tags": [
+        "uncensored",
+        "weights"
+      ],
+      "color": "#2B2B33",
+      "color2": "#9C8CFF",
+      "icon": null,
+      "mono": "QW",
+      "added": "2026-12-18"
+    },
+    {
+      "id": "deepseek-v4-1-flash-1017-uncensored",
+      "name": "DeepSeek V4.1 Flash 1017 Uncensored",
+      "brand": "DeepSeek",
+      "cat": "open",
+      "kind": "open",
+      "value": "FREE",
+      "valueNote": "uncensored weights",
+      "usd": 0,
+      "pitch": "Refusal-removed build of DeepSeek's 17 Oct 2026 V4.1 Flash checkpoint.",
+      "details": "Refusal-removed build of DeepSeek's 17 Oct 2026 V4.1 Flash checkpoint. Chat free, or run smaller builds in Ollama. Size: MoE. License: Open weights. Uncensored models answer without the usual refusals, so check each host's terms and use them responsibly.",
+      "perks": [
+        "Uncensored",
+        "MoE",
+        "Open weights"
+      ],
+      "steps": [
+        "Chat free at Unrestrictable",
+        "Free API on One AI API Key",
+        "Download from Ollama builds"
+      ],
+      "url": "https://ollama.com/eriktonon/deepseek-v4.1-flash-1017/tags",
+      "code": null,
+      "card": false,
+      "expires": null,
+      "src": "ollama.com",
+      "srcUrl": "https://ollama.com/eriktonon/deepseek-v4.1-flash-1017/tags",
+      "hot": true,
+      "isNew": true,
+      "tags": [
+        "uncensored",
+        "weights"
+      ],
+      "color": "#2B2B33",
+      "color2": "#9C8CFF",
+      "icon": null,
+      "mono": "DE",
+      "added": "2026-12-18"
+    },
+    {
+      "id": "glm-5-3-uncensored",
+      "name": "GLM-5.3 Uncensored",
+      "brand": "GLM",
+      "cat": "open",
+      "kind": "free",
+      "value": "FREE",
+      "valueNote": "uncensored, hosted",
+      "usd": 0,
+      "pitch": "Uncensored GLM-5.3, good for reasoning and code.",
+      "details": "Uncensored GLM-5.3, good for reasoning and code. Free API promo with a daily cap. Size: MoE. License: Hosted free. Uncensored models answer without the usual refusals, so check each host's terms and use them responsibly.",
+      "perks": [
+        "Uncensored",
+        "MoE",
+        "Hosted free"
+      ],
+      "steps": [
+        "Free API on One AI API Key (free)",
+        "Chat free at Unrestrictable chat",
+        "Download from Hugging Face"
+      ],
+      "url": "https://huggingface.co/models?search=glm-5.3%20uncensored",
+      "code": null,
+      "card": false,
+      "expires": null,
+      "src": "huggingface.co",
+      "srcUrl": "https://huggingface.co/models?search=glm-5.3%20uncensored",
+      "hot": true,
+      "isNew": true,
+      "tags": [
+        "uncensored",
+        "hosted"
+      ],
+      "color": "#2B2B33",
+      "color2": "#9C8CFF",
+      "icon": null,
+      "mono": "GL",
+      "added": "2026-12-18"
+    },
+    {
+      "id": "inkling-2-mini-uncensored",
+      "name": "Inkling 2 Mini Uncensored",
+      "brand": "Inkling",
+      "cat": "open",
+      "kind": "open",
+      "value": "FREE",
+      "valueNote": "uncensored weights",
+      "usd": 0,
+      "pitch": "Small uncensored model.",
+      "details": "Small uncensored model. Search Hugging Face for the latest build. License: Open weights. Uncensored models answer without the usual refusals, so check each host's terms and use them responsibly.",
+      "perks": [
+        "Uncensored",
+        "Open weights"
+      ],
+      "steps": [
+        "Download from Hugging Face"
+      ],
+      "url": "https://huggingface.co/models?search=inkling%202%20mini",
+      "code": null,
+      "card": false,
+      "expires": null,
+      "src": "huggingface.co",
+      "srcUrl": "https://huggingface.co/models?search=inkling%202%20mini",
+      "hot": true,
+      "isNew": true,
+      "tags": [
+        "uncensored",
+        "weights"
+      ],
+      "color": "#2B2B33",
+      "color2": "#9C8CFF",
+      "icon": null,
+      "mono": "IN",
+      "added": "2026-12-18"
+    },
+    {
+      "id": "qwen3-8-27b-abliterated",
+      "name": "Qwen3.8-27B Abliterated",
+      "brand": "Qwen",
+      "cat": "open",
+      "kind": "open",
+      "value": "FREE",
+      "valueNote": "uncensored weights",
+      "usd": 0,
+      "pitch": "Qwen3.8 27B with refusals removed.",
+      "details": "Qwen3.8 27B with refusals removed. Fits a 16–24 GB GPU, or use it free by API. Size: 27B dense. License: Open weights. Uncensored models answer without the usual refusals, so check each host's terms and use them responsibly.",
+      "perks": [
+        "Uncensored",
+        "27B dense",
+        "Open weights"
+      ],
+      "steps": [
+        "Free API on Inferway (1.5M tok/day)",
+        "Download from Hugging Face"
+      ],
+      "url": "https://huggingface.co/models?search=qwen3.8-27b%20abliterated",
+      "code": null,
+      "card": false,
+      "expires": null,
+      "src": "huggingface.co",
+      "srcUrl": "https://huggingface.co/models?search=qwen3.8-27b%20abliterated",
+      "hot": true,
+      "isNew": true,
+      "tags": [
+        "uncensored",
+        "weights"
+      ],
+      "color": "#2B2B33",
+      "color2": "#9C8CFF",
+      "icon": null,
+      "mono": "QW",
+      "added": "2026-12-18"
+    },
+    {
+      "id": "qwen3-8-flash-next-abliterated",
+      "name": "Qwen3.8-Flash-Next Abliterated",
+      "brand": "Qwen",
+      "cat": "open",
+      "kind": "open",
+      "value": "FREE",
+      "valueNote": "uncensored weights",
+      "usd": 0,
+      "pitch": "Huihui's abliterated Qwen3.8-Flash-Next, with GGUF builds for llama.cpp.",
+      "details": "Huihui's abliterated Qwen3.8-Flash-Next, with GGUF builds for llama.cpp. Size: ~177B MoE. License: Open weights. Uncensored models answer without the usual refusals, so check each host's terms and use them responsibly.",
+      "perks": [
+        "Uncensored",
+        "~177B MoE",
+        "Open weights"
+      ],
+      "steps": [
+        "Download from Hugging Face",
+        "Download from GGUF"
+      ],
+      "url": "https://huggingface.co/huihui-ai/Huihui-Qwen3.8-Flash-Next-abliterated",
+      "code": null,
+      "card": false,
+      "expires": null,
+      "src": "huggingface.co",
+      "srcUrl": "https://huggingface.co/huihui-ai/Huihui-Qwen3.8-Flash-Next-abliterated",
+      "hot": true,
+      "isNew": true,
+      "tags": [
+        "uncensored",
+        "weights"
+      ],
+      "color": "#2B2B33",
+      "color2": "#9C8CFF",
+      "icon": null,
+      "mono": "QW",
+      "added": "2026-12-18"
+    },
+    {
+      "id": "glm-5-3-flash-uncensored",
+      "name": "GLM-5.3 Flash Uncensored",
+      "brand": "GLM",
+      "cat": "open",
+      "kind": "open",
+      "value": "FREE",
+      "valueNote": "uncensored weights",
+      "usd": 0,
+      "pitch": "The smaller, faster GLM-5.3 Flash with refusals removed.",
+      "details": "The smaller, faster GLM-5.3 Flash with refusals removed. Size: MoE. License: Open weights. Uncensored models answer without the usual refusals, so check each host's terms and use them responsibly.",
+      "perks": [
+        "Uncensored",
+        "MoE",
+        "Open weights"
+      ],
+      "steps": [
+        "Download from Hugging Face"
+      ],
+      "url": "https://huggingface.co/models?search=glm-5.3-flash%20uncensored",
+      "code": null,
+      "card": false,
+      "expires": null,
+      "src": "huggingface.co",
+      "srcUrl": "https://huggingface.co/models?search=glm-5.3-flash%20uncensored",
+      "hot": true,
+      "isNew": true,
+      "tags": [
+        "uncensored",
+        "weights"
+      ],
+      "color": "#2B2B33",
+      "color2": "#9C8CFF",
+      "icon": null,
+      "mono": "GL",
+      "added": "2026-12-18"
+    },
+    {
+      "id": "hy4-flash-uncensored",
+      "name": "Hy4 Flash Uncensored",
+      "brand": "Hy4",
+      "cat": "open",
+      "kind": "open",
+      "value": "FREE",
+      "valueNote": "uncensored weights",
+      "usd": 0,
+      "pitch": "Tencent's Hy4 Flash with refusals removed.",
+      "details": "Tencent's Hy4 Flash with refusals removed. Size: MoE. License: Open weights. Uncensored models answer without the usual refusals, so check each host's terms and use them responsibly.",
+      "perks": [
+        "Uncensored",
+        "MoE",
+        "Open weights"
+      ],
+      "steps": [
+        "Download from Hugging Face",
+        "Free API on OrcaRouter API"
+      ],
+      "url": "https://huggingface.co/models?search=hy4%20flash",
+      "code": null,
+      "card": false,
+      "expires": null,
+      "src": "huggingface.co",
+      "srcUrl": "https://huggingface.co/models?search=hy4%20flash",
+      "hot": true,
+      "isNew": true,
+      "tags": [
+        "uncensored",
+        "weights"
+      ],
+      "color": "#2B2B33",
+      "color2": "#9C8CFF",
+      "icon": null,
+      "mono": "HY",
+      "added": "2026-12-18"
+    },
+    {
+      "id": "deepseek-v4-pro-qwen3-5-9b-heretic",
+      "name": "DeepSeek V4 Pro Qwen3.5 9B Heretic",
+      "brand": "DeepSeek",
+      "cat": "open",
+      "kind": "open",
+      "value": "FREE",
+      "valueNote": "uncensored weights",
+      "usd": 0,
+      "pitch": "DeepSeek V4 Pro reasoning distilled into Qwen3.5 9B, decensored with Heretic.",
+      "details": "DeepSeek V4 Pro reasoning distilled into Qwen3.5 9B, decensored with Heretic. Runs on an 8 GB GPU. Size: 9B dense. License: Apache 2.0. Uncensored models answer without the usual refusals, so check each host's terms and use them responsibly.",
+      "perks": [
+        "Uncensored",
+        "9B dense",
+        "Apache 2.0"
+      ],
+      "steps": [
+        "Run locally: ollama run tranhuythang9999/deepseek-v4-pro-9b-heretic",
+        "Download from Hugging Face"
+      ],
+      "url": "https://huggingface.co/models?search=DeepSeek-V4-Pro-Qwen3.5-9B%20heretic",
+      "code": null,
+      "card": false,
+      "expires": null,
+      "src": "huggingface.co",
+      "srcUrl": "https://huggingface.co/models?search=DeepSeek-V4-Pro-Qwen3.5-9B%20heretic",
+      "hot": true,
+      "isNew": true,
+      "tags": [
+        "uncensored",
+        "weights"
+      ],
+      "color": "#2B2B33",
+      "color2": "#9C8CFF",
+      "icon": null,
+      "mono": "DE",
+      "added": "2026-12-18"
+    },
+    {
+      "id": "gemma-4-31b-heretic",
+      "name": "Gemma 4 31B Heretic",
+      "brand": "Gemma",
+      "cat": "open",
+      "kind": "open",
+      "value": "FREE",
+      "valueNote": "uncensored weights",
+      "usd": 0,
+      "pitch": "Gemma 4 31B decensored with Heretic.",
+      "details": "Gemma 4 31B decensored with Heretic. Strong all-rounder for a 24 GB GPU. Size: 31B dense. License: Open weights. Uncensored models answer without the usual refusals, so check each host's terms and use them responsibly.",
+      "perks": [
+        "Uncensored",
+        "31B dense",
+        "Open weights"
+      ],
+      "steps": [
+        "Download from Hugging Face",
+        "Download from GGUF builds"
+      ],
+      "url": "https://huggingface.co/coder3101/gemma-4-31B-it-heretic",
+      "code": null,
+      "card": false,
+      "expires": null,
+      "src": "huggingface.co",
+      "srcUrl": "https://huggingface.co/coder3101/gemma-4-31B-it-heretic",
+      "hot": true,
+      "isNew": true,
+      "tags": [
+        "uncensored",
+        "weights"
+      ],
+      "color": "#2B2B33",
+      "color2": "#9C8CFF",
+      "icon": null,
+      "mono": "GE",
+      "added": "2026-12-18"
+    },
+    {
+      "id": "venice-uncensored-1-2",
+      "name": "Venice Uncensored 1.2",
+      "brand": "Venice",
+      "cat": "open",
+      "kind": "free",
+      "value": "FREE",
+      "valueNote": "uncensored, hosted",
+      "usd": 0,
+      "pitch": "Venice's own uncensored model.",
+      "details": "Venice's own uncensored model. Free to chat on venice.ai, no account needed. Size: 128K context. License: Free chat. Uncensored models answer without the usual refusals, so check each host's terms and use them responsibly.",
+      "perks": [
+        "Uncensored",
+        "128K context",
+        "Free chat"
+      ],
+      "steps": [
+        "Chat free at Venice AI",
+        "Download from Hugging Face"
+      ],
+      "url": "https://huggingface.co/models?search=venice%20uncensored",
+      "code": null,
+      "card": false,
+      "expires": null,
+      "src": "huggingface.co",
+      "srcUrl": "https://huggingface.co/models?search=venice%20uncensored",
+      "hot": true,
+      "isNew": true,
+      "tags": [
+        "uncensored",
+        "hosted"
+      ],
+      "color": "#2B2B33",
+      "color2": "#9C8CFF",
+      "icon": null,
+      "mono": "VE",
+      "added": "2026-12-18"
+    },
+    {
+      "id": "gemma-4-heretic",
+      "name": "Gemma 4 Heretic",
+      "brand": "Gemma",
+      "cat": "open",
+      "kind": "open",
+      "value": "FREE",
+      "valueNote": "uncensored weights",
+      "usd": 0,
+      "pitch": "Most-recommended local uncensored model of late 2026.",
+      "details": "Most-recommended local uncensored model of late 2026. Size: 26B / 31B. License: Open weights. Uncensored models answer without the usual refusals, so check each host's terms and use them responsibly.",
+      "perks": [
+        "Uncensored",
+        "26B / 31B",
+        "Open weights"
+      ],
+      "steps": [
+        "Download from Hugging Face"
+      ],
+      "url": "https://huggingface.co/models?search=gemma-4%20heretic",
+      "code": null,
+      "card": false,
+      "expires": null,
+      "src": "huggingface.co",
+      "srcUrl": "https://huggingface.co/models?search=gemma-4%20heretic",
+      "hot": false,
+      "isNew": true,
+      "tags": [
+        "uncensored",
+        "weights"
+      ],
+      "color": "#2B2B33",
+      "color2": "#9C8CFF",
+      "icon": null,
+      "mono": "GE",
+      "added": "2026-12-18"
+    },
+    {
+      "id": "qwen3-8-27b-uncensored",
+      "name": "Qwen3.8 27B Uncensored",
+      "brand": "Qwen",
+      "cat": "open",
+      "kind": "open",
+      "value": "FREE",
+      "valueNote": "uncensored weights",
+      "usd": 0,
+      "pitch": "Best uncensored all-rounder for 16–24 GB GPUs.",
+      "details": "Best uncensored all-rounder for 16–24 GB GPUs. Also hosted free by Inferway. Size: 27B dense. License: Open weights. Uncensored models answer without the usual refusals, so check each host's terms and use them responsibly.",
+      "perks": [
+        "Uncensored",
+        "27B dense",
+        "Open weights"
+      ],
+      "steps": [
+        "Free API on Inferway (1.5M tok/day)",
+        "Download from Hugging Face"
+      ],
+      "url": "https://huggingface.co/models?search=qwen3.8-27b%20uncensored",
+      "code": null,
+      "card": false,
+      "expires": null,
+      "src": "huggingface.co",
+      "srcUrl": "https://huggingface.co/models?search=qwen3.8-27b%20uncensored",
+      "hot": false,
+      "isNew": true,
+      "tags": [
+        "uncensored",
+        "weights"
+      ],
+      "color": "#2B2B33",
+      "color2": "#9C8CFF",
+      "icon": null,
+      "mono": "QW",
+      "added": "2026-12-18"
+    },
+    {
+      "id": "deepseek-v4-1-flash-abliterated",
+      "name": "DeepSeek V4.1 Flash Abliterated",
+      "brand": "DeepSeek",
+      "cat": "open",
+      "kind": "free",
+      "value": "FREE",
+      "valueNote": "uncensored, hosted",
+      "usd": 0,
+      "pitch": "Refusal-removed DeepSeek, chat with no sign-up.",
+      "details": "Refusal-removed DeepSeek, chat with no sign-up. Size: MoE. License: Hosted. Uncensored models answer without the usual refusals, so check each host's terms and use them responsibly.",
+      "perks": [
+        "Uncensored",
+        "MoE",
+        "Hosted"
+      ],
+      "steps": [
+        "Chat free at Unrestrictable",
+        "Free API on One AI API Key"
+      ],
+      "url": "https://unrestrictable.ai",
+      "code": null,
+      "card": false,
+      "expires": null,
+      "src": "unrestrictable.ai",
+      "srcUrl": "https://unrestrictable.ai",
+      "hot": false,
+      "isNew": true,
+      "tags": [
+        "uncensored",
+        "hosted"
+      ],
+      "color": "#2B2B33",
+      "color2": "#9C8CFF",
+      "icon": null,
+      "mono": "DE",
+      "added": "2026-12-18"
+    },
+    {
+      "id": "dolphin-3-0-uncensored",
+      "name": "Dolphin 3.0 (Uncensored)",
+      "brand": "Dolphin",
+      "cat": "open",
+      "kind": "open",
+      "value": "FREE",
+      "valueNote": "uncensored weights",
+      "usd": 0,
+      "pitch": "The classic uncensored assistant.",
+      "details": "The classic uncensored assistant. One command in Ollama. Size: 8B. License: Open weights. Uncensored models answer without the usual refusals, so check each host's terms and use them responsibly.",
+      "perks": [
+        "Uncensored",
+        "8B",
+        "Open weights"
+      ],
+      "steps": [
+        "Run locally: ollama run dolphin3",
+        "Download from Hugging Face"
+      ],
+      "url": "https://huggingface.co/models?search=Dolphin3.0",
+      "code": null,
+      "card": false,
+      "expires": null,
+      "src": "huggingface.co",
+      "srcUrl": "https://huggingface.co/models?search=Dolphin3.0",
+      "hot": false,
+      "isNew": true,
+      "tags": [
+        "uncensored",
+        "weights"
+      ],
+      "color": "#2B2B33",
+      "color2": "#9C8CFF",
+      "icon": null,
+      "mono": "DO",
+      "added": "2026-12-18"
+    },
+    {
+      "id": "dolphin-mistral-24b-venice-uncensored",
+      "name": "Dolphin Mistral 24B Venice (Uncensored)",
+      "brand": "Dolphin",
+      "cat": "open",
+      "kind": "open",
+      "value": "FREE",
+      "valueNote": "uncensored weights",
+      "usd": 0,
+      "pitch": "The weights behind Venice's uncensored model.",
+      "details": "The weights behind Venice's uncensored model. Size: 24B dense. License: Apache 2.0. Uncensored models answer without the usual refusals, so check each host's terms and use them responsibly.",
+      "perks": [
+        "Uncensored",
+        "24B dense",
+        "Apache 2.0"
+      ],
+      "steps": [
+        "Chat free at Venice AI",
+        "Download from Hugging Face"
+      ],
+      "url": "https://huggingface.co/cognitivecomputations/Dolphin-Mistral-24B-Venice-Edition",
+      "code": null,
+      "card": false,
+      "expires": null,
+      "src": "huggingface.co",
+      "srcUrl": "https://huggingface.co/cognitivecomputations/Dolphin-Mistral-24B-Venice-Edition",
+      "hot": false,
+      "isNew": true,
+      "tags": [
+        "uncensored",
+        "weights"
+      ],
+      "color": "#2B2B33",
+      "color2": "#9C8CFF",
+      "icon": null,
+      "mono": "DO",
+      "added": "2026-12-18"
+    },
+    {
+      "id": "gemma-4-31b-abliterated",
+      "name": "Gemma 4 31B Abliterated",
+      "brand": "Gemma",
+      "cat": "open",
+      "kind": "open",
+      "value": "FREE",
+      "valueNote": "uncensored weights",
+      "usd": 0,
+      "pitch": "Try it in the browser on a free Hugging Face Space.",
+      "details": "Try it in the browser on a free Hugging Face Space. Size: 31B dense. License: Open weights. Uncensored models answer without the usual refusals, so check each host's terms and use them responsibly.",
+      "perks": [
+        "Uncensored",
+        "31B dense",
+        "Open weights"
+      ],
+      "steps": [
+        "Chat free at HF Space",
+        "Download from Hugging Face"
+      ],
+      "url": "https://huggingface.co/models?search=gemma-4-31b%20abliterated",
+      "code": null,
+      "card": false,
+      "expires": null,
+      "src": "huggingface.co",
+      "srcUrl": "https://huggingface.co/models?search=gemma-4-31b%20abliterated",
+      "hot": false,
+      "isNew": true,
+      "tags": [
+        "uncensored",
+        "weights"
+      ],
+      "color": "#2B2B33",
+      "color2": "#9C8CFF",
+      "icon": null,
+      "mono": "GE",
+      "added": "2026-12-18"
+    },
+    {
+      "id": "nemomix-unleashed-12b-uncensored",
+      "name": "NemoMix Unleashed 12B (Uncensored)",
+      "brand": "NemoMix",
+      "cat": "open",
+      "kind": "open",
+      "value": "FREE",
+      "valueNote": "uncensored weights",
+      "usd": 0,
+      "pitch": "Roleplay and stories.",
+      "details": "Roleplay and stories. Fits an 8 GB GPU. Size: 12B. License: Open weights. Uncensored models answer without the usual refusals, so check each host's terms and use them responsibly.",
+      "perks": [
+        "Uncensored",
+        "12B",
+        "Open weights"
+      ],
+      "steps": [
+        "Download from Hugging Face"
+      ],
+      "url": "https://huggingface.co/MarinaraSpaghetti/NemoMix-Unleashed-12B",
+      "code": null,
+      "card": false,
+      "expires": null,
+      "src": "huggingface.co",
+      "srcUrl": "https://huggingface.co/MarinaraSpaghetti/NemoMix-Unleashed-12B",
+      "hot": false,
+      "isNew": true,
+      "tags": [
+        "uncensored",
+        "weights"
+      ],
+      "color": "#2B2B33",
+      "color2": "#9C8CFF",
+      "icon": null,
+      "mono": "NE",
+      "added": "2026-12-18"
+    },
+    {
+      "id": "hermes-4-uncensored",
+      "name": "Hermes 4 (Uncensored)",
+      "brand": "Hermes",
+      "cat": "open",
+      "kind": "open",
+      "value": "FREE",
+      "valueNote": "uncensored weights",
+      "usd": 0,
+      "pitch": "Steerable, low-refusal models for agents and creative writing.",
+      "details": "Steerable, low-refusal models for agents and creative writing. Size: 14B – 405B. License: Open weights. Uncensored models answer without the usual refusals, so check each host's terms and use them responsibly.",
+      "perks": [
+        "Uncensored",
+        "14B – 405B",
+        "Open weights"
+      ],
+      "steps": [
+        "Free API on OpenRouter",
+        "Download from Hugging Face"
+      ],
+      "url": "https://huggingface.co/NousResearch",
+      "code": null,
+      "card": false,
+      "expires": null,
+      "src": "huggingface.co",
+      "srcUrl": "https://huggingface.co/NousResearch",
+      "hot": false,
+      "isNew": true,
+      "tags": [
+        "uncensored",
+        "weights"
+      ],
+      "color": "#2B2B33",
+      "color2": "#9C8CFF",
+      "icon": null,
+      "mono": "HE",
+      "added": "2026-12-18"
+    },
+    {
+      "id": "hemmingway-1-unlocked-uncensored",
+      "name": "Hemmingway-1 Unlocked (Uncensored)",
+      "brand": "HemmingwayAI",
+      "cat": "open",
+      "kind": "open",
+      "value": "FREE",
+      "valueNote": "uncensored weights",
+      "usd": 0,
+      "pitch": "LoRA that unlocks Hemmingway-1 27B for long-form fiction.",
+      "details": "LoRA that unlocks Hemmingway-1 27B for long-form fiction. 262K context. License: Open weights · CC BY-NC. Uncensored models answer without the usual refusals, so check each host's terms and use them responsibly.",
+      "perks": [
+        "Uncensored",
+        "Open weights · CC BY-NC"
+      ],
+      "steps": [
+        "Download from Hugging Face"
+      ],
+      "url": "https://huggingface.co/HemmingwayAI/Hemmingway-1-Unlocked",
+      "code": null,
+      "card": false,
+      "expires": null,
+      "src": "huggingface.co",
+      "srcUrl": "https://huggingface.co/HemmingwayAI/Hemmingway-1-Unlocked",
+      "hot": false,
+      "isNew": true,
+      "tags": [
+        "uncensored",
+        "weights"
+      ],
+      "color": "#2B2B33",
+      "color2": "#9C8CFF",
+      "icon": null,
+      "mono": "HE",
+      "added": "2026-12-18"
+    },
+    {
       "id": "copilot-free",
       "name": "GitHub Copilot Free",
       "brand": "GitHub",
