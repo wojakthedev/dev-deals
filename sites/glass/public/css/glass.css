@@ -1044,3 +1044,19 @@ html.gated, html.gated body { overflow: hidden; }
 .xp-seo-list a { color: inherit; font-weight: 600; text-decoration: none; }
 .xp-seo-list a:hover { text-decoration: underline; }
 .xp-seo-list span { color: var(--muted); font-size: 12.5px; }
+
+/* ---------- responsive: no sideways scroll, home category cards fit ---------- */
+html, body { overflow-x: clip; }
+.xp-home > * { min-width: 0; }
+.xp-home .xp-grid { grid-template-columns: repeat(auto-fill, minmax(min(100%, 280px), 1fr)); }
+.xp-home .xp-card { min-width: 0; }
+.xp-home .xp-foot { gap: 8px; }
+.xp-home .xp-val { min-width: 0; max-width: 100%; }
+.xp-home .xp-val span { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+@media (max-width: 880px) {
+  .xp-home { grid-template-columns: minmax(0, 1fr); }
+  .xph-side .xp-cats { max-width: 100%; }
+}
+@media (max-width: 720px) {
+  .hero-stage canvas { inset: -12% -10%; width: 120%; height: 124%; }
+}
