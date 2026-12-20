@@ -1,6 +1,6 @@
 # DevDeals
 
-> DevDeals (https://devdeals.site) is a free, curated store of 2,217 developer deals: free AI API tiers and credit grants, open-weight models, free GPU and cloud credits, free hosting and databases, free servers, dev tools, student offers and startup programs. Every deal has its own page with the value, what you get, how to claim it and a link to the official provider. Last checked 2026-12-18.
+> DevDeals (https://devdeals.site) is a free, curated store of 2,220 developer deals: free AI API tiers and credit grants, open-weight models, free GPU and cloud credits, free hosting and databases, free servers, dev tools, student offers and startup programs. Every deal has its own page with the value, what you get, how to claim it and a link to the official provider. Last checked 2026-12-18.
 
 Each deal page lives at https://devdeals.site/<deal-slug> and links only to the provider's official site. Prices and limits change; confirm on the provider's page before relying on a figure.
 
@@ -15,7 +15,7 @@ Each deal page lives at https://devdeals.site/<deal-slug> and links only to the 
 
 ## Categories
 
-- [AI APIs](https://devdeals.site/ai-apis/): Free tiers, signup grants and recurring credits for LLM and AI APIs. (74 deals)
+- [AI APIs](https://devdeals.site/ai-apis/): Free tiers, signup grants and recurring credits for LLM and AI APIs. (77 deals)
 - [Free Models](https://devdeals.site/free-models/): Open-weight models you can download, fine-tune and ship. (39 deals)
 - [AI Coding](https://devdeals.site/ai-coding/): Coding agents, IDEs and review bots with real free plans. (67 deals)
 - [Cloud & GPU](https://devdeals.site/cloud-gpu/): Cloud credits and free GPU hours. (19 deals)
@@ -28,7 +28,7 @@ Each deal page lives at https://devdeals.site/<deal-slug> and links only to the 
 - [Startup Credits](https://devdeals.site/startups/): Big credit programs for founders. (56 deals)
 - [Codes & Perks](https://devdeals.site/perks/): Promo codes, referrals and limited-time perks. (14 deals)
 
-## AI APIs (74)
+## AI APIs (77)
 
 - [ChatGPT Pro API credits](https://devdeals.site/openai-chatgpt-pro-api-credits): $500 per month, up to. Pro and Business subscribers can claim monthly API credits from billing.
 - [Gemini API free tier](https://devdeals.site/google-ai-studio-gemini-api-free-tier): FREE Flash models. Gemini Flash-class models on a free API key. No card.
@@ -49,6 +49,7 @@ Each deal page lives at https://devdeals.site/<deal-slug> and links only to the 
 - [Mixedbread Free Starter Credits](https://devdeals.site/mixedbread-free-starter-credits): $5 in credit. $5 in one-time Mixedbread usage credits, no credit card
 - [Nscale Serverless Inference Free Credit](https://devdeals.site/nscale-serverless-inference-free-credit): $5 in credit. Every new user can claim $5 of free credit
 - [Vectoree Welcome Credit](https://devdeals.site/vectoree-welcome-credit): $3 in credit. $5 welcome credit for an agent backend and model gateway
+- [Public AI $2 starter credit](https://devdeals.site/public-ai-2-starter-credit): $2 in credit. $2 of free API credit for public open models like Apertus, SEA-LION and Olmo.
 - [SiliconFlow Free Credits and Free Models](https://devdeals.site/siliconflow-free-credits-and-free-models): $1 in credit. $1 free credit plus permanently free models on SiliconFlow
 - [NVIDIA NIM free endpoints](https://devdeals.site/nvidia-nim-free-endpoints): FREE 16+ models. Free hosted endpoints for Nemotron, GLM and MiniMax via the Developer Program.
 - [Workers AI daily allowance](https://devdeals.site/cloudflare-workers-ai-daily-allowance): 10K neurons / day. 10,000 neurons a day of edge inference on the Workers Free plan.
@@ -104,6 +105,8 @@ Each deal page lives at https://devdeals.site/<deal-slug> and links only to the 
 - [SenseNova Token Plan Free Beta](https://devdeals.site/sensenova-token-plan-free-beta): Free free tier. Token Plan completely free during public beta
 - [Unisound U2-Decision Free API](https://devdeals.site/unisound-u2-decision-free-api): Free free tier. U2-Decision model API limited-time free (0 yuan)
 - [Voyage AI Free Embedding and Reranking Tokens](https://devdeals.site/voyage-ai-free-embedding-and-reranking-tokens): 200M tokens free. Voyage AI by MongoDB gives every account 200M free tokens on most models
+- [SambaNova Cloud free tier](https://devdeals.site/sambanova-cloud-free-tier): FREE 20 req/day per model. Free API access to gpt-oss-120b and Gemma 4 31B with no payment method linked.
+- [Scaleway Generative APIs 1M free tokens](https://devdeals.site/scaleway-generative-apis-1m-free-tokens): 1M free tokens. Every new Scaleway customer gets the first 1,000,000 Generative API tokens free.
 
 ## Free Models (39)
 

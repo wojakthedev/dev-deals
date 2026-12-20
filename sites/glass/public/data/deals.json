@@ -87026,6 +87026,128 @@
         "credits"
       ],
       "slug": "anthropic-claude-campus-builder-club"
+    },
+    {
+      "code": null,
+      "expires": null,
+      "hot": false,
+      "isNew": true,
+      "icon": null,
+      "added": "2026-12-20",
+      "id": "sambanova-free-tier",
+      "name": "SambaNova Cloud free tier",
+      "brand": "SambaNova",
+      "cat": "ai-api",
+      "kind": "free",
+      "value": "FREE",
+      "valueNote": "20 req/day per model",
+      "usd": 0,
+      "pitch": "Free API access to gpt-oss-120b and Gemma 4 31B with no payment method linked.",
+      "details": "SambaCloud puts every account without a payment method on its Free Tier: 20 requests per minute, 20 requests per day and 200K tokens per day for each model, including gpt-oss-120b and gemma-4-31B-it. Linking a card moves you to the Developer Tier with far higher limits, billed per token.",
+      "perks": [
+        "gpt-oss-120b",
+        "Gemma 4 31B",
+        "No card needed"
+      ],
+      "steps": [
+        "Sign up at cloud.sambanova.ai",
+        "Create an API key",
+        "Call the OpenAI-compatible endpoint"
+      ],
+      "url": "https://cloud.sambanova.ai/",
+      "card": false,
+      "src": "docs.sambanova.ai",
+      "srcUrl": "https://docs.sambanova.ai/docs/en/models/rate-limits",
+      "tags": [
+        "no-card",
+        "llm",
+        "fast"
+      ],
+      "color": "#EE7624",
+      "color2": "#FFB46B",
+      "mono": "Sn",
+      "slug": "sambanova-cloud-free-tier"
+    },
+    {
+      "code": null,
+      "expires": null,
+      "hot": false,
+      "isNew": true,
+      "icon": null,
+      "added": "2026-12-20",
+      "id": "scaleway-generative-apis-free-tokens",
+      "name": "Scaleway Generative APIs 1M free tokens",
+      "brand": "Scaleway",
+      "cat": "ai-api",
+      "kind": "credits",
+      "value": "1M",
+      "valueNote": "free tokens",
+      "usd": 0,
+      "pitch": "Every new Scaleway customer gets the first 1,000,000 Generative API tokens free.",
+      "details": "Scaleway Generative APIs are serverless, OpenAI-compatible endpoints for open models such as GLM, Qwen and gpt-oss, hosted in Europe. New customers pay nothing for the first 1M tokens; billing starts at token 1,000,001. The free tier covers Serverless only (plus 60 minutes of audio transcription), not Dedicated Deployments, and is applied to the most expensive tokens first.",
+      "perks": [
+        "1M tokens free",
+        "Open models (GLM, Qwen, gpt-oss)",
+        "EU-hosted, OpenAI-compatible"
+      ],
+      "steps": [
+        "Create a Scaleway account",
+        "Open Generative APIs in the console and create an API key",
+        "Point your OpenAI client at the Scaleway endpoint"
+      ],
+      "url": "https://www.scaleway.com/en/generative-apis/",
+      "card": true,
+      "src": "scaleway.com",
+      "srcUrl": "https://www.scaleway.com/en/pricing/model-as-a-service/",
+      "tags": [
+        "llm",
+        "eu"
+      ],
+      "color": "#4F0599",
+      "color2": "#A061FF",
+      "mono": "Sw",
+      "slug": "scaleway-generative-apis-1m-free-tokens"
+    },
+    {
+      "code": null,
+      "expires": null,
+      "hot": false,
+      "isNew": true,
+      "icon": null,
+      "added": "2026-12-20",
+      "id": "public-ai-starter-credit",
+      "name": "Public AI $2 starter credit",
+      "brand": "Public AI",
+      "cat": "ai-api",
+      "kind": "credits",
+      "value": "$2",
+      "valueNote": "in credit",
+      "usd": 2,
+      "pitch": "$2 of free API credit for public open models like Apertus, SEA-LION and Olmo.",
+      "details": "Public AI hosts public and open models through an inference API. Every new account receives $2 of free starter credit, spent at the listed per-token prices. Models include Swiss AI Apertus, AI Singapore SEA-LION and Allen AI Olmo.",
+      "perks": [
+        "$2 free credit",
+        "Apertus + SEA-LION",
+        "Allen AI Olmo"
+      ],
+      "steps": [
+        "Log in at platform.publicai.co",
+        "Create a key under Settings, API keys",
+        "Pick a model from the models list"
+      ],
+      "url": "https://platform.publicai.co/",
+      "card": false,
+      "src": "platform.publicai.co",
+      "srcUrl": "https://platform.publicai.co/",
+      "tags": [
+        "no-card",
+        "llm",
+        "open"
+      ],
+      "color": "#1E6B52",
+      "color2": "#7FD1AE",
+      "mono": "PA",
+      "slug": "public-ai-2-starter-credit"
     }
   ]
 }
