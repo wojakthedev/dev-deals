@@ -1,6 +1,6 @@
 # DevDeals
 
-> DevDeals (https://devdeals.site) is a free, curated store of 2,220 developer deals: free AI API tiers and credit grants, open-weight models, free GPU and cloud credits, free hosting and databases, free servers, dev tools, student offers and startup programs. Every deal has its own page with the value, what you get, how to claim it and a link to the official provider. Last checked 2026-12-18.
+> DevDeals (https://devdeals.site) is a free, curated store of 2,221 developer deals: free AI API tiers and credit grants, open-weight models, free GPU and cloud credits, free hosting and databases, free servers, dev tools, student offers and startup programs. Every deal has its own page with the value, what you get, how to claim it and a link to the official provider. Last checked 2026-12-18.
 
 Each deal page lives at https://devdeals.site/<deal-slug> and links only to the provider's official site. Prices and limits change; confirm on the provider's page before relying on a figure.
 
@@ -23,7 +23,7 @@ Each deal page lives at https://devdeals.site/<deal-slug> and links only to the 
 - [Free Servers](https://devdeals.site/servers/): Free VPS, dev boxes, containers and bot or game servers. (35 deals)
 - [Dev Tools](https://devdeals.site/dev-tools/): Free tiers for CI, testing, monitoring, security, auth and more. (424 deals)
 - [APIs & Data](https://devdeals.site/apis-data/): Free APIs, email, storage, payments, maps and data services. (364 deals)
-- [Productivity & Design](https://devdeals.site/productivity/): Free tools for teams, design, forms, docs and project tracking. (332 deals)
+- [Productivity & Design](https://devdeals.site/productivity/): Free tools for teams, design, forms, docs and project tracking. (333 deals)
 - [Students](https://devdeals.site/students/): Free stuff for verified students and educators. (654 deals)
 - [Startup Credits](https://devdeals.site/startups/): Big credit programs for founders. (56 deals)
 - [Codes & Perks](https://devdeals.site/perks/): Promo codes, referrals and limited-time perks. (14 deals)
@@ -1216,8 +1216,9 @@ Each deal page lives at https://devdeals.site/<deal-slug> and links only to the 
 - [localscreenshot](https://devdeals.site/localscreenshot): Free plan. Screenshot API that turns any public page into an image or a PDF, from 227 countries, with cookie banners, ads and…
 - [Shotlane](https://devdeals.site/shotlane): Free plan. Screenshots, clean Markdown and PDFs of any web page, rendered in current Chrome.
 
-## Productivity & Design (332)
+## Productivity & Design (333)
 
+- [GPT 6 Astra free chat (Miniapps.ai)](https://devdeals.site/gpt-6-astra-free-chat-miniapps-ai): FREE free sign-in. Chat with a bot that says it runs OpenAI GPT-6 Astra, free on Miniapps.ai.
 - [Deepgram Free $200 Credit](https://devdeals.site/deepgram-free-200-credit): $200 in credit. $200 in free credits for Deepgram speech-to-text and TTS, no card
 - [Hume AI Free Tier](https://devdeals.site/hume-ai-free-tier): $20 in credit. $20 free credits for new accounts plus a monthly free API tier
 - [3Cols](https://devdeals.site/3cols): Free plan. A free cloud-based code snippet manager for personal and collaborative code.

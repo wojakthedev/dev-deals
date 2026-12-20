@@ -87148,6 +87148,47 @@
       "color2": "#7FD1AE",
       "mono": "PA",
       "slug": "public-ai-2-starter-credit"
+    },
+    {
+      "id": "miniapps-gpt-6-astra",
+      "name": "GPT 6 Astra free chat (Miniapps.ai)",
+      "brand": "Miniapps.ai",
+      "cat": "work",
+      "kind": "free",
+      "value": "FREE",
+      "valueNote": "free sign-in",
+      "usd": 0,
+      "pitch": "Chat with a bot that says it runs OpenAI GPT-6 Astra, free on Miniapps.ai.",
+      "details": "A third-party chatbot on Miniapps.ai, not an official OpenAI product. Miniapps.ai says it runs OpenAI GPT-6 Astra for reasoning, coding and agentic work. You can open it without an account; sending messages needs a free sign-in with Google, Apple or email. No usage limits are published, and the model claim is Miniapps.ai's own.",
+      "perks": [
+        "Says it runs GPT-6 Astra",
+        "Free sign-in",
+        "Search, voice and memory"
+      ],
+      "steps": [
+        "Open miniapps.ai/gpt-6-astra",
+        "Sign in free with Google, Apple or email",
+        "Start chatting"
+      ],
+      "url": "https://miniapps.ai/gpt-6-astra",
+      "code": null,
+      "card": false,
+      "expires": null,
+      "src": "miniapps.ai",
+      "srcUrl": "https://miniapps.ai/gpt-6-astra",
+      "hot": true,
+      "isNew": true,
+      "tags": [
+        "no-card",
+        "chat",
+        "third-party"
+      ],
+      "color": "#10A37F",
+      "color2": "#7CE0C3",
+      "icon": null,
+      "mono": "G6",
+      "added": "2026-12-20",
+      "slug": "gpt-6-astra-free-chat-miniapps-ai"
     }
   ]
 }
