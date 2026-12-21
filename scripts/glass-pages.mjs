@@ -281,6 +281,34 @@ ${footless}</body>
   const rank = d => (d.hot ? 2 : 0) + (d.premium ? 3 : 0) + Math.min(d.usd || 0, 100000) / 100000;
   for (const k in byCat) byCat[k].sort((a, b) => rank(b) - rank(a));
 
+  // AEO: short, factual Q&A per deal, built only from the deal's own data
+  const brandN = {}; for (const d of data.deals) brandN[d.brand] = (brandN[d.brand] || 0) + 1;
+  const sent = x => { x = String(x || '').replace(/\s+/g, ' ').trim(); return x && !/[.!?)]$/.test(x) ? x + '.' : x; };
+  const quickQA = d => {
+    const host = hostOf(d.url), p = sent(d.pitch);
+    const v = [d.value, d.valueNote].filter(Boolean).join(', ');
+    const q1 = d.kind === 'discount' ? `How much is the ${brandN[d.brand] === 1 ? d.brand : d.name} discount?`
+      : brandN[d.brand] === 1 && !/\bfree\b/i.test(d.brand) ? `Is ${d.brand} free?`
+      : /\bfree\b/i.test(d.name) ? `What does ${d.name} give you?` : `Is ${d.name} free?`;
+    const a1 = ({
+      free: `Yes. ${p}`,
+      open: `Yes. The model is free to download and use under its license. ${p}`,
+      credits: `Yes, it comes with free credit (${v}). ${p}`,
+      trial: `Yes, as a free trial (${v}). ${p}`,
+      program: `It's a program you sign up or apply for (${v}). ${p}`,
+      discount: `${sent(v.charAt(0).toUpperCase() + v.slice(1))} ${p}`
+    })[d.kind] || p;
+    const qs = [[q1, a1]];
+    if (d.kind === 'discount') {}
+    else if (d.card === false) qs.push([`Do I need a credit card for ${d.name}?`, `No. You can start without adding a credit card.`]);
+    else if (d.card === true) qs.push([`Do I need a credit card for ${d.name}?`, `Yes. ${d.brand} asks for a payment card to claim it.`]);
+    if ((d.steps || []).length) qs.push([`How do I get ${d.name}?`, d.steps.map((x, i) => `${i + 1}. ${sent(x)}`).join(' ') + (host ? ` Official site: ${host}.` : '')]);
+    if ((d.perks || []).length) qs.push([`What do you get with ${d.name}?`, sent(d.perks.join(', '))]);
+    if (d.code) qs.push([`What is the ${d.brand} code?`, `Use code ${d.code}${host ? ` on ${host}` : ''}.`]);
+    if (d.expires) qs.push([`When does ${d.name} end?`, `It is listed as ending ${fmt(d.expires)}.`]);
+    return qs;
+  };
+
   const dealPage = d => {
     const c = catOf(d.cat);
     const kind = (data.kinds && data.kinds[d.kind]) || '';
@@ -297,16 +325,27 @@ ${footless}</body>
       d.expires && `<span class="tag">Ends ${esc(fmt(d.expires))}</span>`,
       d.isNew && '<span class="tag new">New this week</span>'].filter(Boolean).join('');
     const related = (byCat[d.cat] || []).filter(x => x.id !== d.id).slice(0, 8);
+    const qa = quickQA(d);
     const ld = {
-      '@context': 'https://schema.org',
       '@type': 'BreadcrumbList',
+      '@id': url + '#crumbs',
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: 'DevDeals', item: SITE + '/' },
         { '@type': 'ListItem', position: 2, name: c.label, item: `${SITE}/${c.slug}/` },
         { '@type': 'ListItem', position: 3, name: d.name, item: url }
       ]
     };
-    const ldAll = d.run?.faq ? [ld, { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: d.run.faq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) }] : ld;
+    let origin = ''; try { origin = new URL(d.url).origin; } catch {}
+    const page = {
+      '@type': 'WebPage', '@id': url + '#page', url, name: title, description: desc, inLanguage: 'en',
+      ...(d.added ? { datePublished: d.added } : {}), dateModified: data.updated,
+      isPartOf: { '@type': 'WebSite', '@id': SITE + '/#site', name: 'DevDeals', url: SITE + '/' },
+      publisher: { '@type': 'Organization', '@id': SITE + '/#org', name: 'DevDeals', url: SITE + '/' },
+      about: { '@type': 'Organization', name: d.brand, ...(origin ? { url: origin } : {}) },
+      breadcrumb: { '@id': url + '#crumbs' }
+    };
+    const faqAll = [...qa, ...(d.run?.faq || [])];
+    const ldAll = { '@context': 'https://schema.org', '@graph': [ld, page, { '@type': 'FAQPage', '@id': url + '#faq', mainEntity: faqAll.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) }] };
     return `<!doctype html>
 <html lang="en">
 <head>
@@ -369,8 +408,9 @@ ${header}
       <h2 class="dp-h">How to claim</h2>
       <ol class="sh-steps">${(d.steps || []).map(x => `<li>${esc(x)}</li>`).join('')}</ol>
       ${d.code ? `<div class="sh-code"><span>Code</span><code>${esc(d.code)}</code><button type="button" class="btn btn-glass btn-sm" data-action="copy-code" data-code="${esc(d.code)}">Copy</button></div>` : ''}
+      <section class="dp-qa" aria-label="Quick answers"><h2 class="dp-h">Quick answers</h2><div class="dp-faq">${qa.map(([q, a], i) => `<details${i === 0 ? ' open' : ''}><summary>${esc(q)}</summary><p>${esc(a)}</p></details>`).join('')}</div></section>
       ${runHtml(d)}
-      <p class="sh-src">${d.src ? `Source: <a href="${esc(safe(d.srcUrl || d.url))}" target="_blank" rel="noopener">${esc(d.src)}</a> · ` : ''}checked ${esc(fmt(data.updated))}</p>
+      <p class="sh-src">${d.src ? `Source: <a href="${esc(safe(d.srcUrl || d.url))}" target="_blank" rel="noopener">${esc(d.src)}</a> · ` : ''}checked <time datetime="${esc(data.updated)}">${esc(fmt(data.updated))}</time></p>
       <div class="sh-actions">
         <button type="button" class="btn btn-dark" data-action="grab" data-id="${esc(d.id)}" aria-pressed="false" data-on="In your bag" data-off="Add to bag" aria-label="Grab ${esc(d.name)}">${PLUS}<span>Add to bag</span></button>
         <a class="btn btn-glass" href="${esc(safe(d.url))}" target="_blank" rel="noopener" data-action="claim-link" data-id="${esc(d.id)}">Claim on ${esc(hostOf(d.url))}${OUT}</a>
@@ -422,9 +462,89 @@ ${tail}</body>
     dealCount++;
   }
 
+  // /about/: who runs DevDeals and how deals are checked (trust signals for search and answer engines)
+  const nDeals = data.deals.length.toLocaleString('en-US');
+  const catList = data.cats.map(c => `<li><a href="/${c.slug}/">${esc(c.label)}</a>: ${(byCat[c.id] || []).length} deals</li>`).join('');
+  const aboutFaq = [
+    ['What is DevDeals?', `DevDeals is a free store of ${nDeals} developer deals: free AI API tiers and credit grants, open-weight and uncensored AI models, free GPU and cloud credits, free hosting, databases and servers, dev tools, student offers and startup programs. Each deal has its own page with what you get, whether a card is needed and how to claim it.`],
+    ['Who runs DevDeals?', 'DevDeals is built and run by an independent developer, @wojakthedev on X and GitHub. It is not affiliated with the companies it lists.'],
+    ['How are deals checked?', `Each deal is checked against the provider's own pricing page, docs or announcement, and every page shows the date it was last checked (currently ${fmt(data.updated)}). Deals that close are removed.`],
+    ['Does DevDeals link to official sites?', 'Yes. Every claim button and source link goes to the official provider. DevDeals does not resell credits or host anyone else\'s offer.'],
+    ['Does DevDeals earn money from the links?', 'Almost all links are plain links with no tracking or referral. The one exception is the Hostinger coupon DEVDEALS, a referral code that supports the site and gives you 20% off.'],
+    ['How do I suggest a deal or report a dead one?', 'Send it to @wojakthedev on X or the WojakDevAI Telegram channel with the official link.']
+  ];
+  const aboutUrl = `${SITE}/about/`;
+  const aboutLd = { '@context': 'https://schema.org', '@graph': [
+    { '@type': 'AboutPage', '@id': aboutUrl + '#page', url: aboutUrl, name: 'About DevDeals', inLanguage: 'en', dateModified: data.updated,
+      isPartOf: { '@type': 'WebSite', '@id': SITE + '/#site', name: 'DevDeals', url: SITE + '/' },
+      mainEntity: { '@type': 'Organization', '@id': SITE + '/#org', name: 'DevDeals', url: SITE + '/', logo: SITE + '/favicon-512.png', founder: { '@type': 'Person', name: 'wojakthedev', url: 'https://x.com/wojakthedev' }, sameAs: ['https://x.com/wojakthedev', 'https://github.com/wojakthedev', 'https://t.me/WojakDevAI'] } },
+    { '@type': 'FAQPage', '@id': aboutUrl + '#faq', mainEntity: aboutFaq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) }
+  ] };
+  const aboutTitle = 'About DevDeals: who checks the deals and how';
+  const aboutDesc = `DevDeals lists ${nDeals} free AI credits, open models and developer deals, each checked against the official provider. Who runs it, how deals are checked and how to suggest one.`;
+  await mkdir(path.join(pub, 'about'), { recursive: true });
+  await writeFile(path.join(pub, 'about', 'index.html'), `<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>${esc(aboutTitle)}</title>
+<meta name="description" content="${esc(aboutDesc)}">
+<meta name="theme-color" content="#F2F1EE">
+<meta property="og:type" content="website">
+<meta property="og:title" content="${esc(aboutTitle)}">
+<meta property="og:description" content="${esc(aboutDesc)}">
+<meta property="og:url" content="${aboutUrl}">
+<meta property="og:site_name" content="DevDeals">
+<meta property="og:image" content="https://devdeals.site/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@wojakthedev">
+<meta name="twitter:image" content="https://devdeals.site/og-image.png">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<link rel="canonical" href="${aboutUrl}">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&family=Inter+Tight:wght@400;500;600;700;800&display=swap">
+<link rel="stylesheet" href="/css/glass.css">
+<script type="application/ld+json">${JSON.stringify(aboutLd).replace(/</g, '\\u003c')}</script>
+<script>window.DD_SITE = 'glass';</script>
+<script src="/data/deals.js" defer></script>
+<script src="/js/core.js" defer></script>
+<script src="/js/app.js" defer></script>
+<script src="/js/gate.js" defer></script>
+</head>
+<body class="is-deal is-about">
+${bg}
+${header}
+<main class="about" id="about">
+  <nav class="xp-crumbs dp-crumbs" aria-label="Breadcrumb"><a href="/">DevDeals</a><span aria-hidden="true">/</span><b>About</b></nav>
+  <article class="about-card">
+    <h1>About DevDeals</h1>
+    <p class="about-lead">DevDeals is a free store of <b>${nDeals} developer deals</b>: free AI API keys and credits, open-weight and uncensored AI models, GPU and cloud credits, free hosting and servers, dev tools, student offers and startup programs. Every deal links to the official provider and shows when it was last checked.</p>
+    <h2 class="dp-h">How deals are checked</h2>
+    <ul class="dp-list">
+      <li><span>Each deal is checked against the provider's own pricing page, docs or announcement.</span></li>
+      <li><span>Every deal page shows the value, whether a card is needed, how to claim it and the date it was checked. Last full check: <time datetime="${esc(data.updated)}">${esc(fmt(data.updated))}</time>.</span></li>
+      <li><span>Links go to official sites only. Closed offers are removed.</span></li>
+      <li><span>Free offers change fast, so confirm the details on the provider's page before you build on one.</span></li>
+    </ul>
+    <h2 class="dp-h">What's listed</h2>
+    <ul class="about-cats">${catList}<li><a href="/uncensored-ai-models/">Uncensored AI models</a></li></ul>
+    <h2 class="dp-h">FAQ</h2>
+    <div class="dp-faq">${aboutFaq.map(([q, a], i) => `<details${i < 2 ? ' open' : ''}><summary>${esc(q)}</summary><p>${esc(a)}</p></details>`).join('')}</div>
+  </article>
+</main>
+${tail}</body>
+</html>
+`);
+
   // sitemap.xml for every page on devdeals.site
   const today = data.updated;
-  const urls = ['/', '/explore/', '/store/', ...catPages.map(p => `/${p[0]}/`), ...data.deals.map(d => '/' + d.slug)];
+  const urls = ['/', '/explore/', '/store/', '/about/', ...catPages.map(p => `/${p[0]}/`), ...data.deals.map(d => '/' + d.slug)];
   await writeFile(path.join(pub, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 ${urls.map(u => `  <url><loc>${SITE}${u}</loc><lastmod>${today}</lastmod></url>`).join('\n')}
@@ -447,6 +567,7 @@ Each deal page lives at ${SITE}/<deal-slug> and links only to the provider's off
 - [Store](${SITE}/store/): every deal, filterable and sortable
 - [Explore](${SITE}/explore/): browse all deals by category
 - [Uncensored AI models](${SITE}/uncensored-ai-models/): free uncensored and abliterated LLMs with how to run them
+- [About DevDeals](${SITE}/about/): who runs the site and how deals are checked
 - [Sitemap](${SITE}/sitemap.xml): every URL on the site
 - [Full deal list for LLMs](${SITE}/llms-full.txt): every deal as one markdown line
 

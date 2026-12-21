@@ -10,6 +10,7 @@ Each deal page lives at https://devdeals.site/<deal-slug> and links only to the 
 - [Store](https://devdeals.site/store/): every deal, filterable and sortable
 - [Explore](https://devdeals.site/explore/): browse all deals by category
 - [Uncensored AI models](https://devdeals.site/uncensored-ai-models/): free uncensored and abliterated LLMs with how to run them
+- [About DevDeals](https://devdeals.site/about/): who runs the site and how deals are checked
 - [Sitemap](https://devdeals.site/sitemap.xml): every URL on the site
 - [Full deal list for LLMs](https://devdeals.site/llms-full.txt): every deal as one markdown line
 

@@ -1060,3 +1060,16 @@ html, body { overflow-x: clip; }
 @media (max-width: 720px) {
   .hero-stage canvas { inset: -12% -10%; width: 120%; height: 124%; }
 }
+
+/* ---------- about page + deal quick answers ---------- */
+.about { max-width: 860px; margin: 0 auto; padding: 0 var(--pad) 80px; }
+.about-card { margin-top: 10px; padding: clamp(22px, 4vw, 44px); border-radius: 28px; background: var(--glass-b, rgba(255,255,255,.6)); border: 1px solid var(--glass-edge, #fff); box-shadow: var(--sh-2); -webkit-backdrop-filter: blur(24px) saturate(1.4); backdrop-filter: blur(24px) saturate(1.4); }
+.about-card h1 { margin: 0 0 14px; font-size: clamp(34px, 5vw, 56px); letter-spacing: -.045em; line-height: 1; }
+.about-lead { font-size: 17px; line-height: 1.6; color: var(--ink-2); }
+.about-cats { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 230px), 1fr)); gap: 6px 18px; padding: 0; list-style: none; font-size: 14.5px; color: var(--muted); }
+.about-cats a { color: var(--ink); font-weight: 600; text-decoration: none; }
+.about-cats a:hover { text-decoration: underline; }
+.dp-qa { margin-top: 6px; }
+.about-card h2 { margin: 30px 0 10px; font-size: 22px; letter-spacing: -.025em; line-height: 1.2; }
+.about-card .dp-list { margin: 0; padding-left: 20px; display: grid; gap: 6px; font-size: 15px; line-height: 1.55; color: var(--ink-2); }
+.about-card .dp-faq { margin-top: 4px; }
