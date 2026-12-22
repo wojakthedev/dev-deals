@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://devdeals.site/</loc><lastmod>2026-12-22</lastmod></url>
-  <url><loc>https://devdeals.site/explore/</loc><lastmod>2026-12-22</lastmod></url>
-  <url><loc>https://devdeals.site/store/</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://devdeals.site/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://devdeals.site/explore/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://devdeals.site/store/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://devdeals.site/about/</loc><lastmod>2026-12-18</lastmod></url>
   <url><loc>https://devdeals.site/ai-apis/</loc><lastmod>2026-12-18</lastmod></url>
   <url><loc>https://devdeals.site/free-models/</loc><lastmod>2026-12-18</lastmod></url>
@@ -14,10 +14,12 @@
   <url><loc>https://devdeals.site/apis-data/</loc><lastmod>2026-12-18</lastmod></url>
   <url><loc>https://devdeals.site/productivity/</loc><lastmod>2026-12-18</lastmod></url>
   <url><loc>https://devdeals.site/students/</loc><lastmod>2026-12-18</lastmod></url>
-  <url><loc>https://devdeals.site/startups/</loc><lastmod>2026-12-18</lastmod></url>
-  <url><loc>https://devdeals.site/perks/</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://devdeals.site/startups/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://devdeals.site/perks/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://devdeals.site/uncensored-ai-models/</loc><lastmod>2026-12-18</lastmod></url>
-  <url><loc>https://devdeals.site/christmas-deals/</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://devdeals.site/christmas-deals/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://devdeals.site/open-source-programs/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://devdeals.site/lifetime-deals/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://devdeals.site/hostinger-20-off</loc><lastmod>2026-12-18</lastmod></url>
   <url><loc>https://devdeals.site/google-ai-studio-gemini-api-free-tier</loc><lastmod>2026-12-18</lastmod></url>
   <url><loc>https://devdeals.site/groqcloud-free-plan</loc><lastmod>2026-12-18</lastmod></url>
@@ -86,7 +88,7 @@
   <url><loc>https://devdeals.site/jetbrains-ai-free</loc><lastmod>2026-12-18</lastmod></url>
   <url><loc>https://devdeals.site/xai-grok-build</loc><lastmod>2026-12-18</lastmod></url>
   <url><loc>https://devdeals.site/coderabbit-free</loc><lastmod>2026-12-18</lastmod></url>
-  <url><loc>https://devdeals.site/cursor-hobby-plus-8-plus</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://devdeals.site/cursor-hobby-plus-8-plus</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://devdeals.site/mistral-ai-mistral-vibe-free-usage</loc><lastmod>2026-12-18</lastmod></url>
   <url><loc>https://devdeals.site/google-cloud-300</loc><lastmod>2026-12-18</lastmod></url>
   <url><loc>https://devdeals.site/aws-free-plan-credits</loc><lastmod>2026-12-18</lastmod></url>
@@ -575,7 +577,6 @@
   <url><loc>https://devdeals.site/perch-coding-agent-monitor</loc><lastmod>2026-12-18</lastmod></url>
   <url><loc>https://devdeals.site/seqora</loc><lastmod>2026-12-18</lastmod></url>
   <url><loc>https://devdeals.site/blackfire-io</loc><lastmod>2026-12-18</lastmod></url>
-  <url><loc>https://devdeals.site/deepsource</loc><lastmod>2026-12-18</lastmod></url>
   <url><loc>https://devdeals.site/restyled</loc><lastmod>2026-12-18</lastmod></url>
   <url><loc>https://devdeals.site/rosehosting</loc><lastmod>2026-12-18</lastmod></url>
   <url><loc>https://devdeals.site/qoddi</loc><lastmod>2026-12-18</lastmod></url>
@@ -598,7 +599,6 @@
   <url><loc>https://devdeals.site/google-cloud-platform</loc><lastmod>2026-12-18</lastmod></url>
   <url><loc>https://devdeals.site/testmail-app</loc><lastmod>2026-12-18</lastmod></url>
   <url><loc>https://devdeals.site/pushbots</loc><lastmod>2026-12-18</lastmod></url>
-  <url><loc>https://devdeals.site/covalence</loc><lastmod>2026-12-18</lastmod></url>
   <url><loc>https://devdeals.site/shodan</loc><lastmod>2026-12-18</lastmod></url>
   <url><loc>https://devdeals.site/astra</loc><lastmod>2026-12-18</lastmod></url>
   <url><loc>https://devdeals.site/axure-rp</loc><lastmod>2026-12-18</lastmod></url>
@@ -2268,4 +2268,161 @@
   <url><loc>https://devdeals.site/linger-20-off-lifetime</loc><lastmod>2026-12-22</lastmod></url>
   <url><loc>https://devdeals.site/babapic-50-off</loc><lastmod>2026-12-22</lastmod></url>
   <url><loc>https://devdeals.site/right-suite-credits-up-to-57-off</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://devdeals.site/aiven-for-startups</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://devdeals.site/tidb-ai-startup-program</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://devdeals.site/prisma-startup-program</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://devdeals.site/surrealdb-startup-programme</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://devdeals.site/motherduck-for-startups</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://devdeals.site/scylladb-for-startups</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://devdeals.site/qdrant-for-startups</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://devdeals.site/zilliz-for-startups</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://devdeals.site/turbopuffer-for-startups</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://devdeals.site/turso-for-startups</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://devdeals.site/fivetran-startup-program</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://devdeals.site/estuary-for-startups</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://devdeals.site/confluent-for-startups</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://devdeals.site/lightdash-for-startups</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://devdeals.site/deepgram-startup-program</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://devdeals.site/livekit-for-startups</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://devdeals.site/telnyx-startups-program</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://devdeals.site/speechmatics-startup-program</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://devdeals.site/cartesia-startups-grant</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://devdeals.site/assemblyai-startup-program</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://devdeals.site/murf-api-startup-program</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://devdeals.site/resemble-ai-builder-s-grant</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://devdeals.site/agora-for-startups</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://devdeals.site/recall-ai-for-startups</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://devdeals.site/e2b-for-startups</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://devdeals.site/exa-for-startups</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://devdeals.site/tavily-for-startups</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://devdeals.site/linkup-for-startups</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://devdeals.site/nimble-for-startups</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://devdeals.site/parallel-for-startups</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://devdeals.site/you-com-startup-grant</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://devdeals.site/firecrawl-for-startups</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://devdeals.site/openrouter-for-startups</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://devdeals.site/novita-ai-startup-program</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://devdeals.site/byteplus-ai-startups-accelerator</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://devdeals.site/alibaba-cloud-ai-catalyst</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://devdeals.site/nebius-for-startups</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://devdeals.site/denvr-ai-ascend</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://devdeals.site/vast-ai-startup-program</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://devdeals.site/ultralytics-for-startups</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://devdeals.site/roboflow-for-startups</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://devdeals.site/llamaindex-for-startups</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://devdeals.site/langfuse-for-startups</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://devdeals.site/braintrust-for-startups</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://devdeals.site/arize-for-startups</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://devdeals.site/supermemory-for-startups</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://devdeals.site/merge-startup-program</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://devdeals.site/kiro-for-startups</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://devdeals.site/greptile-startup-discount</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://devdeals.site/zencoder-for-startups</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://devdeals.site/enclave-for-startups</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://devdeals.site/replit-for-startups</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://devdeals.site/weights-and-biases-startup-discount</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://devdeals.site/hex-for-claude-startups</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://devdeals.site/photoroom-api-startup-plan</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://devdeals.site/build-io-startup-program</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://devdeals.site/fly-io-for-startups</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://devdeals.site/vultr-digital-startup-program</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://devdeals.site/ionos-cloud-startup-program</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://devdeals.site/civo-startup-program</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://devdeals.site/stackit-startup-program</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://devdeals.site/pulumi-for-startups</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://devdeals.site/circleci-startup-program</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://devdeals.site/depot-credits-for-posthog-startups</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://devdeals.site/temporal-for-startups</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://devdeals.site/aptible-startup-program</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://devdeals.site/statsig-for-startups</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://devdeals.site/mixpanel-for-startups</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://devdeals.site/amplitude-for-startups</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://devdeals.site/growthbook-for-startups</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://devdeals.site/confidence-by-spotify-for-startups</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://devdeals.site/signoz-for-startups</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://devdeals.site/honeycomb-for-builders</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://devdeals.site/axiom-for-startups</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://devdeals.site/incident-io-for-startups</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://devdeals.site/pagerduty-for-startups</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://devdeals.site/checkly-startup-discount</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://devdeals.site/descope-for-startups</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://devdeals.site/okta-for-startups</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://devdeals.site/zitadel-for-startups</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://devdeals.site/ssojet-for-startups</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://devdeals.site/tailscale-for-startups</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://devdeals.site/twingate-for-startups</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://devdeals.site/vanta-for-startups</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://devdeals.site/aikido-for-startups</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://devdeals.site/kong-for-startups</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://devdeals.site/svix-for-startups</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://devdeals.site/unkey-for-startups</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://devdeals.site/postman-for-ai-startups</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://devdeals.site/apify-startup-discount</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://devdeals.site/mux-for-startups</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://devdeals.site/imagekit-startup-program</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://devdeals.site/alchemy-startup-program</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://devdeals.site/hubspot-for-startups</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://devdeals.site/intercom-for-startups-early-stage</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://devdeals.site/zendesk-for-startups</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://devdeals.site/retool-for-startups</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://devdeals.site/attio-for-startups</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://devdeals.site/typeform-for-startups</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://devdeals.site/clickup-for-startups</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://devdeals.site/miro-for-startups</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://devdeals.site/whimsical-for-startups</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://devdeals.site/plane-for-startups</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://devdeals.site/gitbook-for-startups</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://devdeals.site/granola-for-startups</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://devdeals.site/framer-for-startups</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://devdeals.site/dub-for-startups</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://devdeals.site/polar-startup-program</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://devdeals.site/chargebee-for-startups</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://devdeals.site/chartmogul-startup-program</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://devdeals.site/crisp-for-startups</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://devdeals.site/plain-for-startups</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://devdeals.site/zoho-for-startups</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://devdeals.site/tuple-for-startups</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://devdeals.site/onshape-startup-program</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://devdeals.site/n8n-startup-plan</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://devdeals.site/jetbrains-startup-program</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://devdeals.site/gitlab-for-startups</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://devdeals.site/stream-maker-account</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://devdeals.site/openai-codex-codex-for-open-source</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://devdeals.site/grok-for-builders</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://devdeals.site/chatgpt-for-academic-researchers</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://devdeals.site/openai-researcher-access-program</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://devdeals.site/neon-open-source-program</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://devdeals.site/vercel-open-source-program</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://devdeals.site/netlify-open-source-plan</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://devdeals.site/heroku-open-source-credit-program</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://devdeals.site/sentry-for-open-source</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://devdeals.site/gitlab-for-open-source</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://devdeals.site/circleci-for-open-source</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://devdeals.site/docker-sponsored-open-source</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://devdeals.site/1password-for-open-source</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://devdeals.site/algolia-docsearch</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://devdeals.site/tinybird-open-source-program</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://devdeals.site/tailscale-for-open-source-and-nonprofits</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://devdeals.site/hugging-face-community-gpu-grants</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://devdeals.site/junie-lite-by-jetbrains</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://devdeals.site/github-copilot-copilot-fusion-30-off</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://devdeals.site/replit-pro-2-months-free</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://devdeals.site/fish-audio-s3-pro-on-vercel-ai-gateway</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://devdeals.site/parallel-web-search-on-vercel-ai-gateway</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://devdeals.site/elevenlabs-first-month-for-1</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://devdeals.site/zapier-mcp-free-tool-calls</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://devdeals.site/firebase-spark-plan</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://devdeals.site/dashlane-premium-for-students</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://devdeals.site/circleback-student-discount</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://devdeals.site/isic-student-card</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://devdeals.site/webclaw-lifetime-deal</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://devdeals.site/emailit-lifetime-deal</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://devdeals.site/agentisend-email-lifetime-deal</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://devdeals.site/shadcn-studio-lifetime-deal</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://devdeals.site/domscan-lifetime-deal</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://devdeals.site/moonitor-lifetime-deal</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://devdeals.site/fluxnative-lifetime-deal</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://devdeals.site/raft-lifetime-deal</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://devdeals.site/scrollhaus-lifetime-deal</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://devdeals.site/scamalytics-lifetime-deal</loc><lastmod>2026-12-23</lastmod></url>
 </urlset>

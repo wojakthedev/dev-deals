@@ -78,11 +78,11 @@ export async function buildGlassPages(root, data) {
       faq: [['What is the best free LLM?', 'It depends on your hardware. Large MoE models like DeepSeek V4.1 Flash and Kimi lead the open leaderboards, while Gemma 4 and Qwen3.8-27B are strong picks for a single GPU.'],
         ['How do I run a free AI model locally?', 'Install LM Studio or Ollama, download a GGUF build of the model, and pick a size that fits your memory: roughly 0.6 GB per billion parameters at Q4.'],
         ['Are there uncensored AI models?', 'Yes. See the uncensored AI models page for abliterated and uncensored builds, with free hosts and download links.']] },
-    coding: { title: n => `Free AI Coding Assistants (${Y}): Copilot Free, Cursor & ${n} more · DevDeals`, h1: 'Free AI coding assistants',
-      blurb: 'Coding agents, IDEs and review bots with real free plans: GitHub Copilot Free, Cursor Hobby, JetBrains AI and more.',
-      intro: 'The best free AI coding tools right now: GitHub Copilot Free, Cursor Hobby, JetBrains AI Free, Codex, Gemini CLI and dozens of coding agents with free plans. Each page shows the monthly limits and what you get without paying.',
+    coding: { title: n => `Free AI Coding Assistants (${Y}): Copilot Free, Codex & ${n} more · DevDeals`, h1: 'Free AI coding assistants',
+      blurb: 'Coding agents, IDEs and review bots with real free plans: GitHub Copilot Free, Junie Lite, Grok Build (formerly Cursor) and more.',
+      intro: 'The best free AI coding tools right now: GitHub Copilot Free, Grok Build (formerly Cursor), Junie Lite and JetBrains AI Free, Codex, Gemini CLI and dozens of coding agents with free plans. Each page shows the monthly limits and what you get without paying.',
       faq: [['Is GitHub Copilot free?', 'Yes. Copilot Free gives a monthly allowance of completions and chat, and verified students get Copilot Pro free.'],
-        ['What is the best free AI coding assistant?', 'GitHub Copilot Free, Cursor Hobby and Gemini CLI are the most used free options. Compare their limits on the deal pages above.']] },
+        ['What is the best free AI coding assistant?', 'GitHub Copilot Free, Codex and Gemini CLI are popular free options, and JetBrains gives every account the Junie Lite agent for free. Compare their limits on the deal pages above.']] },
     cloud: { title: n => `Free GPU & Free Cloud Credits: AWS, Google Cloud, Azure (${Y}) · DevDeals`, h1: 'Free GPU & cloud credits',
       blurb: 'Free GPU hours and cloud credits: Google Cloud $300, Azure $200, AWS, Modal and GPU notebooks.',
       intro: 'Free cloud credits and free GPU access for AI work: the Google Cloud $300 trial, Azure free credits, AWS credits, Modal\'s monthly credit and free GPU notebooks. Each deal page shows the amount, how long it lasts and whether a card is needed.',
@@ -100,14 +100,45 @@ export async function buildGlassPages(root, data) {
         ['Can I get a free VPS without a credit card?', 'A few hosts do. Look for the "No card needed" tag on the deals above.']] },
     student: { title: n => `Free Stuff for Students (${Y}): ${n} student developer deals · DevDeals`, h1: 'Free stuff for students',
       blurb: 'Student developer deals: the GitHub Student Developer Pack, JetBrains, Azure for Students, Copilot, Notion and more.',
-      intro: 'The biggest list of free stuff for students who code: the GitHub Student Developer Pack, free JetBrains IDEs, Azure for Students ($100, no card), GitHub Copilot Pro, Notion, Figma, cloud credits and AI Pro plans. Verify once with your school email and claim the rest.',
+      intro: 'Free software and student discounts for people who code: the GitHub Student Developer Pack, GitHub Copilot for students, the free JetBrains student license, free AI tools for students, Azure for Students ($100, no card), GitHub Copilot Pro, Notion, Figma, cloud credits and AI Pro plans. Verify once with your school email and claim the rest.',
       faq: [['What is in the GitHub Student Developer Pack?', 'Free domains, cloud credit, IDEs, courses and Pro plans from dozens of partners. Apply at education.github.com with your school email or student ID.'],
         ['Is JetBrains free for students?', 'Yes. Verified students get every JetBrains IDE free for a year, renewable while you study.'],
+        ['Which software has a student discount?', 'Hundreds of tools here have one, from LinkedIn Learning and Squarespace to Figma and Notion. Search for the tool by name to see the price and how you verify.'],
         ['What AI tools are free for students?', 'GitHub Copilot Pro, Gemini, Perplexity and several AI coding tools have free student plans. Filter the list above for AI.']] },
-    startup: { title: n => `Startup Credits (${Y}): AWS Activate, free AI & cloud credits · DevDeals`, h1: 'Startup credits',
-      blurb: 'The big programs for founders: up to six figures in cloud and AI credit, from AWS Activate to AI labs.',
-      intro: 'Free credits for startups: AWS Activate, Google for Startups, Microsoft for Startups, NVIDIA Inception and AI lab programs that give API credit. Each page shows who qualifies and how much you can get.',
-      faq: [['How do I get AWS Activate credits?', 'Apply through AWS Activate. Founders in a partner accelerator can get up to $100K; others can get a smaller Founders package.']] },
+    startup: { title: n => `Startup Credits & Perks (${Y}): ${n} programs, how to apply · DevDeals`, h1: 'Startup credits & perks',
+      blurb: 'Free credits and discounts for startups: AWS, Google Cloud, Azure, AI APIs, databases, analytics, CRM and support tools.',
+      intro: `Startup credits and perks in one list: AWS credits for startups, Google Cloud and Azure startup credits, OpenAI and Claude programs, plus HubSpot for Startups, Notion for Startups, Stripe, MongoDB, Intercom, Retool and many more. Each page shows the amount, who qualifies (funding, age, team size) and where to apply. Many programs accept bootstrapped teams; the page says when you need an investor or accelerator.`,
+      faq: [['How do I get AWS credits for a startup?', 'Apply to AWS Activate. Self-funded startups can apply directly with an AWS Builder ID for a smaller Founders package. Larger amounts need the Organization ID of an accelerator, investor or other Activate Provider.'],
+        ['Which startup programs accept bootstrapped companies?', 'Several do, including Langfuse, Retool, Prisma and Cartesia. Cloudflare and Neon also have tracks for self-funded startups. Check the rules on each deal page.'],
+        ['Which startup programs give free AI credits?', 'Deepgram, LiveKit, E2B, Exa, OpenRouter, Alibaba Cloud and ElevenLabs all have programs for AI startups, and the big clouds let you spend credits on AI models.'],
+        ['Can I join more than one startup program?', 'Yes. Most programs are separate, so you can apply to several. Some do exclude each other: Kiro, for example, does not accept startups with active AWS Activate credits.'],
+        ['What do startup programs ask for?', 'Usually a company website, a work email, your founding date, the total you have raised and the name of your investor or accelerator if you have one.']] },
+    tools: { title: n => `Free Developer Tools (${Y}): ${n} free tiers for CI, testing & monitoring · DevDeals`, h1: 'Free developer tools',
+      blurb: 'Free developer tools with real free plans: CI/CD, testing, uptime monitoring, error tracking, auth and security.',
+      intro: 'Free developer tools for building and running software: free CI/CD minutes, uptime monitoring, error tracking, log management, authentication, code review, security scanning and testing. Each page shows what the free plan includes and links to the official site. One-time purchase tools are here too.',
+      faq: [['What are the best free developer tools?', 'It depends on the job. Popular free plans include GitHub and GitLab for code, CircleCI for CI/CD, Sentry for errors, Checkly for monitoring and Pulumi for infrastructure.'],
+        ['Is there free uptime monitoring?', 'Yes. Several uptime monitoring services in this list have a free plan. Use the filter box and type "uptime" or "monitoring".'],
+        ['Is there a free auth provider?', 'Yes. Descope, ZITADEL Cloud and Okta are among the login services here with a free plan or free developer access.'],
+        ['Can I use these free plans for a commercial project?', 'Often, but not always. Read the terms on the official site before you launch.']] },
+    apis: { title: n => `Free APIs (${Y}): list of ${n} free public APIs for developers · DevDeals`, h1: 'Free APIs for developers',
+      blurb: 'A free API list: weather, currency, stock, SMS, geolocation, email validation, screenshots, scraping and data APIs.',
+      intro: 'A list of free APIs and free public APIs for your next project: free weather APIs, currency and stock data, SMS and phone checks, IP geolocation, email validation, screenshots, PDF, search and web scraping. Each page says what the free plan includes and links to the official docs.',
+      faq: [['Where can I find free public APIs?', 'In the list on this page. Every API here has a free plan or free access. Type a topic such as weather, currency or email in the filter box to narrow it down.'],
+        ['Is there a free weather API?', 'Yes. Type "weather" in the filter box to see the weather APIs with a free plan, then open a page for the details.'],
+        ['Do free APIs need an API key?', 'Most do. You sign up, copy a key from the dashboard and send it with each request. A few public APIs work without one.'],
+        ['What happens when I pass the free limit?', 'Requests usually fail until the limit resets, or you move to a paid plan. Check the provider\'s pricing page before you depend on it.']] },
+    work: { title: n => `Free Productivity Tools & Project Management Software (${Y}): ${n} picks · DevDeals`, h1: 'Free productivity tools',
+      blurb: 'Free project management software, docs, notes, design, forms, chat and meeting tools for developers and small teams.',
+      intro: 'Free productivity tools for developers and small teams: free project management software, issue trackers, documentation, notes, diagrams, forms, team chat, meeting notes and design tools. Each page shows what is in the free plan.',
+      faq: [['What is the best free project management software?', 'ClickUp, Asana and Plane all have free plans. Plane is open source, so you can also host it yourself. Compare the limits on each page.'],
+        ['Are these productivity tools really free?', 'Each has a free plan, a free trial or free credit, and the page says which one. Paid plans usually add more users, storage or history.'],
+        ['Which free tools are good for documentation?', 'GitBook has a free plan and works well for product docs. Type "docs" in the filter box to see others.']] },
+    perk: { title: n => `Developer Discounts & Promo Codes (${Y}): ${n} deals and programs · DevDeals`, h1: 'Developer discounts & perks',
+      blurb: 'Promo codes, seasonal sales, open source programs and research grants for developers.',
+      intro: 'Developer discounts, promo codes and programs: seasonal sales with codes and end dates, free plans for open source maintainers, and credits for researchers, teachers and nonprofits. Every offer links to the official page.',
+      faq: [['What free software can open source maintainers get?', 'Codex for Open Source, Claude for Open Source, Sentry, GitLab Ultimate, CircleCI, Docker Team, 1Password Teams and hosting from Vercel and Netlify. See the open source programs page.'],
+        ['Are the promo codes tested?', 'Each code was read on the seller\'s own page on the date shown. Codes are not tested at checkout, so check the total before you pay.'],
+        ['Are there API credits for researchers?', 'Yes. OpenAI, Anthropic, Lambda and Nebius have research programs, and each has its own rules.']] },
   };
   const ldFaq = faq => ({ '@type': 'FAQPage', mainEntity: faq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) });
   const seoBlock = (label, list, s) => `
@@ -279,6 +310,31 @@ ${footless}</body>
           seo: seoBlock(`All ${list.length} Christmas deals for developers`, shown, s), ld: pageLd('christmas-deals', 'Christmas deals for developers', list, s) }]);
     }
   }
+  // Topic pages built from a tag: open source programs and one-time purchases.
+  for (const T of [
+    { slug: 'open-source-programs', tag: 'open-source', cat: 'perk', only: d => d.cat === 'perk', h1: 'Free software for open source projects',
+      title: n => `Free Software for Open Source Projects (${Y}): ${n} programs · DevDeals`,
+      blurb: 'Programs that give open source maintainers free AI plans, hosting, CI, monitoring and security tools.',
+      intro: 'Programs for open source maintainers: free ChatGPT Pro, Claude and Grok plans, hosting from Vercel, Netlify and Heroku, CI from CircleCI, error tracking from Sentry, and team plans from GitLab, Docker and 1Password. Most need a public repository, an approved license and recent activity.',
+      faq: l => [['What can open source maintainers get for free?', l.slice(0, 12).map(d => d.name).join('; ') + '.'],
+        ['Does my project need to be popular?', 'It depends. AI plans such as Codex for Open Source look for widely used projects or core maintainers. Tools such as Sentry, CircleCI and 1Password mainly check your license and activity.'],
+        ['Which license do I need?', 'Most programs ask for a license approved by the Open Source Initiative, such as MIT or Apache 2.0.']] },
+    { slug: 'lifetime-deals', tag: 'lifetime', cat: 'tools', only: () => true, h1: 'Lifetime software deals for developers',
+      title: n => `Lifetime Software Deals for Developers (${Y}): ${n} one-time prices · DevDeals`,
+      blurb: 'Developer tools you pay for once: APIs, email, UI kits, monitoring and AI agents.',
+      intro: 'Lifetime software deals for developers: pay once instead of every month. This list covers web scraping and email APIs, UI kits, uptime monitoring, app builders and agent tools. Prices were read on the store page on the date shown and can change without notice.',
+      faq: l => [['What is a lifetime software deal?', 'You pay once and keep access to the plan you bought. It lasts as long as the product does, so look at who makes it before you buy.'],
+        ['Can I get a refund?', 'The AppSumo pages in this list state refunds for up to 60 days.'],
+        ['Which lifetime deals are listed now?', l.map(d => `${d.brand} (${d.value})`).join('; ') + '.']] },
+  ]) {
+    const today = new Date().toISOString().slice(0, 10);
+    const list = sortForList(data.deals.filter(d => (d.tags || []).includes(T.tag) && T.only(d) && !(d.expires && d.expires < today)));
+    const c = data.cats.find(x => x.id === T.cat);
+    if (!list.length || !c) continue;
+    const s = { intro: T.intro, faq: T.faq(list) };
+    catPages.push([T.slug, T.title(list.length), `${T.blurb} ${list.length} offers, each linked to the official page.`, c,
+      { tag: T.tag, n: list.length, h1: T.h1, blurb: T.blurb, seo: seoBlock(T.h1, list, s), ld: pageLd(T.slug, T.h1, list, s) }]);
+  }
   for (const [slug, t, dsc, c, x] of [...pages, ...catPages]) {
     await mkdir(path.join(pub, slug), { recursive: true });
     await writeFile(path.join(pub, slug, 'index.html'), xpPage(slug, t, dsc, slug, c, x));
@@ -338,6 +394,43 @@ ${footless}</body>
 
   // Deals added after the last full check carry their own, later date.
   const checked = d => (d.added && d.added > data.updated ? d.added : data.updated);
+  // Titles follow how people search: "X student discount", "X for startups", "X free plan", "X promo code".
+  const offer = d => {
+    const m = /^-(\d+%)$/.exec(d.value || '');
+    if (m) return /up to/i.test(d.valueNote || '') ? `up to ${m[1]} off` : `${m[1]} off`;
+    return /^(deal|apply|free|trial|card|discount)$/i.test(d.value || '') ? '' : [d.value, (d.valueNote || '').length <= 24 ? d.valueNote : ''].filter(Boolean).join(' ');
+  };
+  const dealTitle = d => {
+    const n = d.name, o = offer(d), has = re => re.test(n), y = `(${Y})`;
+    const add = (base, extra) => (extra && (base + ': ' + extra).length <= 65 ? `${base}: ${extra}` : base);
+    let t;
+    if (d.code && !n.includes(d.code)) t = add(`${n} Promo Code ${y}`, d.code);
+    else if (d.cat === 'student') t = has(/student|educat|school|teacher|teen|academ|universit|campus|pack\b/i) ? add(`${n} ${y}`, o || (d.kind === 'free' ? 'Free' : ''))
+      : d.kind === 'discount' ? add(`${n} Student Discount ${y}`, o) : add(`${n} for Students ${y}`, o || (d.kind === 'free' ? 'Free' : ''));
+    else if (d.cat === 'startup') t = add(`${n} ${y}`, [o, 'How to Apply'].filter(Boolean).join(', '));
+    else if (d.kind === 'free') t = /open source/i.test(d.valueNote || '') ? `${n}: Free & Open Source ${y}` : add(has(/free|\$0/i) ? `${n} ${y}` : has(/plan|tier|allowance/i) ? `${n} ${y}: Free` : `${n} Free Plan ${y}`, has(/plan|tier|allowance/i) ? '' : o || 'What You Get');
+    else if (d.kind === 'credits') t = has(/credit|\$/i) ? `${n} ${y}` : /^[$€£]/.test(d.value) ? `${n}: ${d.value} Free Credits ${y}` : add(`${n} ${y}`, o);
+    else if (d.kind === 'trial') t = has(/trial/i) ? `${n} ${y}` : `${n} Free Trial ${y}`;
+    else t = add(`${n} ${y}`, has(/%|\$/) ? '' : o);
+    return (t + ' · DevDeals').length <= 65 ? t + ' · DevDeals' : t;
+  };
+  const dealDesc = d => {
+    const end = `Checked ${fmt(checked(d))}.`;
+    const mid = d.cat === 'startup' ? 'Who qualifies and how to apply.' : d.cat === 'student' ? 'How to verify and claim it.' : 'What you get and how to claim it.';
+    let out = pitchN[d.pitch] > 1 ? `${d.name}: ${sent(d.pitch)}` : sent(d.pitch);
+    for (const x of [d.card === false ? 'No card needed.' : '', mid, end]) if (x && (out + ' ' + x).length <= 160) out += ' ' + x;
+    return out;
+  };
+  const pitchN = {}; for (const d of data.deals) pitchN[d.pitch] = (pitchN[d.pitch] || 0) + 1;
+  const byBrand = {}; for (const d of data.deals) (byBrand[d.brand] ||= []).push(d);
+  const packDeals = data.deals.filter(d => d.cat === 'student' && /education\.github\.com\/pack/.test(d.url));
+  const isPack = d => /student developer pack/i.test(d.name);
+  const moreBlock = d => {
+    const li = x => `<li><span><a href="/${x.slug}">${esc(x.name)}</a> (${esc([x.value, x.valueNote].filter(Boolean).join(' '))})</span></li>`;
+    if (isPack(d)) return `<h2 class="dp-h">Offers in the pack on DevDeals</h2><ul class="dp-list">${packDeals.filter((x, i, a) => !isPack(x) && a.findIndex(y => y.brand === x.brand) === i).map(li).join('')}</ul>`;
+    const same = byBrand[d.brand].filter(x => x.id !== d.id).slice(0, 6);
+    return same.length ? `<h2 class="dp-h">More from ${esc(d.brand)}</h2><ul class="dp-list">${same.map(li).join('')}</ul>` : '';
+  };
   const dealPage = d => {
     const xmas = (d.tags || []).includes('christmas');
     const c = catOf(d.cat);
@@ -346,15 +439,17 @@ ${footless}</body>
     const unc = (d.tags || []).includes('uncensored');
     const title = d.seoTitle ? `${d.seoTitle} · DevDeals`
       : xmas ? `${d.name}${d.code ? `: code ${d.code}` : ''} (${d.tags.includes('new-year') ? 'New Year 2027' : 'Christmas 2026'})`
-      : unc ? `${d.name}: Free Uncensored Model & How to Run It`
+      : unc ? (/uncensored/i.test(d.name) ? `${d.name}: Free Model & How to Run It` : `${d.name}: Free Uncensored Model & How to Run It`)
       : d.cat === 'open' ? `${d.name}: Free Open-Weight Model, License & How to Run It`
-      : `${d.name}: ${value} · DevDeals`;
-    const desc = `${d.pitch} ${d.card === false ? 'No card needed. ' : ''}How to claim it, the catch, and the official link. Checked ${fmt(checked(d))}.`;
+      : dealTitle(d);
+const desc = dealDesc(d);
     const url = `${SITE}/${d.slug}`;
     const tags = [kind && `<span class="tag">${esc(kind)}</span>`,
       d.card === false ? '<span class="tag ok">No card needed</span>' : d.card === true ? '<span class="tag">Card required</span>' : '<span class="tag">Card: check the provider</span>',
       d.expires && `<span class="tag">Ends ${esc(fmt(d.expires))}</span>`,
       xmas && '<a class="tag" href="/christmas-deals/">All Christmas deals</a>',
+      d.cat === 'perk' && (d.tags || []).includes('open-source') && '<a class="tag" href="/open-source-programs/">All open source programs</a>',
+      (d.tags || []).includes('lifetime') && '<a class="tag" href="/lifetime-deals/">All lifetime deals</a>',
       d.isNew && '<span class="tag new">New this week</span>'].filter(Boolean).join('');
     const related = (byCat[d.cat] || []).filter(x => x.id !== d.id).slice(0, 8);
     const qa = quickQA(d);
@@ -442,6 +537,7 @@ ${header}
       ${d.code ? `<div class="sh-code"><span>Code</span><code>${esc(d.code)}</code><button type="button" class="btn btn-glass btn-sm" data-action="copy-code" data-code="${esc(d.code)}">Copy</button></div>` : ''}
       <section class="dp-qa" aria-label="Quick answers"><h2 class="dp-h">Quick answers</h2><div class="dp-faq">${qa.map(([q, a], i) => `<details${i === 0 ? ' open' : ''}><summary>${esc(q)}</summary><p>${esc(a)}</p></details>`).join('')}</div></section>
       ${runHtml(d)}
+      ${moreBlock(d)}
       <p class="sh-src">${d.src ? `Source: <a href="${esc(safe(d.srcUrl || d.url))}" target="_blank" rel="noopener">${esc(d.src)}</a> · ` : ''}checked <time datetime="${esc(checked(d))}">${esc(fmt(checked(d)))}</time></p>
       <div class="sh-actions">
         <button type="button" class="btn btn-dark" data-action="grab" data-id="${esc(d.id)}" aria-pressed="false" data-on="In your bag" data-off="Add to bag" aria-label="Grab ${esc(d.name)}">${PLUS}<span>Add to bag</span></button>
@@ -577,7 +673,7 @@ ${tail}</body>
   // sitemap.xml for every page on devdeals.site
   const latest = data.deals.reduce((m, d) => (d.added > m ? d.added : m), data.updated);
   const mod = Object.fromEntries(data.deals.map(d => ['/' + d.slug, checked(d)]));
-  for (const u of ['/', '/explore/', '/store/', '/perks/', '/christmas-deals/']) mod[u] = latest;
+  for (const u of ['/', '/explore/', '/store/', '/perks/', '/christmas-deals/', '/open-source-programs/', '/lifetime-deals/', '/startups/']) mod[u] = latest;
   const urls = ['/', '/explore/', '/store/', '/about/', ...catPages.map(p => `/${p[0]}/`), ...data.deals.map(d => '/' + d.slug)];
   await writeFile(path.join(pub, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
@@ -602,6 +698,8 @@ Each deal page lives at ${SITE}/<deal-slug> and links only to the provider's off
 - [Explore](${SITE}/explore/): browse all deals by category
 - [Uncensored AI models](${SITE}/uncensored-ai-models/): free uncensored and abliterated LLMs with how to run them
 - [Christmas deals for developers](${SITE}/christmas-deals/): holiday 2026 sales with promo codes and end dates
+- [Free software for open source projects](${SITE}/open-source-programs/): AI plans, hosting, CI and security tools for maintainers
+- [Lifetime software deals](${SITE}/lifetime-deals/): developer tools with a one-time price
 - [About DevDeals](${SITE}/about/): who runs the site and how deals are checked
 - [Sitemap](${SITE}/sitemap.xml): every URL on the site
 - [Full deal list for LLMs](${SITE}/llms-full.txt): every deal as one markdown line

@@ -1,6 +1,6 @@
 # DevDeals
 
-> DevDeals (https://devdeals.site) is a free, curated store of 2,250 developer deals: free AI API tiers and credit grants, open-weight models, free GPU and cloud credits, free hosting and databases, free servers, dev tools, student offers and startup programs. Every deal has its own page with the value, what you get, how to claim it and a link to the official provider. Last checked 2026-12-18.
+> DevDeals (https://devdeals.site) is a free, curated store of 2,405 developer deals: free AI API tiers and credit grants, open-weight models, free GPU and cloud credits, free hosting and databases, free servers, dev tools, student offers and startup programs. Every deal has its own page with the value, what you get, how to claim it and a link to the official provider. Last checked 2026-12-18.
 
 Each deal page lives at https://devdeals.site/<deal-slug> and links only to the provider's official site. Prices and limits change; confirm on the provider's page before relying on a figure.
 
@@ -11,26 +11,28 @@ Each deal page lives at https://devdeals.site/<deal-slug> and links only to the 
 - [Explore](https://devdeals.site/explore/): browse all deals by category
 - [Uncensored AI models](https://devdeals.site/uncensored-ai-models/): free uncensored and abliterated LLMs with how to run them
 - [Christmas deals for developers](https://devdeals.site/christmas-deals/): holiday 2026 sales with promo codes and end dates
+- [Free software for open source projects](https://devdeals.site/open-source-programs/): AI plans, hosting, CI and security tools for maintainers
+- [Lifetime software deals](https://devdeals.site/lifetime-deals/): developer tools with a one-time price
 - [About DevDeals](https://devdeals.site/about/): who runs the site and how deals are checked
 - [Sitemap](https://devdeals.site/sitemap.xml): every URL on the site
 - [Full deal list for LLMs](https://devdeals.site/llms-full.txt): every deal as one markdown line
 
 ## Categories
 
-- [AI APIs](https://devdeals.site/ai-apis/): Free tiers, signup grants and recurring credits for LLM and AI APIs. (77 deals)
+- [AI APIs](https://devdeals.site/ai-apis/): Free tiers, signup grants and recurring credits for LLM and AI APIs. (80 deals)
 - [Free Models](https://devdeals.site/free-models/): Open-weight models you can download, fine-tune and ship. (39 deals)
-- [AI Coding](https://devdeals.site/ai-coding/): Coding agents, IDEs and review bots with real free plans. (67 deals)
+- [AI Coding](https://devdeals.site/ai-coding/): Coding agents, IDEs and review bots with real free plans. (70 deals)
 - [Cloud & GPU](https://devdeals.site/cloud-gpu/): Cloud credits and free GPU hours. (19 deals)
-- [Hosting & DB](https://devdeals.site/hosting/): Free tiers to host, store and ship your app. (139 deals)
+- [Hosting & DB](https://devdeals.site/hosting/): Free tiers to host, store and ship your app. (140 deals)
 - [Free Servers](https://devdeals.site/servers/): Free VPS, dev boxes, containers and bot or game servers. (35 deals)
-- [Dev Tools](https://devdeals.site/dev-tools/): Free tiers for CI, testing, monitoring, security, auth and more. (424 deals)
+- [Dev Tools](https://devdeals.site/dev-tools/): Free tiers for CI, testing, monitoring, security, auth and more. (435 deals)
 - [APIs & Data](https://devdeals.site/apis-data/): Free APIs, email, storage, payments, maps and data services. (364 deals)
 - [Productivity & Design](https://devdeals.site/productivity/): Free tools for teams, design, forms, docs and project tracking. (333 deals)
-- [Students](https://devdeals.site/students/): Free stuff for verified students and educators. (654 deals)
-- [Startup Credits](https://devdeals.site/startups/): Big credit programs for founders. (56 deals)
-- [Codes & Perks](https://devdeals.site/perks/): Promo codes, referrals and limited-time perks. (43 deals)
+- [Students](https://devdeals.site/students/): Free stuff for verified students and educators. (655 deals)
+- [Startup Credits](https://devdeals.site/startups/): Big credit programs for founders. (175 deals)
+- [Codes & Perks](https://devdeals.site/perks/): Promo codes, referrals and limited-time perks. (60 deals)
 
-## AI APIs (77)
+## AI APIs (80)
 
 - [ChatGPT Pro API credits](https://devdeals.site/openai-chatgpt-pro-api-credits): $500 per month, up to. Pro and Business subscribers can claim monthly API credits from billing.
 - [Gemini API free tier](https://devdeals.site/google-ai-studio-gemini-api-free-tier): FREE Flash models. Gemini Flash-class models on a free API key. No card.
@@ -109,6 +111,9 @@ Each deal page lives at https://devdeals.site/<deal-slug> and links only to the 
 - [Voyage AI Free Embedding and Reranking Tokens](https://devdeals.site/voyage-ai-free-embedding-and-reranking-tokens): 200M tokens free. Voyage AI by MongoDB gives every account 200M free tokens on most models
 - [SambaNova Cloud free tier](https://devdeals.site/sambanova-cloud-free-tier): FREE 20 req/day per model. Free API access to gpt-oss-120b and Gemma 4 31B with no payment method linked.
 - [Scaleway Generative APIs 1M free tokens](https://devdeals.site/scaleway-generative-apis-1m-free-tokens): 1M free tokens. Every new Scaleway customer gets the first 1,000,000 Generative API tokens free.
+- [Fish Audio S3 Pro on Vercel AI Gateway](https://devdeals.site/fish-audio-s3-pro-on-vercel-ai-gateway): Free until Dec 31. Free text-to-speech and speech-to-text until December 31.
+- [Parallel web search on Vercel AI Gateway](https://devdeals.site/parallel-web-search-on-vercel-ai-gateway): Free until Jan 31. Free web search for your AI agents until January 31.
+- [ElevenLabs first month for $1](https://devdeals.site/elevenlabs-first-month-for-1): $1 first month, was $6. ElevenLabs Starter for $1, or Creator for $11.
 
 ## Free Models (39)
 
@@ -152,11 +157,13 @@ Each deal page lives at https://devdeals.site/<deal-slug> and links only to the 
 - [Hermes 4 (Uncensored)](https://devdeals.site/hermes-4-uncensored): FREE uncensored weights. Steerable, low-refusal models for agents and creative writing.
 - [Hemmingway-1 Unlocked (Uncensored)](https://devdeals.site/hemmingwayai-hemmingway-1-unlocked-uncensored): FREE uncensored weights. LoRA that unlocks Hemmingway-1 27B for long-form fiction.
 
-## AI Coding (67)
+## AI Coding (70)
 
 - [Antigravity Individual](https://devdeals.site/google-antigravity-individual): FREE Individual plan. Google's agentic IDE with Gemini 4 Hydrogen on a $0 plan.
 - [Kiro free tier](https://devdeals.site/kiro-free-tier): FREE perpetual tier. Spec-driven agentic IDE with a perpetual free tier and Claude Sonnet 4.5.
 - [opencode Zen free models](https://devdeals.site/opencode-zen-free-models): FREE no sign-in. Open-source terminal agent with zero-priced models and no sign-in.
+- [Junie Lite by JetBrains](https://devdeals.site/junie-lite-by-jetbrains): Free coding agent model. A free coding agent in every JetBrains account.
+- [Replit Pro 2 months free](https://devdeals.site/replit-pro-2-months-free): 2 mo Replit Pro. Two months of Replit Pro, no card.
 - [Docker Sandboxes $250 Credit](https://devdeals.site/docker-sandboxes-250-credit): $250 in credit. $250 free compute credit for Docker Cloud Sandboxes
 - [Daytona Free Compute Credits](https://devdeals.site/daytona-free-compute-credits): $200 in credit. $200 in free compute credits for secure AI sandboxes, no card
 - [E2B Free Hobby Tier & $100 Usage Credits](https://devdeals.site/e2b-free-hobby-tier-and-100-usage-credits): $100 in credit. $100 in free credits for secure AI agent sandboxes, no credit card
@@ -175,7 +182,7 @@ Each deal page lives at https://devdeals.site/<deal-slug> and links only to the 
 - [JetBrains AI Free](https://devdeals.site/jetbrains-ai-free): FREE in every IDE. Unlimited local completion plus a recurring cloud AI allowance.
 - [Grok Build](https://devdeals.site/xai-grok-build): OSS Apache 2.0. xAI's coding agent: limited free use, and the code is Apache 2.0.
 - [CodeRabbit Free](https://devdeals.site/coderabbit-free): FREE AI code review. AI code reviews in your CLI and VS Code, free for open source.
-- [Cursor Hobby + $8 Plus](https://devdeals.site/cursor-hobby-plus-8-plus): FREE Hobby plan. Free Hobby plan, and a new $8 Plus tier. Student free year is closed.
+- [Cursor Hobby + $8 Plus](https://devdeals.site/cursor-hobby-plus-8-plus): FREE free plan. Cursor is now Grok Build. There is a free plan, and Plus is $8 a month.
 - [Mistral Vibe free usage](https://devdeals.site/mistral-ai-mistral-vibe-free-usage): FREE monthly budget. A free monthly budget for Vibe for Code in your terminal and Studio.
 - [Appinvento](https://devdeals.site/appinvento): Free plan. A free no-code app builder.
 - [DhiWise](https://devdeals.site/dhiwise): Free plan. Converts Figma designs into dynamic Flutter and React applications.
@@ -221,6 +228,7 @@ Each deal page lives at https://devdeals.site/<deal-slug> and links only to the 
 - [XCrawl Free Credits](https://devdeals.site/xcrawl-free-credits): 1,000 credits free. 1,000 free web scraping API credits, no card
 - [ZenRows Free Plan](https://devdeals.site/zenrows-free-plan): 5,000 credits /mo. 5,000 free web scraping API credits a month, no card
 - [Zilliz Cloud Free Cluster](https://devdeals.site/zilliz-cloud-free-cluster): 5 GB free storage. Free managed Milvus cluster: 5 GB storage, 2.5M vCUs per month
+- [Copilot Fusion 30% off](https://devdeals.site/github-copilot-copilot-fusion-30-off): -30% until Dec 31. 30% off Copilot Fusion usage until December 31.
 
 ## Cloud & GPU (19)
 
@@ -244,9 +252,10 @@ Each deal page lives at https://devdeals.site/<deal-slug> and links only to the 
 - [T Cloud Public €250 Starter Credit](https://devdeals.site/t-cloud-public-250-starter-credit): Free free tier. €250 T Cloud Public cloud credit when you sign up, valid two months
 - [Verda Free Compute Credits for Content Creators](https://devdeals.site/verda-free-compute-credits-for-content-creators): Free free tier. Verda grants free, non-expiring GPU credits for publishing Verda content
 
-## Hosting & DB (139)
+## Hosting & DB (140)
 
 - [Hostinger 20% off](https://devdeals.site/hostinger-20-off): 20% off with code. 20% off Hostinger web hosting with code DEVDEALS.
+- [Firebase Spark plan](https://devdeals.site/firebase-spark-plan): Free no payment method. Google's app backend with a no-cost plan.
 - [Ownkube](https://devdeals.site/ownkube): $5 in credit. A cloud for personal software.
 - [Workers & Pages free](https://devdeals.site/cloudflare-workers-and-pages-free): 100K requests / day. 100K Worker requests a day, unlimited static bandwidth, R2 and D1.
 - [Vercel Hobby](https://devdeals.site/vercel-hobby): FREE personal projects. Git-push deploys, previews and functions for personal projects.
@@ -424,7 +433,7 @@ Each deal page lives at https://devdeals.site/<deal-slug> and links only to the 
 - [StarDesk](https://devdeals.site/stardesk): Free plan. Free remote desktop for work and gaming with 4K HDR/144fps streaming across Windows, macOS, iOS, and Android.
 - [DeviceView](https://devdeals.site/deviceview): Free plan. Unattended remote view and control for Android, iOS, Windows, macOS and Linux (including Wayland) devices over…
 
-## Dev Tools (424)
+## Dev Tools (435)
 
 - [Trigger.dev](https://devdeals.site/trigger-dev): $5 in credit. Open-source background jobs and AI agent platform with durable tasks, no timeouts, and realtime.
 - [Brainboard](https://devdeals.site/brainboard): Free plan. Collaborative solution to visually build and manage cloud infrastructures from end-to-end.
@@ -850,6 +859,17 @@ Each deal page lives at https://devdeals.site/<deal-slug> and links only to the 
 - [Pitch Free Plan](https://devdeals.site/pitch-free-plan): 500 credits free. Pitch Free: unlimited presentations and 500 AI credits
 - [SlidesAI Basic Plan](https://devdeals.site/slidesai-basic-plan): 200 credits /mo. SlidesAI Basic: 200 free AI credits a month for slide decks
 - [Zapier Free Plan](https://devdeals.site/zapier-free-plan): Free free tier. Zapier Free: 100 tasks a month, unlimited two-step Zaps, no card
+- [Zapier MCP free tool calls](https://devdeals.site/zapier-mcp-free-tool-calls): Free until Jan 5. Connect your AI to 10,000+ apps, free until January 5.
+- [Webclaw lifetime deal](https://devdeals.site/webclaw-lifetime-deal): $59 once. Clean Markdown or JSON from any web page, for AI agents.
+- [Emailit lifetime deal](https://devdeals.site/emailit-lifetime-deal): $64 once, listed at $288. Email API, SMTP and campaigns without a monthly bill.
+- [AgentiSend Email lifetime deal](https://devdeals.site/agentisend-email-lifetime-deal): $19 once. 20,000 transactional emails a month for one payment.
+- [Shadcn Studio lifetime deal](https://devdeals.site/shadcn-studio-lifetime-deal): $49 once, listed at $588. 1,100+ shadcn blocks, templates and a Figma kit.
+- [DomScan lifetime deal](https://devdeals.site/domscan-lifetime-deal): $39 once. DNS, WHOIS and security data through one API.
+- [Moonitor lifetime deal](https://devdeals.site/moonitor-lifetime-deal): $54 once. Uptime monitoring with no subscription.
+- [FluxNative lifetime deal](https://devdeals.site/fluxnative-lifetime-deal): $69 once, listed at $336. Build iOS and Android apps with AI, in React Native.
+- [Raft lifetime deal](https://devdeals.site/raft-lifetime-deal): $69 once, listed at $240. Run Claude Code, Codex and more as one agent team.
+- [ScrollHaus lifetime deal](https://devdeals.site/scrollhaus-lifetime-deal): $109 once, listed at $299. Animated site templates and prompts for AI builders.
+- [Scamalytics lifetime deal](https://devdeals.site/scamalytics-lifetime-deal): $79 once, listed at $750. Detect proxies, VPNs and risky IPs by API.
 
 ## APIs & Data (364)
 
@@ -1554,7 +1574,7 @@ Each deal page lives at https://devdeals.site/<deal-slug> and links only to the 
 - [Upscayl](https://devdeals.site/upscayl): Free open source. Free open-source AI image upscaler for Windows, macOS and Linux
 - [Xiaomi MiMo TTS Free API](https://devdeals.site/xiaomi-mimo-tts-free-api): Free free tier. MiMo TTS models limited-time free on the MiMo API
 
-## Students (654)
+## Students (655)
 
 - [Claude Campus Builder Club](https://devdeals.site/anthropic-claude-campus-builder-club): $3,600 stipend + API credits. Lead a Claude Builder Club or be a Campus Ambassador: $3,600 stipend plus API credits for members.
 - [Heroku credit](https://devdeals.site/heroku-credit): $312 $13/mo × 24. $13 a month in Heroku credit for two years.
@@ -2000,7 +2020,6 @@ Each deal page lives at https://devdeals.site/<deal-slug> and links only to the 
 - [Perch: Coding Agent Monitor](https://devdeals.site/perch-coding-agent-monitor): 50% off. Mac menu bar app that shows every Claude Code, Codex, Cursor and other AI coding agent session, and lets you approve…
 - [Seqora](https://devdeals.site/seqora): Free for students. Desktop database client for PostgreSQL, MySQL, MariaDB, SQLite and SQL Server.
 - [Blackfire.io](https://devdeals.site/blackfire-io): Free for students. Code performance measurement tool.
-- [DeepSource](https://devdeals.site/deepsource): Free for students. Static code analyzer for Python and Go.
 - [Restyled](https://devdeals.site/restyled): Free for students. With Restyled, automatically re-format Pull Requests to have consistent style.
 - [RoseHosting](https://devdeals.site/rosehosting): Free for students. RoseHosting offers education specific hosting as well as general shared and dedicated hosting.
 - [Qoddi](https://devdeals.site/qoddi): Free for students. Qoddi offers $250 per year for every student when you are approved
@@ -2023,7 +2042,6 @@ Each deal page lives at https://devdeals.site/<deal-slug> and links only to the 
 - [Google Cloud Platform](https://devdeals.site/google-cloud-platform): Trial free trial. Access Cloud Services and G-Suite either on a trial of 14 days or register for one year through educational license or…
 - [Testmail.app](https://devdeals.site/testmail-app): Free for students. Get unlimited email addresses and mailboxes for automating email tests with our powerful APIs.
 - [PushBots](https://devdeals.site/pushbots): Free for students. The easiest way to engage your mobile & web app users via push notifications.
-- [Covalence](https://devdeals.site/covalence): Free for students. Join an exclusive developer community and learn Full Stack web-development with no long-term commitments.One free…
 - [Shodan](https://devdeals.site/shodan): Free for students. Free upgrade (normally 49$) to gain full access to everything shodan has to offer + 100 Export credits.
 - [Astra](https://devdeals.site/astra): Free for students. Security suite for your website - firewall, malware scanner & managed bug bounty platform.6 month access to website…
 - [Axure RP](https://devdeals.site/axure-rp): Free for students. Free educational license of Axure RP Pro
@@ -2210,10 +2228,28 @@ Each deal page lives at https://devdeals.site/<deal-slug> and links only to the 
 - [Adobe Photoshop](https://devdeals.site/adobe-photoshop): Free for students. Free 1 year of Photoshop (reg. ₹1,999/yr)
 - [ElevenLabs](https://devdeals.site/elevenlabs): Free for students. 3 months of Creator plan free ($66 value)
 - [Tavily Student Plan](https://devdeals.site/tavily-student-plan): Apply student program. 4 months of Tavily Project Plan free with 4,000 credits a month
+- [Dashlane Premium for students](https://devdeals.site/dashlane-premium-for-students): 1 yr Premium free. A free year of Dashlane Premium with a student email.
+- [Circleback student discount](https://devdeals.site/circleback-student-discount): -50% student email. AI meeting and lecture notes at half price.
+- [ISIC student card](https://devdeals.site/isic-student-card): Card student discounts worldwide. The international student ID with discounts in many countries.
 
-## Startup Credits (56)
+## Startup Credits (175)
 
 - [Google for Startups: AI](https://devdeals.site/google-cloud-google-for-startups-ai): $350K over 2 years. Up to $350,000 in Google Cloud credits for AI-first startups.
+- [Build.io Startup Program](https://devdeals.site/build-io-startup-program): $200,000 up to. $50,000 for most startups, $200,000 for AI and data teams.
+- [Alibaba Cloud AI Catalyst](https://devdeals.site/alibaba-cloud-ai-catalyst): $120,000 up to. Up to $120K in cloud credits and 2 billion Model Studio tokens.
+- [Deepgram Startup Program](https://devdeals.site/deepgram-startup-program): $100,000 up to, 12 months. Speech-to-text and voice agent credits: from $1,000 up to $100,000.
+- [Fly.io for Startups](https://devdeals.site/fly-io-for-startups): $100,000 up to. Up to $100,000 to run your app on Fly.io.
+- [LiveKit for Startups](https://devdeals.site/livekit-for-startups): $23,000 in credits. $23K in infrastructure and inference credits for voice and video AI.
+- [E2B for Startups](https://devdeals.site/e2b-for-startups): $20,000 in credits + Pro tier. $20,000 of sandboxes for AI agents, plus the Pro tier.
+- [OpenRouter for Startups](https://devdeals.site/openrouter-for-startups): $3,000 up to, 0% fees. Up to $3K for 700+ AI models with no platform fee for a year.
+- [Cartesia Startups Grant](https://devdeals.site/cartesia-startups-grant): 1 yr of voice AI credits. 12 months of voice AI: 8 million credits every month.
+- [Kiro for Startups](https://devdeals.site/kiro-for-startups): 1 yr Kiro Pro+, up to. Up to a year of Kiro Pro+ for up to 30 users.
+- [Mixpanel for Startups](https://devdeals.site/mixpanel-for-startups): 1 yr every feature free. A full year of Mixpanel with every feature and add-on.
+- [Amplitude for Startups](https://devdeals.site/amplitude-for-startups): 1 yr Growth plan free. A free year of Amplitude Growth, no card.
+- [HubSpot for Startups](https://devdeals.site/hubspot-for-startups): -90% year one. 90% off HubSpot in the first year.
+- [Intercom for Startups (Early Stage)](https://devdeals.site/intercom-for-startups-early-stage): -93% year one. 93% off Intercom and a year of its Fin AI agent.
+- [Zendesk for Startups](https://devdeals.site/zendesk-for-startups): 2 yrs free, up to. Up to two years of Zendesk free.
+- [Retool for Startups](https://devdeals.site/retool-for-startups): 1 yr free, up to $60K. A year of Retool free, worth up to $60,000.
 - [Akamai Cloud Credits for CNCF Projects](https://devdeals.site/akamai-cloud-credits-for-cncf-projects): $1,000,000 in credit. Akamai Cloud credits for official CNCF project maintainers, on request
 - [Antler Disrupt AI Credits and Perks](https://devdeals.site/antler-disrupt-ai-credits-and-perks): $650,000 in credit. Antler Disrupt is a free four-week in-person sprint for pre-seed AI founders
 - [Cloudflare for Startups](https://devdeals.site/cloudflare-for-startups): $250K credits, up to. Up to $250K of Cloudflare credits, tiered by stage.
@@ -2224,29 +2260,71 @@ Each deal page lives at https://devdeals.site/<deal-slug> and links only to the 
 - [Datadog for Startups](https://devdeals.site/datadog-for-startups): $100,000 in credit. Up to $100,000 in Datadog credits for a year for partner-referred startups
 - [Grafana for Startups](https://devdeals.site/grafana-for-startups): $100,000 in credit. Up to $100,000 in Grafana Cloud credits for 12 months for startups
 - [Render Startup Program](https://devdeals.site/render-startup-program): $100,000 in credit. Render for Startups offers startups tiered credits from $500 up to $100,000.
+- [Aiven for Startups](https://devdeals.site/aiven-for-startups): $100,000 up to, 12 months. Up to $100,000 in Aiven credits for managed Postgres, Kafka, MySQL and more.
+- [TiDB AI Startup Program](https://devdeals.site/tidb-ai-startup-program): $100,000 up to. Up to $100,000 in TiDB Cloud credits for AI startups.
+- [BytePlus AI Startups Accelerator](https://devdeals.site/byteplus-ai-startups-accelerator): $100,000 up to, cloud coupons. Up to $100K in cloud coupons plus LLM and voice credits.
+- [Vultr Digital Startup Program](https://devdeals.site/vultr-digital-startup-program): $100,000 up to. Up to $100K in cloud credits for funded startups.
+- [IONOS Cloud Startup Program](https://devdeals.site/ionos-cloud-startup-program): $100,000 up to, 24 months. European cloud credits: $5,000 to start, up to $100,000.
+- [Kong for Startups](https://devdeals.site/kong-for-startups): $100,000 up to, 12 months. Up to $100K in credits for Kong's API and AI gateway.
+- [Confidence by Spotify for Startups](https://devdeals.site/confidence-by-spotify-for-startups): $75,000 up to. Up to $75,000 for Spotify's experimentation platform.
 - [PostHog Startup Program](https://devdeals.site/posthog-startup-program): $50,000 in credit. $50,000 in PostHog credits for 12 months for early-stage startups
 - [Together AI Startup Accelerator](https://devdeals.site/together-ai-startup-accelerator): $50,000 in credit. Up to $50,000 in Together AI compute credits for startups
+- [Fivetran Startup Program](https://devdeals.site/fivetran-startup-program): $50,000 free usage, 12 months. $50,000 of free Fivetran usage for Y Combinator companies.
+- [Speechmatics Startup Program](https://devdeals.site/speechmatics-startup-program): $50,000 up to. Up to $50K in speech recognition credits.
+- [Nebius for Startups](https://devdeals.site/nebius-for-startups): $50,000 up to. GPU cloud credits for funded AI startups.
+- [Civo Startup Program](https://devdeals.site/civo-startup-program): $50,000 up to. Kubernetes cloud credits: $1,000 to $50,000 by stage.
+- [Statsig for Startups](https://devdeals.site/statsig-for-startups): $50,000 + 1B events, 12 months. $50K of feature flags, analytics and experiments.
 - [Vercel for Startups](https://devdeals.site/vercel-for-startups): $30,000 in credit. Eligible startups get up to $30,000 in credits plus Enterprise-tier access
+- [Resemble AI Builder's Grant](https://devdeals.site/resemble-ai-builder-s-grant): $30,000 up to, from $500. $500 to $30,000 for deepfake detection and watermarking APIs.
 - [Baseten AI Startup Program](https://devdeals.site/baseten-ai-startup-program): $25,000 in credit. AI startups get up to $25,000 for Dedicated Deployments or Training credits
+- [Denvr AI Ascend](https://devdeals.site/denvr-ai-ascend): $25,000 up to, from $1,000. $1,000 to $25,000 to start on Denvr GPU compute.
+- [Replit for Startups](https://devdeals.site/replit-for-startups): $25,000 up to. Up to $25K in Replit credits.
 - [Yandex Cloud Startup Credits](https://devdeals.site/yandex-cloud-startup-credits): $20,000 in credit. $5,000 to $20,000 in Yandex Cloud credits for startups
+- [Telnyx Startups Program](https://devdeals.site/telnyx-startups-program): $20,000 voice AI credits. $20K for speech, voices and LLM calls on Telnyx.
+- [Linkup for Startups](https://devdeals.site/linkup-for-startups): $20,000 up to, one time. Up to $20,000 of web search API calls.
+- [Nimble for Startups](https://devdeals.site/nimble-for-startups): $20,000 up to, in 3 stages. Live web data for AI products: $2,500 on approval, up to $20,000.
+- [CircleCI Startup Program](https://devdeals.site/circleci-startup-program): $20,000 up to. Up to $20,000 of free CI/CD compute.
 - [Neo4j Startup Program](https://devdeals.site/neo4j-startup-program): $16,000 in credit. Up to $16,000 in Neo4j Aura credits for startups at Series B or earlier
 - [Devin for Startups](https://devdeals.site/devin-for-startups): $15,000 in credit. $15,000 in credits on day one, part of $65,000 in credits and grants
+- [Exa for Startups](https://devdeals.site/exa-for-startups): $15,000 up to. Up to $15,000 in AI search credits.
 - [Notion for Startups](https://devdeals.site/notion-for-startups): $12,000 in credit. Notion Business plan with Notion AI free for up to 6 months for startups
+- [Svix for Startups](https://devdeals.site/svix-for-startups): $12,000 $1K a month, 1 year. $12,000 in webhook sending credits.
+- [Unkey for Startups](https://devdeals.site/unkey-for-startups): $12,000 $1K a month, 1 year. $1,000 in API key and rate limit credits every month.
 - [Algolia Startup Program](https://devdeals.site/algolia-startup-program): $10,000 in credit. $10,000 in Algolia credits for 12 months for new startup customers
 - [ClickHouse Cloud for Y Combinator](https://devdeals.site/clickhouse-cloud-for-y-combinator): $10,000 in credit. $10,000 in ClickHouse Cloud credits for 24 months for YC companies
 - [Daytona Startup Grid](https://devdeals.site/daytona-startup-grid): $10,000 in credit. $10,000 instantly, up to $100,000 in Daytona compute credits for startups
 - [GitHub for Startups](https://devdeals.site/github-for-startups): $10,000 in credit. $10,000 in GitHub platform credits for up to 12 months for startups
 - [Indent for Startups](https://devdeals.site/indent-for-startups): $10,000 in credit. Get $10,000 in free Indent credits to build, ship, and scale your AI workloads.
 - [LangSmith for Startups](https://devdeals.site/langsmith-for-startups): $10,000 in credit. $10,000 in LangSmith credits for a year for early-stage AI startups
+- [Prisma Startup Program](https://devdeals.site/prisma-startup-program): $10,000 up to, in credits. $10,000 in Prisma database credits plus direct help from the team.
+- [Zilliz for Startups](https://devdeals.site/zilliz-for-startups): $10,000 up to, 12 months. Up to $10,000 for managed Milvus vector search.
+- [Ultralytics for Startups](https://devdeals.site/ultralytics-for-startups): $10,000 up to. Up to $10,000 to train and ship YOLO models.
+- [Pulumi for Startups](https://devdeals.site/pulumi-for-startups): $10,000 up to, 12 months. Up to $10,000 for infrastructure as code.
 - [Sanity Startup Program](https://devdeals.site/sanity-startup-program): $9,000 in credit. One year of Sanity's Growth plan free for partner-backed startups
+- [turbopuffer for Startups](https://devdeals.site/turbopuffer-for-startups): $8,192 in credits. $8,192 in credits for fast vector and full-text search.
 - [Future AGI Startup Program](https://devdeals.site/future-agi-startup-program): $6,000 in credit. $6,000 in Future AGI credits plus 6 months of Pro for early-stage AI startups
+- [Temporal for Startups](https://devdeals.site/temporal-for-startups): $6,000 for 1 year. $6,000 of Temporal Cloud for reliable workflows.
 - [ElevenLabs Startup Grants](https://devdeals.site/elevenlabs-startup-grants): $5,500 in credit. 12 months of free ElevenLabs access with 33M characters for startups
 - [Sentry for Startups](https://devdeals.site/sentry-for-startups): $5,000 in credit. Up to $5,000 in Sentry credits for a year for accepted startups
 - [Wiro for Startups](https://devdeals.site/wiro-for-startups): $5,000 in credit. Up to $5,000 in Wiro AI API credits for startups
+- [SurrealDB Startup Programme](https://devdeals.site/surrealdb-startup-programme): $5,000 in credits. $5,000 in SurrealDB Cloud credits and a named engineer.
+- [Depot credits for PostHog startups](https://devdeals.site/depot-credits-for-posthog-startups): $5,000 in credits. $5,000 of fast Docker and CI builds.
+- [Alchemy Startup Program](https://devdeals.site/alchemy-startup-program): $5,000 AWS credits + more. Blockchain API credits plus $5,000 for AWS.
+- [ClickUp for Startups](https://devdeals.site/clickup-for-startups): $3,000 in credit. $3,000 in ClickUp and an Enterprise workspace.
+- [Estuary for Startups](https://devdeals.site/estuary-for-startups): $2,000 in credits. $2,000 in free real-time data pipelines.
+- [LlamaIndex for Startups](https://devdeals.site/llamaindex-for-startups): $2,000 LlamaParse, 1 year. $2K to turn documents into AI-ready data.
+- [Langfuse for Startups](https://devdeals.site/langfuse-for-startups): $2,000 for 12 months. $2,000 of LLM tracing and evals.
+- [Merge Startup Program](https://devdeals.site/merge-startup-program): $2,000 in credits. $2,000 to route LLM calls and give agents tools.
+- [Murf API Startup Program](https://devdeals.site/murf-api-startup-program): $1,500 for 3 months. $1,500 in text-to-speech API credits.
+- [incident.io for Startups](https://devdeals.site/incident-io-for-startups): $1,500 off the Team plan. $1,500 off incident response and on-call.
 - [fal Startup Program](https://devdeals.site/fal-startup-program): $1,000 in credit. $1,000-$5,000 in fal credits for scaling startups in Europe or Asia
 - [Morph Startup Credits](https://devdeals.site/morph-startup-credits): $1,000 in credit. Up to $1,000 in API credits for startups
 - [RunPod Startup Program](https://devdeals.site/runpod-startup-program): $1,000 in credit. $1,000 in free RunPod GPU credits for pre-Series A AI startups
 - [Runware Startup Program](https://devdeals.site/runware-startup-program): $1,000 in credit. Up to $1,000 free Runware credits for startups; bigger bonuses need a deposit
+- [You.com Startup Grant](https://devdeals.site/you-com-startup-grant): $1,000 up to, API credits. Up to $1,000 for web search and research APIs.
+- [Novita AI Startup Program](https://devdeals.site/novita-ai-startup-program): $10,000 up to, $1K upfront. $1,000 upfront and up to $10,000 for model APIs and sandboxes.
+- [Enclave for Startups](https://devdeals.site/enclave-for-startups): $1,000 in credits. $1,000 of AI security testing for your code.
+- [Mux for Startups](https://devdeals.site/mux-for-startups): $500 in credits. $500 to add video to your product.
 - [EmberCloud for Startups](https://devdeals.site/embercloud-for-startups): $100 in credit. $100 in free API credits for LLM inference on GLM-5 and GLM-4.7
 - [NVIDIA Inception](https://devdeals.site/nvidia-inception): FREE to join. Free program: partner cloud credits, training and hardware discounts.
 - [Claude for Startups](https://devdeals.site/anthropic-claude-for-startups): VC partner route. Direct cohort is full; Claude API credits still come via VC partners.
@@ -2269,8 +2347,70 @@ Each deal page lives at https://devdeals.site/<deal-slug> and links only to the 
 - [Shortcut for Startups](https://devdeals.site/shortcut-for-startups): Apply startup program. 12 months of Shortcut's Business Plan free for eligible startups
 - [Snowflake for Startups](https://devdeals.site/snowflake-for-startups): Apply startup program. Free Snowflake usage on your first contract for eligible startups
 - [Stripe for Startups](https://devdeals.site/stripe-for-startups): Apply startup program. Venture-backed startups get Stripe fee credits plus a 0.4% Invoicing cap
+- [MotherDuck for Startups](https://devdeals.site/motherduck-for-startups): -50% first annual contract. Half off your first year of MotherDuck, worth about $16,000.
+- [ScyllaDB for Startups](https://devdeals.site/scylladb-for-startups): 1 yr free license. A free ScyllaDB license for 12 months, renewable.
+- [Qdrant for Startups](https://devdeals.site/qdrant-for-startups): -20% Qdrant Cloud, 12 months. 20% off Qdrant Cloud and help from its engineers.
+- [Turso for Startups](https://devdeals.site/turso-for-startups): Apply database credits. Credits to run your SQLite databases on Turso.
+- [Confluent for Startups](https://devdeals.site/confluent-for-startups): 1 yr up to, with free credits. Managed Kafka and Flink with free credits for up to a year.
+- [Lightdash for Startups](https://devdeals.site/lightdash-for-startups): -50% Lightdash Cloud, 1 year. Half-price BI on top of dbt for a year.
+- [AssemblyAI Startup Program](https://devdeals.site/assemblyai-startup-program): 1 yr recurring free credits. 12 months of recurring credits for speech AI.
+- [Agora for Startups](https://devdeals.site/agora-for-startups): 3 mo free minutes. Three months of free voice and video minutes.
+- [Recall.ai for Startups](https://devdeals.site/recall-ai-for-startups): $0.25 per recording hour. Meeting recordings and transcripts at $0.25 an hour.
+- [Tavily for Startups](https://devdeals.site/tavily-for-startups): 100K API credits, 6 months. 100,000 web search credits for AI agents.
+- [Parallel for Startups](https://devdeals.site/parallel-for-startups): 500K searches, up to. Web search API credits for founders building AI products.
+- [Firecrawl for Startups](https://devdeals.site/firecrawl-for-startups): 2x credits for a year. Double credits on any annual Firecrawl plan.
+- [Vast.ai Startup Program](https://devdeals.site/vast-ai-startup-program): $500 back when you spend $500. Spend $500 on GPUs, get $500 back in credits.
+- [Roboflow for Startups](https://devdeals.site/roboflow-for-startups): 1 yr Core plan, $948 value. A free year of Roboflow Core for computer vision.
+- [Braintrust for Startups](https://devdeals.site/braintrust-for-startups): 6 mo Pro, up to 12. 6 to 12 months of Braintrust Pro for AI evals.
+- [Arize for Startups](https://devdeals.site/arize-for-startups): 6 mo AX Pro free. Six months of Arize AX Pro for AI-native startups.
+- [Supermemory for Startups](https://devdeals.site/supermemory-for-startups): 3 mo Scale plan free. Three free months of memory for AI apps.
+- [Greptile Startup Discount](https://devdeals.site/greptile-startup-discount): 500 free credits a month. 500 AI code review credits a month for six months.
+- [Zencoder for Startups](https://devdeals.site/zencoder-for-startups): -40% year one. AI coding agents at 40% off in the first year.
+- [Weights & Biases startup discount](https://devdeals.site/weights-and-biases-startup-discount): -50% Pro plan, 1 year. Half off W&B Pro for a year.
+- [Hex for Claude startups](https://devdeals.site/hex-for-claude-startups): 6 mo Enterprise free. Six months of Hex Enterprise for Claude for Startups members.
+- [Photoroom API Startup Plan](https://devdeals.site/photoroom-api-startup-plan): 60K free images. 60,000 free background removals through the API.
+- [STACKIT Startup Program](https://devdeals.site/stackit-startup-program): Apply EU cloud credits. Sovereign European cloud credits from the Schwarz Group.
+- [Aptible Startup Program](https://devdeals.site/aptible-startup-program): 6 mo discounted hosting. HIPAA and SOC 2 ready hosting at startup prices.
+- [GrowthBook for Startups](https://devdeals.site/growthbook-for-startups): 6 mo Enterprise free. Six months of Enterprise A/B testing and feature flags.
+- [SigNoz for Startups](https://devdeals.site/signoz-for-startups): $19 a month, was $49. Logs, metrics and traces from $19 a month.
+- [Honeycomb for Builders](https://devdeals.site/honeycomb-for-builders): 1 yr Pro free or 50% off. Honeycomb Pro free for a year in an accelerator, or half price.
+- [Axiom for Startups](https://devdeals.site/axiom-for-startups): -30% and no platform fee. No Axiom platform fee for a year, plus 30% off usage.
+- [PagerDuty for Startups](https://devdeals.site/pagerduty-for-startups): 6 mo free, 20 seats. Six months of on-call and incident response, no card.
+- [Checkly startup discount](https://devdeals.site/checkly-startup-discount): -30% all plans. 30% off monitoring for young startups.
+- [Descope for Startups](https://devdeals.site/descope-for-startups): 1 yr Pro tier free. A free year of login, SSO and MCP auth.
+- [Okta for Startups](https://devdeals.site/okta-for-startups): 1 yr free, 25 users. A year of single sign-on for up to 25 users.
+- [ZITADEL for Startups](https://devdeals.site/zitadel-for-startups): 1 yr of credits. Open source identity, with cloud credits for a year.
+- [SSOJet for Startups](https://devdeals.site/ssojet-for-startups): -50% 12 months. Enterprise SSO at half price for a year.
+- [Tailscale for Startups](https://devdeals.site/tailscale-for-startups): Apply startup program. Private networking for your team, by application.
+- [Twingate for Startups](https://devdeals.site/twingate-for-startups): 1 yr Enterprise free. A free year of Twingate Enterprise, worth up to $10,000.
+- [Vanta for Startups](https://devdeals.site/vanta-for-startups): $1,000 off. $1,000 off SOC 2 and ISO 27001 compliance.
+- [Aikido for Startups](https://devdeals.site/aikido-for-startups): -30% up to. Code and cloud security at up to 30% off.
+- [Postman for AI Startups](https://devdeals.site/postman-for-ai-startups): 3 mo free, whole team. Three free months of Postman and 25,000 AI credits.
+- [Apify startup discount](https://devdeals.site/apify-startup-discount): -30% Scale plan, 6 months. 30% off web scraping at scale.
+- [ImageKit Startup Program](https://devdeals.site/imagekit-startup-program): $0.10 per GB bandwidth. Startup rates for image and video delivery.
+- [Attio for Startups](https://devdeals.site/attio-for-startups): -80% annual Pro, year one. 80% off the Attio CRM in your first year.
+- [Typeform for Startups](https://devdeals.site/typeform-for-startups): -75% up to. Up to 75% off forms and surveys.
+- [Miro for Startups](https://devdeals.site/miro-for-startups): 3 mo free, 6 with a partner. Three to six free months of Miro Business with AI.
+- [Whimsical for Startups](https://devdeals.site/whimsical-for-startups): 3 mo free, up to 6. Three to six months of Whimsical Pro.
+- [Plane for Startups](https://devdeals.site/plane-for-startups): 6 mo Pro, 25 seats. Six months of Plane Pro for up to 25 people.
+- [GitBook for Startups](https://devdeals.site/gitbook-for-startups): 6 mo free. Six free months of product docs.
+- [Granola for Startups](https://devdeals.site/granola-for-startups): 1 yr Business free. A free year of AI meeting notes for your team.
+- [Framer for Startups](https://devdeals.site/framer-for-startups): 1 yr Pro free, $360. A free year of Framer Pro for your website.
+- [Dub for Startups](https://devdeals.site/dub-for-startups): -50% year one. Half-price link tracking and affiliate programs.
+- [Polar Startup Program](https://devdeals.site/polar-startup-program): 1 yr Scale plan free. Sell software with a free year of Polar Scale.
+- [Chargebee for Startups](https://devdeals.site/chargebee-for-startups): $0 until $1M billed. Free billing until you bill your first $1 million.
+- [ChartMogul Startup Program](https://devdeals.site/chartmogul-startup-program): $600 off over 12 months. $50 off every month of subscription analytics.
+- [Crisp for Startups](https://devdeals.site/crisp-for-startups): -30% while you qualify. 30% off live chat for young startups.
+- [Plain for Startups](https://devdeals.site/plain-for-startups): -50% $6K flat for a year. Half off B2B customer support tooling.
+- [Zoho for Startups](https://devdeals.site/zoho-for-startups): Apply wallet credits. Credits for Zoho's business apps, in two stages.
+- [Tuple for Startups](https://devdeals.site/tuple-for-startups): -90% year one. Remote pair programming at 90% off.
+- [Onshape Startup Program](https://devdeals.site/onshape-startup-program): 5 seats Professional, free. Five free seats of professional cloud CAD.
+- [n8n Startup Plan](https://devdeals.site/n8n-startup-plan): €333 a month, billed yearly. The n8n startup plan: 40K workflow runs a month.
+- [JetBrains Startup Program](https://devdeals.site/jetbrains-startup-program): -50% all tools. Half off JetBrains IDEs, team tools and AI.
+- [GitLab for Startups](https://devdeals.site/gitlab-for-startups): 1 yr Ultimate, 20 users. GitLab free or half price for funded startups.
+- [Stream Maker Account](https://devdeals.site/stream-maker-account): Free chat, video, feeds. Free chat, video and feeds APIs for small teams.
 
-## Codes & Perks (43)
+## Codes & Perks (60)
 
 - [MojoAuth 20% off](https://devdeals.site/mojoauth-20-off): -20% code BF2026. Passwordless login: 20% off with BF2026 until Dec 15.
 - [Claude for Open Source](https://devdeals.site/anthropic-claude-for-open-source): 6 months Claude Ultra free. Open-source maintainers and core contributors get 6 months of Claude Ultra free.
@@ -2278,8 +2418,13 @@ Each deal page lives at https://devdeals.site/<deal-slug> and links only to the 
 - [Laracasts 50% off holiday sale](https://devdeals.site/laracasts-50-off-holiday-sale): -50% all accounts. Holiday sale: every Laracasts account is half price.
 - [KodeKloud up to 55% off year-end sale](https://devdeals.site/kodekloud-up-to-55-off-year-end-sale): -55% annual plans, up to. DevOps, cloud and AI labs: up to 55% off annual plans.
 - [GitKraken Pro 50% off holiday sale](https://devdeals.site/gitkraken-pro-50-off-holiday-sale): -50% GitKraken Pro. Holiday sale: half off GitKraken Pro.
+- [Codex for Open Source](https://devdeals.site/openai-codex-codex-for-open-source): 6 mo ChatGPT Pro free. Six months of ChatGPT Pro with Codex for maintainers.
+- [Grok for Builders](https://devdeals.site/grok-for-builders): Ultra free for the program. Free Grok Ultra for developers and maintainers.
+- [ChatGPT for Academic Researchers](https://devdeals.site/chatgpt-for-academic-researchers): 3 seats Plus, up to 12 months. Three free ChatGPT Plus seats for a research team.
 - [Anthropic AI for Science Program](https://devdeals.site/anthropic-ai-for-science-program): $20,000 in credit. Up to $20,000 in Claude API credits for selected researchers, 6 months
 - [Lambda Research Grant (Up to $5,000)](https://devdeals.site/lambda-research-grant-up-to-5-000): $5,000 in credit. Up to $5,000 in Lambda GPU cloud credits for academic AI researchers
+- [Vercel Open Source Program](https://devdeals.site/vercel-open-source-program): $3,600 over 3 years. $3,600 of Vercel hosting for your open source project.
+- [OpenAI Researcher Access Program](https://devdeals.site/openai-researcher-access-program): $1,000 API credits, up to. Up to $1,000 in OpenAI API credits for research.
 - [Perplexity Pro via partners](https://devdeals.site/perplexity-pro-via-partners): 12 mo Pro, regional. A free year of Perplexity Pro through Xfinity (US) or Airtel (India).
 - [Novita referral credits](https://devdeals.site/novita-ai-novita-referral-credits): $10 each side. Refer a friend and you both get $10 in LLM API credits.
 - [Adobe Express for K-12 Education](https://devdeals.site/adobe-express-for-k-12-education): Apply nonprofit program. Free Adobe Express Premium with 250 AI credits a month for K-12 educators
@@ -2315,3 +2460,15 @@ Each deal page lives at https://devdeals.site/<deal-slug> and links only to the 
 - [Linger 20% off lifetime](https://devdeals.site/linger-20-off-lifetime): -20% one-time licenses. Design reference library for Mac: lifetime $63, was $79.
 - [BabaPic 50% off](https://devdeals.site/babapic-50-off): -50% code BABAPIC2026. Batch image compressor for Mac, half price.
 - [Right Suite credits up to 57% off](https://devdeals.site/right-suite-credits-up-to-57-off): -57% credit packs, up to. Test your price or landing page on simulated buyers.
+- [Neon Open Source Program](https://devdeals.site/neon-open-source-program): Apply sponsorship + credits. GitHub Sponsors money and Postgres credits for maintainers.
+- [Netlify Open Source Plan](https://devdeals.site/netlify-open-source-plan): 10K credits a month. Free hosting for open source project sites.
+- [Heroku Open Source Credit Program](https://devdeals.site/heroku-open-source-credit-program): $25+ a month, up to $500. Heroku credits for open source projects.
+- [Sentry for Open Source](https://devdeals.site/sentry-for-open-source): Free 5M errors. A sponsored Sentry plan for open source.
+- [GitLab for Open Source](https://devdeals.site/gitlab-for-open-source): Free Ultimate features. GitLab Ultimate for open source projects.
+- [CircleCI for Open Source](https://devdeals.site/circleci-for-open-source): 400K credits a month. Up to 400,000 free CI credits every month.
+- [Docker-Sponsored Open Source](https://devdeals.site/docker-sponsored-open-source): 1 yr Docker Team. No pull limits, a badge and Docker Team for maintainers.
+- [1Password for Open Source](https://devdeals.site/1password-for-open-source): Free Teams account. A free 1Password Teams account for your project.
+- [Algolia DocSearch](https://devdeals.site/algolia-docsearch): Free search for docs. Free search for documentation and technical blogs.
+- [Tinybird Open Source Program](https://devdeals.site/tinybird-open-source-program): -80% first 6 months. 80% off real-time analytics for open source.
+- [Tailscale for Open Source and nonprofits](https://devdeals.site/tailscale-for-open-source-and-nonprofits): Free or 50% off. Tailscale discounts for open source, charities and schools.
+- [Hugging Face Community GPU Grants](https://devdeals.site/hugging-face-community-gpu-grants): Apply free GPU for a Space. Free GPU upgrades for innovative Spaces.

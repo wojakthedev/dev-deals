@@ -49,7 +49,7 @@ for (const d of data.deals) {
   if (h && logos[h]) { d.logo = '/logos/' + logos[h]; usedLogos.add(logos[h]); }
 }
 // Clean, readable URL for every deal: devdeals.site/<slug> (stable: brand + name).
-const RESERVED = new Set(['index', '404', 'store', 'explore', 'brand', 'css', 'js', 'data', 'logos', 'api', 'favicon', 'robots', 'sitemap', 'uncensored-ai-models', 'christmas-deals', 'llms', 'llms-full', 'about', ...data.cats.map(c => c.slug)]);
+const RESERVED = new Set(['index', '404', 'store', 'explore', 'brand', 'css', 'js', 'data', 'logos', 'api', 'favicon', 'robots', 'sitemap', 'uncensored-ai-models', 'christmas-deals', 'open-source-programs', 'lifetime-deals', 'llms', 'llms-full', 'about', ...data.cats.map(c => c.slug)]);
 const slugify = s => s.toLowerCase().normalize('NFKD').replace(/[\u0300-\u036f]/g, '').replace(/&/g, ' and ').replace(/\+/g, ' plus ').replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '');
 const usedSlugs = new Set();
 for (const d of data.deals) {
