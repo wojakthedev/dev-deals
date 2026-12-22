@@ -1,6 +1,6 @@
 # DevDeals
 
-> DevDeals (https://devdeals.site) is a free, curated store of 2,221 developer deals: free AI API tiers and credit grants, open-weight models, free GPU and cloud credits, free hosting and databases, free servers, dev tools, student offers and startup programs. Every deal has its own page with the value, what you get, how to claim it and a link to the official provider. Last checked 2026-12-18.
+> DevDeals (https://devdeals.site) is a free, curated store of 2,250 developer deals: free AI API tiers and credit grants, open-weight models, free GPU and cloud credits, free hosting and databases, free servers, dev tools, student offers and startup programs. Every deal has its own page with the value, what you get, how to claim it and a link to the official provider. Last checked 2026-12-18.
 
 Each deal page lives at https://devdeals.site/<deal-slug> and links only to the provider's official site. Prices and limits change; confirm on the provider's page before relying on a figure.
 
@@ -10,6 +10,7 @@ Each deal page lives at https://devdeals.site/<deal-slug> and links only to the 
 - [Store](https://devdeals.site/store/): every deal, filterable and sortable
 - [Explore](https://devdeals.site/explore/): browse all deals by category
 - [Uncensored AI models](https://devdeals.site/uncensored-ai-models/): free uncensored and abliterated LLMs with how to run them
+- [Christmas deals for developers](https://devdeals.site/christmas-deals/): holiday 2026 sales with promo codes and end dates
 - [About DevDeals](https://devdeals.site/about/): who runs the site and how deals are checked
 - [Sitemap](https://devdeals.site/sitemap.xml): every URL on the site
 - [Full deal list for LLMs](https://devdeals.site/llms-full.txt): every deal as one markdown line
@@ -27,7 +28,7 @@ Each deal page lives at https://devdeals.site/<deal-slug> and links only to the 
 - [Productivity & Design](https://devdeals.site/productivity/): Free tools for teams, design, forms, docs and project tracking. (333 deals)
 - [Students](https://devdeals.site/students/): Free stuff for verified students and educators. (654 deals)
 - [Startup Credits](https://devdeals.site/startups/): Big credit programs for founders. (56 deals)
-- [Codes & Perks](https://devdeals.site/perks/): Promo codes, referrals and limited-time perks. (14 deals)
+- [Codes & Perks](https://devdeals.site/perks/): Promo codes, referrals and limited-time perks. (43 deals)
 
 ## AI APIs (77)
 
@@ -2269,15 +2270,18 @@ Each deal page lives at https://devdeals.site/<deal-slug> and links only to the 
 - [Snowflake for Startups](https://devdeals.site/snowflake-for-startups): Apply startup program. Free Snowflake usage on your first contract for eligible startups
 - [Stripe for Startups](https://devdeals.site/stripe-for-startups): Apply startup program. Venture-backed startups get Stripe fee credits plus a 0.4% Invoicing cap
 
-## Codes & Perks (14)
+## Codes & Perks (43)
 
 - [MojoAuth 20% off](https://devdeals.site/mojoauth-20-off): -20% code BF2026. Passwordless login: 20% off with BF2026 until Dec 15.
 - [Claude for Open Source](https://devdeals.site/anthropic-claude-for-open-source): 6 months Claude Ultra free. Open-source maintainers and core contributors get 6 months of Claude Ultra free.
+- [Claude holiday 2x usage](https://devdeals.site/claude-holiday-2x-usage): 2x usage on paid plans. Paid Claude plans go twice as far until January 3, Claude Code included.
+- [Laracasts 50% off holiday sale](https://devdeals.site/laracasts-50-off-holiday-sale): -50% all accounts. Holiday sale: every Laracasts account is half price.
+- [KodeKloud up to 55% off year-end sale](https://devdeals.site/kodekloud-up-to-55-off-year-end-sale): -55% annual plans, up to. DevOps, cloud and AI labs: up to 55% off annual plans.
+- [GitKraken Pro 50% off holiday sale](https://devdeals.site/gitkraken-pro-50-off-holiday-sale): -50% GitKraken Pro. Holiday sale: half off GitKraken Pro.
 - [Anthropic AI for Science Program](https://devdeals.site/anthropic-ai-for-science-program): $20,000 in credit. Up to $20,000 in Claude API credits for selected researchers, 6 months
 - [Lambda Research Grant (Up to $5,000)](https://devdeals.site/lambda-research-grant-up-to-5-000): $5,000 in credit. Up to $5,000 in Lambda GPU cloud credits for academic AI researchers
 - [Perplexity Pro via partners](https://devdeals.site/perplexity-pro-via-partners): 12 mo Pro, regional. A free year of Perplexity Pro through Xfinity (US) or Airtel (India).
 - [Novita referral credits](https://devdeals.site/novita-ai-novita-referral-credits): $10 each side. Refer a friend and you both get $10 in LLM API credits.
-- [Holiday Shipping Spree](https://devdeals.site/retool-holiday-shipping-spree): Prizes December. Ship internal tools all December and compete for prizes.
 - [Adobe Express for K-12 Education](https://devdeals.site/adobe-express-for-k-12-education): Apply nonprofit program. Free Adobe Express Premium with 250 AI credits a month for K-12 educators
 - [Canva Education](https://devdeals.site/canva-education): Apply nonprofit program. Free premium Canva with classroom-safe AI for verified K-12 teachers
 - [ChatGPT for Teachers](https://devdeals.site/openai-chatgpt-for-teachers): Apply nonprofit program. Free ChatGPT workspace for verified U.S. K-12 teachers until June 2028
@@ -2285,3 +2289,29 @@ Each deal page lives at https://devdeals.site/<deal-slug> and links only to the 
 - [HOSTKEY GPU Grant for Scientific Projects](https://devdeals.site/hostkey-gpu-grant-for-scientific-projects): Apply startup program. Free dedicated GPU servers for faculty-led research projects
 - [Microsoft 365 Grant for Nonprofits](https://devdeals.site/microsoft-365-grant-for-nonprofits): Apply nonprofit program. Free Microsoft 365 Business Basic with Copilot Chat for nonprofits
 - [Nebius Research Grants Program](https://devdeals.site/nebius-research-grants-program): Apply student program. Free Nebius GPU credits and inference tokens for academic researchers
+- [Coursera Plus annual 50% off](https://devdeals.site/coursera-plus-annual-50-off): $80 first year, was $160. A year of Coursera Plus for $80 instead of $160.
+- [MakerKit 35% off SaaS kits](https://devdeals.site/makerkit-35-off-saas-kits): -35% code EOY2026. Next.js SaaS starter kits: Pro drops from $349 to $226.85.
+- [Clouvider 10% off servers and VPS](https://devdeals.site/clouvider-10-off-servers-and-vps): -10% recurring, XMAS26. Dedicated servers and VPS: 10% off, renewals included.
+- [ServerHost Christmas VPS from $12.88/year](https://devdeals.site/serverhost-christmas-vps-from-12-88-year): $12.88 per year, 1 GB VPS. A 1 GB Linux KVM VPS for $12.88 a year.
+- [OwnWebServers 50% off first month VPS](https://devdeals.site/ownwebservers-50-off-first-month-vps): -50% first month, VPS50. Half off the first month of a Linux or Windows VPS.
+- [Hostiger up to 40% off year-end sale](https://devdeals.site/hostiger-up-to-40-off-year-end-sale): -40% up to, select plans. VPS, VDS and hosting: up to 40% off until December 31.
+- [APEX HostMate up to 50% off](https://devdeals.site/apex-hostmate-up-to-50-off): -50% first term, up to. Oracle APEX hosting: up to 50% off your first term.
+- [Turbify .com domain for $3.98](https://devdeals.site/turbify-com-domain-for-3-98): $3.98 first year of two. Holiday sale: a .com or .org at $3.98 for year one.
+- [GPU.ai 100% deposit match](https://devdeals.site/gpu-ai-100-deposit-match): $250 max bonus credit. Add $25 or more and get the same again in GPU credit.
+- [CometAPI Christmas sale](https://devdeals.site/cometapi-christmas-sale): -22% selected models, up to. Up to 22% off selected AI models, plus spending rebates.
+- [HiAPI Christmas top-up bonus](https://devdeals.site/hiapi-christmas-top-up-bonus): +10% bonus credit, up to. Top up $50 or more and get up to 10% extra credit.
+- [Manning 45% off a different book daily](https://devdeals.site/manning-45-off-a-different-book-daily): -45% one book a day. A new programming book at 45% off every day until New Year's Day.
+- [Broadcast $100 off self-hosted email](https://devdeals.site/broadcast-100-off-self-hosted-email): -$100 code DEC26OFF. Self-hosted newsletter software: $150 once instead of $250.
+- [HasThemes 40% off WordPress plugins](https://devdeals.site/hasthemes-40-off-wordpress-plugins): -40% code XMAS26. 40% off any single plugin, 60% off bundles.
+- [Linguise 20% off translation plans](https://devdeals.site/linguise-20-off-translation-plans): -20% code CHRISTMAS. Website translation: 20% off new plans.
+- [ThemeAtelier up to 70% off plugins](https://devdeals.site/themeatelier-up-to-70-off-plugins): -70% up to. Seven WordPress plugins, including Eventful Pro, at up to 70% off.
+- [ASO Atlas 30% off yearly](https://devdeals.site/aso-atlas-30-off-yearly): -30% first year. App Store keyword research: $70 for the first year.
+- [Image3D Christmas pack](https://devdeals.site/image3d-christmas-pack): $79 8,000 credits, was $199. 8,000 AI 3D-model credits that never expire, for $79.
+- [Fluent 25% off AI assistant for Mac](https://devdeals.site/fluent-25-off-ai-assistant-for-mac): -25% code SANTA. Use Claude, GPT or local models in any Mac app, 25% off.
+- [Halopen 30% off dictation](https://devdeals.site/halopen-30-off-dictation): -30% code HOLIDAY. Voice typing for Mac and Windows: lifetime for $139.30.
+- [Headroom for Mac 30% off](https://devdeals.site/headroom-for-mac-30-off): $13.30 once, was $19. Clear caches and dev leftovers from your Mac for $13.30.
+- [Mopup lifetime half price](https://devdeals.site/mopup-lifetime-half-price): $9.99 lifetime, was $19.99. Mac cleanup app: lifetime license for $9.99.
+- [Clearpane for $9](https://devdeals.site/clearpane-for-9): $9 once, was $19. Activity Monitor in plain English, $9 for 2 Macs.
+- [Linger 20% off lifetime](https://devdeals.site/linger-20-off-lifetime): -20% one-time licenses. Design reference library for Mac: lifetime $63, was $79.
+- [BabaPic 50% off](https://devdeals.site/babapic-50-off): -50% code BABAPIC2026. Batch image compressor for Mac, half price.
+- [Right Suite credits up to 57% off](https://devdeals.site/right-suite-credits-up-to-57-off): -57% credit packs, up to. Test your price or landing page on simulated buyers.

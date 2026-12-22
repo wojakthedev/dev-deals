@@ -252,6 +252,33 @@ ${footless}</body>
           seo: seoBlock(`All ${list.length} free uncensored AI models`, list, s), ld: pageLd('uncensored-ai-models', 'Uncensored AI models', list, s) }]);
     }
   }
+  // /christmas-deals/: holiday and year-end offers, soonest deadline first. Ended ones drop out on the next build.
+  {
+    const now = new Date().toISOString().slice(0, 10);
+    const day = iso => new Date(iso).toLocaleDateString('en-US', { month: 'short', day: 'numeric', timeZone: 'UTC' });
+    const list = data.deals.filter(d => (d.tags || []).includes('christmas') && !(d.expires && d.expires < now))
+      .sort((a, b) => (b.hot ? 1 : 0) - (a.hot ? 1 : 0) || (a.expires || '9999').localeCompare(b.expires || '9999'));
+    const perkCat = data.cats.find(c => c.id === 'perk');
+    if (list.length && perkCat) {
+      const pick = t => list.filter(d => d.tags.includes(t));
+      const names = arr => arr.map(d => d.name).join('; ');
+      const codes = list.filter(d => d.code);
+      const late = list.filter(d => d.expires && d.expires >= '2027-01-01');
+      const shown = list.map(d => ({ ...d, valueNote: [d.valueNote, d.expires ? `ends ${day(d.expires)}` : 'no end date given'].filter(Boolean).join(' · ') }));
+      const s = { intro: `${list.length} Christmas and year-end deals for developers in 2026: AI tools, VPS and hosting, courses, starter kits, WordPress plugins and Mac apps. Each offer, code and end date was read on the seller's own page, and every link goes to the seller.`,
+        faq: [
+          ['What are the best Christmas deals for developers in 2026?', `${names(list.filter(d => d.hot))}.`],
+          ['Which Christmas promo codes work for developer tools?', `${codes.map(d => `${d.brand}: ${d.code}`).join('; ')}. Each deal page explains what the code covers.`],
+          ['Are there Christmas VPS and hosting deals?', `Yes. ${names(pick('hosting'))}.`],
+          ['Are there Christmas deals on AI tools and APIs?', `Yes. ${names(list.filter(d => d.tags.some(t => ['llm', 'ai', 'gpu'].includes(t))))}.`],
+          ['Which deals run into January 2027?', `${late.map(d => `${d.name} (${day(d.expires)})`).join('; ')}.`],
+        ].filter(([, a]) => a.replace(/^Yes\. /, '').length > 3) };
+      catPages.push(['christmas-deals', `Christmas Deals for Developers 2026: ${list.length} Sales & Codes · DevDeals`,
+        `${list.length} Christmas 2026 deals for developers: AI tools, VPS hosting, courses, SaaS kits and Mac apps, with promo codes and end dates from each seller's own page.`,
+        perkCat, { tag: 'christmas', n: list.length, h1: 'Christmas deals for developers', blurb: 'Holiday and year-end sales on AI tools, hosting, courses and apps, with codes and end dates.',
+          seo: seoBlock(`All ${list.length} Christmas deals for developers`, shown, s), ld: pageLd('christmas-deals', 'Christmas deals for developers', list, s) }]);
+    }
+  }
   for (const [slug, t, dsc, c, x] of [...pages, ...catPages]) {
     await mkdir(path.join(pub, slug), { recursive: true });
     await writeFile(path.join(pub, slug, 'index.html'), xpPage(slug, t, dsc, slug, c, x));
@@ -298,7 +325,7 @@ ${footless}</body>
       program: `It's a program you sign up or apply for (${v}). ${p}`,
       discount: `${sent(v.charAt(0).toUpperCase() + v.slice(1))} ${p}`
     })[d.kind] || p;
-    const qs = [[q1, a1]];
+    const qs = [d.qa || [q1, a1]];
     if (d.kind === 'discount') {}
     else if (d.card === false) qs.push([`Do I need a credit card for ${d.name}?`, `No. You can start without adding a credit card.`]);
     else if (d.card === true) qs.push([`Do I need a credit card for ${d.name}?`, `Yes. ${d.brand} asks for a payment card to claim it.`]);
@@ -309,20 +336,25 @@ ${footless}</body>
     return qs;
   };
 
+  // Deals added after the last full check carry their own, later date.
+  const checked = d => (d.added && d.added > data.updated ? d.added : data.updated);
   const dealPage = d => {
+    const xmas = (d.tags || []).includes('christmas');
     const c = catOf(d.cat);
     const kind = (data.kinds && data.kinds[d.kind]) || '';
     const value = [d.value, d.valueNote].filter(Boolean).join(' ');
     const unc = (d.tags || []).includes('uncensored');
     const title = d.seoTitle ? `${d.seoTitle} · DevDeals`
+      : xmas ? `${d.name}${d.code ? `: code ${d.code}` : ''} (${d.tags.includes('new-year') ? 'New Year 2027' : 'Christmas 2026'})`
       : unc ? `${d.name}: Free Uncensored Model & How to Run It`
       : d.cat === 'open' ? `${d.name}: Free Open-Weight Model, License & How to Run It`
       : `${d.name}: ${value} · DevDeals`;
-    const desc = `${d.pitch} ${d.card === false ? 'No card needed. ' : ''}How to claim it, the catch, and the official link. Checked ${fmt(data.updated)}.`;
+    const desc = `${d.pitch} ${d.card === false ? 'No card needed. ' : ''}How to claim it, the catch, and the official link. Checked ${fmt(checked(d))}.`;
     const url = `${SITE}/${d.slug}`;
     const tags = [kind && `<span class="tag">${esc(kind)}</span>`,
       d.card === false ? '<span class="tag ok">No card needed</span>' : d.card === true ? '<span class="tag">Card required</span>' : '<span class="tag">Card: check the provider</span>',
       d.expires && `<span class="tag">Ends ${esc(fmt(d.expires))}</span>`,
+      xmas && '<a class="tag" href="/christmas-deals/">All Christmas deals</a>',
       d.isNew && '<span class="tag new">New this week</span>'].filter(Boolean).join('');
     const related = (byCat[d.cat] || []).filter(x => x.id !== d.id).slice(0, 8);
     const qa = quickQA(d);
@@ -338,7 +370,7 @@ ${footless}</body>
     let origin = ''; try { origin = new URL(d.url).origin; } catch {}
     const page = {
       '@type': 'WebPage', '@id': url + '#page', url, name: title, description: desc, inLanguage: 'en',
-      ...(d.added ? { datePublished: d.added } : {}), dateModified: data.updated,
+      ...(d.added ? { datePublished: d.added } : {}), dateModified: checked(d),
       isPartOf: { '@type': 'WebSite', '@id': SITE + '/#site', name: 'DevDeals', url: SITE + '/' },
       publisher: { '@type': 'Organization', '@id': SITE + '/#org', name: 'DevDeals', url: SITE + '/' },
       about: { '@type': 'Organization', name: d.brand, ...(origin ? { url: origin } : {}) },
@@ -410,7 +442,7 @@ ${header}
       ${d.code ? `<div class="sh-code"><span>Code</span><code>${esc(d.code)}</code><button type="button" class="btn btn-glass btn-sm" data-action="copy-code" data-code="${esc(d.code)}">Copy</button></div>` : ''}
       <section class="dp-qa" aria-label="Quick answers"><h2 class="dp-h">Quick answers</h2><div class="dp-faq">${qa.map(([q, a], i) => `<details${i === 0 ? ' open' : ''}><summary>${esc(q)}</summary><p>${esc(a)}</p></details>`).join('')}</div></section>
       ${runHtml(d)}
-      <p class="sh-src">${d.src ? `Source: <a href="${esc(safe(d.srcUrl || d.url))}" target="_blank" rel="noopener">${esc(d.src)}</a> · ` : ''}checked <time datetime="${esc(data.updated)}">${esc(fmt(data.updated))}</time></p>
+      <p class="sh-src">${d.src ? `Source: <a href="${esc(safe(d.srcUrl || d.url))}" target="_blank" rel="noopener">${esc(d.src)}</a> · ` : ''}checked <time datetime="${esc(checked(d))}">${esc(fmt(checked(d)))}</time></p>
       <div class="sh-actions">
         <button type="button" class="btn btn-dark" data-action="grab" data-id="${esc(d.id)}" aria-pressed="false" data-on="In your bag" data-off="Add to bag" aria-label="Grab ${esc(d.name)}">${PLUS}<span>Add to bag</span></button>
         <a class="btn btn-glass" href="${esc(safe(d.url))}" target="_blank" rel="noopener" data-action="claim-link" data-id="${esc(d.id)}">Claim on ${esc(hostOf(d.url))}${OUT}</a>
@@ -543,11 +575,13 @@ ${tail}</body>
 `);
 
   // sitemap.xml for every page on devdeals.site
-  const today = data.updated;
+  const latest = data.deals.reduce((m, d) => (d.added > m ? d.added : m), data.updated);
+  const mod = Object.fromEntries(data.deals.map(d => ['/' + d.slug, checked(d)]));
+  for (const u of ['/', '/explore/', '/store/', '/perks/', '/christmas-deals/']) mod[u] = latest;
   const urls = ['/', '/explore/', '/store/', '/about/', ...catPages.map(p => `/${p[0]}/`), ...data.deals.map(d => '/' + d.slug)];
   await writeFile(path.join(pub, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-${urls.map(u => `  <url><loc>${SITE}${u}</loc><lastmod>${today}</lastmod></url>`).join('\n')}
+${urls.map(u => `  <url><loc>${SITE}${u}</loc><lastmod>${mod[u] || data.updated}</lastmod></url>`).join('\n')}
 </urlset>
 `);
 
@@ -567,6 +601,7 @@ Each deal page lives at ${SITE}/<deal-slug> and links only to the provider's off
 - [Store](${SITE}/store/): every deal, filterable and sortable
 - [Explore](${SITE}/explore/): browse all deals by category
 - [Uncensored AI models](${SITE}/uncensored-ai-models/): free uncensored and abliterated LLMs with how to run them
+- [Christmas deals for developers](${SITE}/christmas-deals/): holiday 2026 sales with promo codes and end dates
 - [About DevDeals](${SITE}/about/): who runs the site and how deals are checked
 - [Sitemap](${SITE}/sitemap.xml): every URL on the site
 - [Full deal list for LLMs](${SITE}/llms-full.txt): every deal as one markdown line

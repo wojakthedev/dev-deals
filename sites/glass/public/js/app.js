@@ -266,7 +266,7 @@
   function currentList() {
     if (state.cat === 'saved') return DD.filter({ ...state, cat: 'all' }).filter(d => DD.saved.has(d.id));
     const list = DD.filter(state);
-    return XP0 && XP0.tag && state.cat === XP0.cat ? list.filter(d => (d.tags || []).includes(XP0.tag)) : list;
+    return XP0 && XP0.tag && state.cat === XP0.cat ? list.filter(d => (d.tags || []).includes(XP0.tag) && !(DD.daysLeft(d) < 0)) : list;
   }
   function xpCardHTML(d, i) {
     const dot = d.card === false ? 'ok' : d.card === true ? 'need' : '';

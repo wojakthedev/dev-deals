@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://devdeals.site/</loc><lastmod>2026-12-18</lastmod></url>
-  <url><loc>https://devdeals.site/explore/</loc><lastmod>2026-12-18</lastmod></url>
-  <url><loc>https://devdeals.site/store/</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://devdeals.site/</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://devdeals.site/explore/</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://devdeals.site/store/</loc><lastmod>2026-12-22</lastmod></url>
   <url><loc>https://devdeals.site/about/</loc><lastmod>2026-12-18</lastmod></url>
   <url><loc>https://devdeals.site/ai-apis/</loc><lastmod>2026-12-18</lastmod></url>
   <url><loc>https://devdeals.site/free-models/</loc><lastmod>2026-12-18</lastmod></url>
@@ -15,8 +15,9 @@
   <url><loc>https://devdeals.site/productivity/</loc><lastmod>2026-12-18</lastmod></url>
   <url><loc>https://devdeals.site/students/</loc><lastmod>2026-12-18</lastmod></url>
   <url><loc>https://devdeals.site/startups/</loc><lastmod>2026-12-18</lastmod></url>
-  <url><loc>https://devdeals.site/perks/</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://devdeals.site/perks/</loc><lastmod>2026-12-22</lastmod></url>
   <url><loc>https://devdeals.site/uncensored-ai-models/</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://devdeals.site/christmas-deals/</loc><lastmod>2026-12-22</lastmod></url>
   <url><loc>https://devdeals.site/hostinger-20-off</loc><lastmod>2026-12-18</lastmod></url>
   <url><loc>https://devdeals.site/google-ai-studio-gemini-api-free-tier</loc><lastmod>2026-12-18</lastmod></url>
   <url><loc>https://devdeals.site/groqcloud-free-plan</loc><lastmod>2026-12-18</lastmod></url>
@@ -119,7 +120,6 @@
   <url><loc>https://devdeals.site/anthropic-claude-for-startups</loc><lastmod>2026-12-18</lastmod></url>
   <url><loc>https://devdeals.site/mojoauth-20-off</loc><lastmod>2026-12-18</lastmod></url>
   <url><loc>https://devdeals.site/novita-ai-novita-referral-credits</loc><lastmod>2026-12-18</lastmod></url>
-  <url><loc>https://devdeals.site/retool-holiday-shipping-spree</loc><lastmod>2026-12-18</lastmod></url>
   <url><loc>https://devdeals.site/perplexity-pro-via-partners</loc><lastmod>2026-12-18</lastmod></url>
   <url><loc>https://devdeals.site/github-codespaces-pro</loc><lastmod>2026-12-18</lastmod></url>
   <url><loc>https://devdeals.site/namecheap-me-domain-plus-ssl</loc><lastmod>2026-12-18</lastmod></url>
@@ -2234,8 +2234,38 @@
   <url><loc>https://devdeals.site/zilliz-cloud-free-cluster</loc><lastmod>2026-12-18</lastmod></url>
   <url><loc>https://devdeals.site/anthropic-claude-for-open-source</loc><lastmod>2026-12-18</lastmod></url>
   <url><loc>https://devdeals.site/anthropic-claude-campus-builder-club</loc><lastmod>2026-12-18</lastmod></url>
-  <url><loc>https://devdeals.site/sambanova-cloud-free-tier</loc><lastmod>2026-12-18</lastmod></url>
-  <url><loc>https://devdeals.site/scaleway-generative-apis-1m-free-tokens</loc><lastmod>2026-12-18</lastmod></url>
-  <url><loc>https://devdeals.site/public-ai-2-starter-credit</loc><lastmod>2026-12-18</lastmod></url>
-  <url><loc>https://devdeals.site/gpt-6-astra-free-chat-miniapps-ai</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://devdeals.site/sambanova-cloud-free-tier</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://devdeals.site/scaleway-generative-apis-1m-free-tokens</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://devdeals.site/public-ai-2-starter-credit</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://devdeals.site/gpt-6-astra-free-chat-miniapps-ai</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://devdeals.site/claude-holiday-2x-usage</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://devdeals.site/laracasts-50-off-holiday-sale</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://devdeals.site/kodekloud-up-to-55-off-year-end-sale</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://devdeals.site/gitkraken-pro-50-off-holiday-sale</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://devdeals.site/coursera-plus-annual-50-off</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://devdeals.site/makerkit-35-off-saas-kits</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://devdeals.site/clouvider-10-off-servers-and-vps</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://devdeals.site/serverhost-christmas-vps-from-12-88-year</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://devdeals.site/ownwebservers-50-off-first-month-vps</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://devdeals.site/hostiger-up-to-40-off-year-end-sale</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://devdeals.site/apex-hostmate-up-to-50-off</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://devdeals.site/turbify-com-domain-for-3-98</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://devdeals.site/gpu-ai-100-deposit-match</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://devdeals.site/cometapi-christmas-sale</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://devdeals.site/hiapi-christmas-top-up-bonus</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://devdeals.site/manning-45-off-a-different-book-daily</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://devdeals.site/broadcast-100-off-self-hosted-email</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://devdeals.site/hasthemes-40-off-wordpress-plugins</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://devdeals.site/linguise-20-off-translation-plans</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://devdeals.site/themeatelier-up-to-70-off-plugins</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://devdeals.site/aso-atlas-30-off-yearly</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://devdeals.site/image3d-christmas-pack</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://devdeals.site/fluent-25-off-ai-assistant-for-mac</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://devdeals.site/halopen-30-off-dictation</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://devdeals.site/headroom-for-mac-30-off</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://devdeals.site/mopup-lifetime-half-price</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://devdeals.site/clearpane-for-9</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://devdeals.site/linger-20-off-lifetime</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://devdeals.site/babapic-50-off</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://devdeals.site/right-suite-credits-up-to-57-off</loc><lastmod>2026-12-22</lastmod></url>
 </urlset>

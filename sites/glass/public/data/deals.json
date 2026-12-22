@@ -1593,6 +1593,7 @@
         "size": "~35B · 32K context",
         "by": "APIsFreeLLM"
       },
+      "logo": "/logos/apisfreellm.com.png",
       "slug": "apisfreellm-free-ai-uncensored-no-key"
     },
     {
@@ -1869,6 +1870,7 @@
         "size": "MoE",
         "by": "Community"
       },
+      "logo": "/logos/ollama.com.png",
       "slug": "deepseek-v4-1-flash-1017-uncensored"
     },
     {
@@ -4695,45 +4697,6 @@
       "added": "2026-12-10",
       "logo": "/logos/novita.ai.png",
       "slug": "novita-ai-novita-referral-credits"
-    },
-    {
-      "id": "retool-holiday",
-      "name": "Holiday Shipping Spree",
-      "brand": "Retool",
-      "cat": "perk",
-      "kind": "program",
-      "value": "Prizes",
-      "valueNote": "December",
-      "usd": 0,
-      "pitch": "Ship internal tools all December and compete for prizes.",
-      "details": "Retool's Holiday Shipping Spree is a December build challenge: ship apps on Retool's free plan and compete for prizes. Not a discount, but free stuff.",
-      "perks": [
-        "Free plan works",
-        "Prizes",
-        "Runs all December"
-      ],
-      "steps": [
-        "Read the Retool blog post",
-        "Build on the free plan",
-        "Submit before the deadline"
-      ],
-      "url": "https://retool.com/blog/holiday-shipping-spree",
-      "code": null,
-      "card": false,
-      "expires": "2026-12-31",
-      "src": "retool.com",
-      "srcUrl": "https://retool.com/blog/holiday-shipping-spree",
-      "hot": false,
-      "isNew": true,
-      "tags": [
-        "challenge"
-      ],
-      "color": "#1A1A1A",
-      "color2": "#F5A623",
-      "icon": "retool",
-      "mono": "Rt",
-      "added": "2026-12-10",
-      "slug": "retool-holiday-shipping-spree"
     },
     {
       "id": "perplexity-partners",
@@ -87066,6 +87029,7 @@
       "color": "#EE7624",
       "color2": "#FFB46B",
       "mono": "Sn",
+      "logo": "/logos/cloud.sambanova.ai.png",
       "slug": "sambanova-cloud-free-tier"
     },
     {
@@ -87147,6 +87111,7 @@
       "color": "#1E6B52",
       "color2": "#7FD1AE",
       "mono": "PA",
+      "logo": "/logos/platform.publicai.co.png",
       "slug": "public-ai-2-starter-credit"
     },
     {
@@ -87188,7 +87153,1289 @@
       "icon": null,
       "mono": "G6",
       "added": "2026-12-20",
+      "logo": "/logos/miniapps.ai.png",
       "slug": "gpt-6-astra-free-chat-miniapps-ai"
+    },
+    {
+      "id": "claude-holiday-2026",
+      "name": "Claude holiday 2x usage",
+      "brand": "Claude",
+      "cat": "perk",
+      "kind": "program",
+      "value": "2x",
+      "valueNote": "usage on paid plans",
+      "usd": 0,
+      "pitch": "Paid Claude plans go twice as far until January 3, Claude Code included.",
+      "details": "From December 21, 2026 to January 3, 2027 (4pm PT), usage on Pro, Max, Ultra, Team and seat-based Enterprise plans counts half as much toward the five-hour and weekly limits. It applies by itself. Your account must have been created before December 21 at 10am PT. Plans that started before then also get one limit reset, to use by December 24. The Free plan and the API are not included.",
+      "perks": [
+        "Usage counts half",
+        "Works in Claude Code",
+        "One limit reset, use by Dec 24"
+      ],
+      "steps": [
+        "Sign in to a paid Claude plan",
+        "The 2x applies by itself",
+        "Find your reset in Settings > Usage before December 24"
+      ],
+      "url": "https://claude.ai/",
+      "code": null,
+      "card": true,
+      "expires": "2027-01-03",
+      "src": "claude.ai",
+      "srcUrl": "https://claude.ai/",
+      "hot": true,
+      "isNew": true,
+      "tags": [
+        "christmas",
+        "holiday",
+        "llm",
+        "coding"
+      ],
+      "color": "#CC785C",
+      "color2": "#F0E1CF",
+      "icon": "claude",
+      "mono": "Cl",
+      "added": "2026-12-22",
+      "qa": [
+        "Is Claude doubling usage for the holidays?",
+        "Yes. Paid Claude plans go twice as far until January 3, 2027, Claude Code included. The Free plan and the API are not included."
+      ],
+      "slug": "claude-holiday-2x-usage"
+    },
+    {
+      "id": "laracasts-holiday-2026",
+      "name": "Laracasts 50% off holiday sale",
+      "brand": "Laracasts",
+      "cat": "perk",
+      "kind": "discount",
+      "value": "-50%",
+      "valueNote": "all accounts",
+      "usd": 0,
+      "pitch": "Holiday sale: every Laracasts account is half price.",
+      "details": "Laracasts is running a holiday sale with 50% off all accounts. It teaches Laravel, PHP, JavaScript and AI-assisted coding on video. The site does not state an end date.",
+      "perks": [
+        "50% off all accounts",
+        "No code shown",
+        "Laravel, PHP and JS"
+      ],
+      "steps": [
+        "Open laracasts.com",
+        "Click the Holiday Sale banner",
+        "Pick an account type"
+      ],
+      "url": "https://laracasts.com/",
+      "code": null,
+      "card": true,
+      "expires": null,
+      "src": "laracasts.com",
+      "srcUrl": "https://laracasts.com/",
+      "hot": true,
+      "isNew": true,
+      "tags": [
+        "christmas",
+        "holiday",
+        "courses",
+        "laravel"
+      ],
+      "color": "#328AF1",
+      "color2": "#BBD9FB",
+      "icon": null,
+      "mono": "La",
+      "added": "2026-12-22",
+      "slug": "laracasts-50-off-holiday-sale"
+    },
+    {
+      "id": "kodekloud-year-end-2026",
+      "name": "KodeKloud up to 55% off year-end sale",
+      "brand": "KodeKloud",
+      "cat": "perk",
+      "kind": "discount",
+      "value": "-55%",
+      "valueNote": "annual plans, up to",
+      "usd": 0,
+      "pitch": "DevOps, cloud and AI labs: up to 55% off annual plans.",
+      "details": "KodeKloud's End of Year sale takes up to 55% off plans billed annually. The size of the discount depends on the plan, and the biggest cut is on the top individual tier.",
+      "perks": [
+        "Up to 55% off",
+        "Annual billing",
+        "Hands-on labs"
+      ],
+      "steps": [
+        "Open the KodeKloud pricing page",
+        "Choose Pay Annually",
+        "Pick a plan at the sale price"
+      ],
+      "url": "https://kodekloud.com/pricing",
+      "code": null,
+      "card": true,
+      "expires": null,
+      "src": "kodekloud.com",
+      "srcUrl": "https://kodekloud.com/pricing",
+      "hot": true,
+      "isNew": true,
+      "tags": [
+        "christmas",
+        "holiday",
+        "courses",
+        "devops"
+      ],
+      "color": "#1C6BFF",
+      "color2": "#B9D2FF",
+      "icon": null,
+      "mono": "Ko",
+      "added": "2026-12-22",
+      "slug": "kodekloud-up-to-55-off-year-end-sale"
+    },
+    {
+      "id": "gitkraken-holiday-2026",
+      "name": "GitKraken Pro 50% off holiday sale",
+      "brand": "GitKraken",
+      "cat": "perk",
+      "kind": "discount",
+      "value": "-50%",
+      "valueNote": "GitKraken Pro",
+      "usd": 0,
+      "pitch": "Holiday sale: half off GitKraken Pro.",
+      "details": "GitKraken's holiday sale gives 50% off GitKraken Pro, the Git client with GitLens. The pricing page calls it a limited-time offer and gives no end date.",
+      "perks": [
+        "50% off Pro",
+        "Git GUI and GitLens",
+        "Limited time"
+      ],
+      "steps": [
+        "Open the GitKraken pricing page",
+        "Click the Holiday Sale banner",
+        "Check out with Pro"
+      ],
+      "url": "https://www.gitkraken.com/pricing",
+      "code": null,
+      "card": true,
+      "expires": null,
+      "src": "gitkraken.com",
+      "srcUrl": "https://www.gitkraken.com/pricing",
+      "hot": true,
+      "isNew": true,
+      "tags": [
+        "christmas",
+        "holiday",
+        "git"
+      ],
+      "color": "#179287",
+      "color2": "#A7E3DD",
+      "icon": "gitkraken",
+      "mono": "Gi",
+      "added": "2026-12-22",
+      "slug": "gitkraken-pro-50-off-holiday-sale"
+    },
+    {
+      "id": "coursera-plus-new-year-2027",
+      "name": "Coursera Plus annual 50% off",
+      "brand": "Coursera",
+      "cat": "perk",
+      "kind": "discount",
+      "value": "$80",
+      "valueNote": "first year, was $160",
+      "usd": 0,
+      "pitch": "A year of Coursera Plus for $80 instead of $160.",
+      "details": "Coursera's New Year offer cuts the first year of Coursera Plus to $80 from $160. It renews at $160 a year unless you cancel. One per person, and not available to residents of India.",
+      "perks": [
+        "$80 for 12 months",
+        "10,000+ programs",
+        "Ends Feb 2, 2027"
+      ],
+      "steps": [
+        "Open the Coursera Plus page",
+        "Click Save now",
+        "Cancel before renewal if you only want one year"
+      ],
+      "url": "https://www.coursera.org/courseraplus",
+      "code": null,
+      "card": true,
+      "expires": "2027-02-02",
+      "src": "coursera.org",
+      "srcUrl": "https://www.coursera.org/courseraplus",
+      "hot": false,
+      "isNew": true,
+      "tags": [
+        "christmas",
+        "holiday",
+        "courses",
+        "new-year"
+      ],
+      "color": "#0056D2",
+      "color2": "#B3CEF5",
+      "icon": "coursera",
+      "mono": "Co",
+      "added": "2026-12-22",
+      "slug": "coursera-plus-annual-50-off"
+    },
+    {
+      "id": "makerkit-eoy2026",
+      "name": "MakerKit 35% off SaaS kits",
+      "brand": "MakerKit",
+      "cat": "perk",
+      "kind": "discount",
+      "value": "-35%",
+      "valueNote": "code EOY2026",
+      "usd": 0,
+      "pitch": "Next.js SaaS starter kits: Pro drops from $349 to $226.85.",
+      "details": "Code EOY2026 takes 35% off MakerKit's Supabase, Drizzle and Prisma kits until January 1, 2027. Pro is $226.85 instead of $349 and Teams is $421.85 instead of $649. One payment with lifetime updates. The Cloudflare kit is not discounted.",
+      "perks": [
+        "35% off",
+        "One-time payment",
+        "Lifetime updates"
+      ],
+      "steps": [
+        "Pick the Supabase, Drizzle or Prisma kit",
+        "Enter EOY2026 at checkout"
+      ],
+      "url": "https://makerkit.dev/pricing",
+      "code": "EOY2026",
+      "card": true,
+      "expires": "2027-01-01",
+      "src": "makerkit.dev",
+      "srcUrl": "https://makerkit.dev/pricing",
+      "hot": false,
+      "isNew": true,
+      "tags": [
+        "christmas",
+        "holiday",
+        "nextjs",
+        "saas",
+        "code"
+      ],
+      "color": "#111827",
+      "color2": "#CBD5E1",
+      "icon": null,
+      "mono": "Ma",
+      "added": "2026-12-22",
+      "logo": "/logos/makerkit.dev.png",
+      "slug": "makerkit-35-off-saas-kits"
+    },
+    {
+      "id": "clouvider-xmas26",
+      "name": "Clouvider 10% off servers and VPS",
+      "brand": "Clouvider",
+      "cat": "perk",
+      "kind": "discount",
+      "value": "-10%",
+      "valueNote": "recurring, XMAS26",
+      "usd": 0,
+      "pitch": "Dedicated servers and VPS: 10% off, renewals included.",
+      "details": "Code XMAS26 takes 10% off Clouvider's recurring services until December 27, 2026, and the discount also applies to renewals. Software licences and backup services are excluded.",
+      "perks": [
+        "10% off every renewal",
+        "Dedicated and VPS",
+        "11 locations"
+      ],
+      "steps": [
+        "Choose a server or VPS",
+        "Enter XMAS26 at checkout"
+      ],
+      "url": "https://www.clouvider.com/",
+      "code": "XMAS26",
+      "card": true,
+      "expires": "2026-12-27",
+      "src": "clouvider.com",
+      "srcUrl": "https://www.clouvider.com/blog/christmas-hosting-offer-xmas26/",
+      "hot": false,
+      "isNew": true,
+      "tags": [
+        "christmas",
+        "holiday",
+        "vps",
+        "hosting",
+        "code"
+      ],
+      "color": "#0B2A4A",
+      "color2": "#D9B65B",
+      "icon": null,
+      "mono": "Cl",
+      "added": "2026-12-22",
+      "slug": "clouvider-10-off-servers-and-vps"
+    },
+    {
+      "id": "serverhost-christmas-2026",
+      "name": "ServerHost Christmas VPS from $12.88/year",
+      "brand": "ServerHost",
+      "cat": "perk",
+      "kind": "discount",
+      "value": "$12.88",
+      "valueNote": "per year, 1 GB VPS",
+      "usd": 0,
+      "pitch": "A 1 GB Linux KVM VPS for $12.88 a year.",
+      "details": "ServerHost's Christmas VPS sale starts at $12.88 a year for 1 vCPU, 1 GB RAM and 15 GB NVMe with code BOX1GBLX. Larger plans have their own codes on the sale page, for example 4 GB for $29.99 a year with BOX4GBLX. Ryzen/i9 plans start at $24.88 a year. No end date is stated.",
+      "perks": [
+        "1 GB for $12.88/year",
+        "4 GB for $29.99/year",
+        "Unmetered on shared 1 Gbps"
+      ],
+      "steps": [
+        "Open the Christmas VPS sale page",
+        "Pick a size",
+        "The order link includes that plan's code"
+      ],
+      "url": "https://serverhost.com/blackfriday/2026/ad.html",
+      "code": "BOX1GBLX",
+      "card": true,
+      "expires": null,
+      "src": "serverhost.com",
+      "srcUrl": "https://serverhost.com/blackfriday/2026/ad.html",
+      "hot": false,
+      "isNew": true,
+      "tags": [
+        "christmas",
+        "holiday",
+        "vps",
+        "hosting",
+        "code"
+      ],
+      "color": "#B91C1C",
+      "color2": "#FECACA",
+      "icon": null,
+      "mono": "Se",
+      "added": "2026-12-22",
+      "logo": "/logos/serverhost.com.png",
+      "slug": "serverhost-christmas-vps-from-12-88-year"
+    },
+    {
+      "id": "ownwebservers-christmas-2026",
+      "name": "OwnWebServers 50% off first month VPS",
+      "brand": "OwnWebServers",
+      "cat": "perk",
+      "kind": "discount",
+      "value": "-50%",
+      "valueNote": "first month, VPS50",
+      "usd": 0,
+      "pitch": "Half off the first month of a Linux or Windows VPS.",
+      "details": "The Christmas sale takes 50% off your first month: VPS50 for Linux VPS and WIN50 for Windows VPS. The VPS-I plan is excluded, and later months are full price. Ends January 7.",
+      "perks": [
+        "50% off month one",
+        "WIN50 for Windows",
+        "Ends Jan 7"
+      ],
+      "steps": [
+        "Pick a VPS plan other than VPS-I",
+        "Enter VPS50 (Linux) or WIN50 (Windows)"
+      ],
+      "url": "https://ownwebservers.com/linux-vps",
+      "code": "VPS50",
+      "card": true,
+      "expires": "2027-01-07",
+      "src": "ownwebservers.com",
+      "srcUrl": "https://ownwebservers.com/linux-vps",
+      "hot": false,
+      "isNew": true,
+      "tags": [
+        "christmas",
+        "holiday",
+        "vps",
+        "hosting",
+        "code"
+      ],
+      "color": "#1D4ED8",
+      "color2": "#BFDBFE",
+      "icon": null,
+      "mono": "Ow",
+      "added": "2026-12-22",
+      "slug": "ownwebservers-50-off-first-month-vps"
+    },
+    {
+      "id": "hostiger-year-end-2026",
+      "name": "Hostiger up to 40% off year-end sale",
+      "brand": "Hostiger",
+      "cat": "perk",
+      "kind": "discount",
+      "value": "-40%",
+      "valueNote": "up to, select plans",
+      "usd": 0,
+      "pitch": "VPS, VDS and hosting: up to 40% off until December 31.",
+      "details": "Hostiger's Year-End Sale takes up to 40% off VPS, VDS and web hosting. The full 40% applies to select plans.",
+      "perks": [
+        "Up to 40% off",
+        "VPS, VDS, hosting",
+        "29 regions"
+      ],
+      "steps": [
+        "Open the Year-End deals on hostiger.com",
+        "Pick a plan at the sale price"
+      ],
+      "url": "https://hostiger.com/",
+      "code": null,
+      "card": true,
+      "expires": "2026-12-31",
+      "src": "hostiger.com",
+      "srcUrl": "https://hostiger.com/",
+      "hot": false,
+      "isNew": true,
+      "tags": [
+        "christmas",
+        "holiday",
+        "vps",
+        "hosting"
+      ],
+      "color": "#0F766E",
+      "color2": "#99F6E4",
+      "icon": null,
+      "mono": "Ho",
+      "added": "2026-12-22",
+      "logo": "/logos/hostiger.com.png",
+      "slug": "hostiger-up-to-40-off-year-end-sale"
+    },
+    {
+      "id": "apex-hostmate-year-end-2026",
+      "name": "APEX HostMate up to 50% off",
+      "brand": "APEX HostMate",
+      "cat": "perk",
+      "kind": "discount",
+      "value": "-50%",
+      "valueNote": "first term, up to",
+      "usd": 0,
+      "pitch": "Oracle APEX hosting: up to 50% off your first term.",
+      "details": "New Oracle APEX shared hosting orders get 15% off 6 months, 30% off 1 year or 50% off 2 years, compared with paying monthly. First term only; renewals are full price.",
+      "perks": [
+        "50% off 2 years",
+        "30% off 1 year",
+        "14-day money-back"
+      ],
+      "steps": [
+        "Open the year-end sale page",
+        "Choose a plan and billing term",
+        "The discount is already in the price"
+      ],
+      "url": "https://apexhostmate.com/deals/year-end-sale",
+      "code": null,
+      "card": true,
+      "expires": "2026-12-31",
+      "src": "apexhostmate.com",
+      "srcUrl": "https://apexhostmate.com/deals/year-end-sale",
+      "hot": false,
+      "isNew": true,
+      "tags": [
+        "christmas",
+        "holiday",
+        "oracle",
+        "hosting"
+      ],
+      "color": "#C2410C",
+      "color2": "#FED7AA",
+      "icon": null,
+      "mono": "AP",
+      "added": "2026-12-22",
+      "logo": "/logos/apexhostmate.com.png",
+      "slug": "apex-hostmate-up-to-50-off"
+    },
+    {
+      "id": "turbify-holiday-com",
+      "name": "Turbify .com domain for $3.98",
+      "brand": "Turbify",
+      "cat": "perk",
+      "kind": "discount",
+      "value": "$3.98",
+      "valueNote": "first year of two",
+      "usd": 0,
+      "pitch": "Holiday sale: a .com or .org at $3.98 for year one.",
+      "details": "Turbify's Holiday Sale prices the first year of a .com at $3.98, but only on a two-year registration. The second year is $19.99, so you pay $23.97 at checkout. Runs until January 4, 2027.",
+      "perks": [
+        "$3.98 first year",
+        "$23.97 total for 2 years",
+        ".org also on sale"
+      ],
+      "steps": [
+        "Search a .com on Turbify",
+        "Choose two years",
+        "Check the total is $23.97 plus tax"
+      ],
+      "url": "https://www.turbify.com/domains",
+      "code": null,
+      "card": true,
+      "expires": "2027-01-04",
+      "src": "resources.turbify.com",
+      "srcUrl": "https://resources.turbify.com/holiday-domain-hosting-deals/",
+      "hot": false,
+      "isNew": true,
+      "tags": [
+        "christmas",
+        "holiday",
+        "domains"
+      ],
+      "color": "#6D28D9",
+      "color2": "#DDD6FE",
+      "icon": null,
+      "mono": "Tu",
+      "added": "2026-12-22",
+      "logo": "/logos/turbify.com.png",
+      "slug": "turbify-com-domain-for-3-98"
+    },
+    {
+      "id": "gpu-ai-deposit-match",
+      "name": "GPU.ai 100% deposit match",
+      "brand": "GPU.ai",
+      "cat": "perk",
+      "kind": "credits",
+      "value": "$250",
+      "valueNote": "max bonus credit",
+      "usd": 0,
+      "pitch": "Add $25 or more and get the same again in GPU credit.",
+      "details": "New users who add $25 or more get it matched 100%, up to $250 in bonus credit. The bonus unlocks as you spend your own credit, $1 for every $1. Ends December 31, 2026, or sooner if the budget runs out.",
+      "perks": [
+        "100% match",
+        "Up to $250",
+        "New users"
+      ],
+      "steps": [
+        "Create a GPU.ai account",
+        "Add $25 or more",
+        "Bonus unlocks as you spend"
+      ],
+      "url": "https://gpu.ai/pricing",
+      "code": null,
+      "card": true,
+      "expires": "2026-12-31",
+      "src": "gpu.ai",
+      "srcUrl": "https://gpu.ai/pricing",
+      "hot": false,
+      "isNew": true,
+      "tags": [
+        "christmas",
+        "holiday",
+        "gpu",
+        "cloud",
+        "year-end"
+      ],
+      "color": "#111111",
+      "color2": "#A3E635",
+      "icon": null,
+      "mono": "GP",
+      "added": "2026-12-22",
+      "qa": [
+        "Is GPU.ai free?",
+        "No. You add at least $25 of your own money, and GPU.ai matches it 100%, up to $250 in bonus credit."
+      ],
+      "logo": "/logos/gpu.ai.png",
+      "slug": "gpu-ai-100-deposit-match"
+    },
+    {
+      "id": "cometapi-christmas-2026",
+      "name": "CometAPI Christmas sale",
+      "brand": "CometAPI",
+      "cat": "perk",
+      "kind": "discount",
+      "value": "-22%",
+      "valueNote": "selected models, up to",
+      "usd": 0,
+      "pitch": "Up to 22% off selected AI models, plus spending rebates.",
+      "details": "CometAPI, a third-party gateway to many AI models, charges 78% of the official price on selected models during its Christmas campaign. API spending also earns rebate credits. Runs December 18 to 31, 2026 (UTC).",
+      "perks": [
+        "Up to 22% off",
+        "Rebate credits",
+        "No new top-up needed for rebates"
+      ],
+      "steps": [
+        "Open the Christmas campaign page",
+        "Check which models are included",
+        "Call them with your CometAPI key"
+      ],
+      "url": "https://www.cometapi.com/campaigns/christmas/",
+      "code": null,
+      "card": true,
+      "expires": "2026-12-31",
+      "src": "cometapi.com",
+      "srcUrl": "https://www.cometapi.com/campaigns/christmas/",
+      "hot": false,
+      "isNew": true,
+      "tags": [
+        "christmas",
+        "holiday",
+        "llm",
+        "api",
+        "third-party"
+      ],
+      "color": "#1E3A8A",
+      "color2": "#C7D2FE",
+      "icon": null,
+      "mono": "Co",
+      "added": "2026-12-22",
+      "logo": "/logos/cometapi.com.png",
+      "slug": "cometapi-christmas-sale"
+    },
+    {
+      "id": "hiapi-christmas-2026",
+      "name": "HiAPI Christmas top-up bonus",
+      "brand": "HiAPI",
+      "cat": "perk",
+      "kind": "credits",
+      "value": "+10%",
+      "valueNote": "bonus credit, up to",
+      "usd": 0,
+      "pitch": "Top up $50 or more and get up to 10% extra credit.",
+      "details": "HiAPI is a third-party gateway to image, video, audio and text models. A single top-up earns 5% extra from $50, 8% from $100 and 10% from $300, capped at $50 per account. Applied automatically until December 28 (PT).",
+      "perks": [
+        "5% from $50",
+        "10% from $300",
+        "Max $50 per account"
+      ],
+      "steps": [
+        "Sign in to HiAPI",
+        "Top up $50 or more in one payment",
+        "The bonus lands with the top-up"
+      ],
+      "url": "https://hiapi.ai/en/promotions/christmas-2026",
+      "code": null,
+      "card": true,
+      "expires": "2026-12-28",
+      "src": "hiapi.ai",
+      "srcUrl": "https://hiapi.ai/en/promotions/christmas-2026",
+      "hot": false,
+      "isNew": true,
+      "tags": [
+        "christmas",
+        "holiday",
+        "llm",
+        "api",
+        "third-party"
+      ],
+      "color": "#7C3AED",
+      "color2": "#DDD6FE",
+      "icon": null,
+      "mono": "Hi",
+      "added": "2026-12-22",
+      "qa": [
+        "How much is the HiAPI Christmas bonus?",
+        "5% extra on a single top-up from $50, 8% from $100 and 10% from $300, up to $50 per account."
+      ],
+      "logo": "/logos/hiapi.ai.png",
+      "slug": "hiapi-christmas-top-up-bonus"
+    },
+    {
+      "id": "manning-deal-of-the-day",
+      "name": "Manning 45% off a different book daily",
+      "brand": "Manning",
+      "cat": "perk",
+      "kind": "discount",
+      "value": "-45%",
+      "valueNote": "one book a day",
+      "usd": 0,
+      "pitch": "A new programming book at 45% off every day until New Year's Day.",
+      "details": "Manning puts a different programming book at 45% off each day and is running a new deal every day until New Year's Day.",
+      "perks": [
+        "45% off daily pick",
+        "New book each day",
+        "Until New Year's Day"
+      ],
+      "steps": [
+        "Open manning.com",
+        "Click today's deal"
+      ],
+      "url": "https://www.manning.com/",
+      "code": null,
+      "card": true,
+      "expires": "2027-01-01",
+      "src": "manning.com",
+      "srcUrl": "https://www.manning.com/",
+      "hot": false,
+      "isNew": true,
+      "tags": [
+        "christmas",
+        "holiday",
+        "books"
+      ],
+      "color": "#8B1A1A",
+      "color2": "#F5D0C5",
+      "icon": null,
+      "mono": "Ma",
+      "added": "2026-12-22",
+      "logo": "/logos/manning.com.png",
+      "slug": "manning-45-off-a-different-book-daily"
+    },
+    {
+      "id": "broadcast-dec26off",
+      "name": "Broadcast $100 off self-hosted email",
+      "brand": "Broadcast",
+      "cat": "perk",
+      "kind": "discount",
+      "value": "-$100",
+      "valueNote": "code DEC26OFF",
+      "usd": 0,
+      "pitch": "Self-hosted newsletter software: $150 once instead of $250.",
+      "details": "Broadcast is email software you install on your own server. The End of Year sale takes $100 off the Regular License, so it costs $150 once for one server.",
+      "perks": [
+        "$150 instead of $250",
+        "Pay once",
+        "Unlimited subscribers"
+      ],
+      "steps": [
+        "Pick the Regular License",
+        "DEC26OFF is applied at checkout"
+      ],
+      "url": "https://sendbroadcast.net/",
+      "code": "DEC26OFF",
+      "card": true,
+      "expires": "2026-12-31",
+      "src": "sendbroadcast.net",
+      "srcUrl": "https://sendbroadcast.net/",
+      "hot": false,
+      "isNew": true,
+      "tags": [
+        "christmas",
+        "holiday",
+        "email",
+        "self-hosted",
+        "code"
+      ],
+      "color": "#0369A1",
+      "color2": "#BAE6FD",
+      "icon": null,
+      "mono": "Br",
+      "added": "2026-12-22",
+      "logo": "/logos/sendbroadcast.net.png",
+      "slug": "broadcast-100-off-self-hosted-email"
+    },
+    {
+      "id": "hasthemes-xmas26",
+      "name": "HasThemes 40% off WordPress plugins",
+      "brand": "HasThemes",
+      "cat": "perk",
+      "kind": "discount",
+      "value": "-40%",
+      "valueNote": "code XMAS26",
+      "usd": 0,
+      "pitch": "40% off any single plugin, 60% off bundles.",
+      "details": "Code XMAS26 takes 40% off any of HasThemes' 16 WordPress plugins until January 4. Ready-made plugin bundles are 60% off with no code.",
+      "perks": [
+        "40% off one plugin",
+        "60% off bundles",
+        "Ends Jan 4"
+      ],
+      "steps": [
+        "Choose a plugin",
+        "Enter XMAS26 at checkout",
+        "Bundles need no code"
+      ],
+      "url": "https://hasthemes.com/christmas-deals/",
+      "code": "XMAS26",
+      "card": true,
+      "expires": "2027-01-04",
+      "src": "hasthemes.com",
+      "srcUrl": "https://hasthemes.com/christmas-deals/",
+      "hot": false,
+      "isNew": true,
+      "tags": [
+        "christmas",
+        "holiday",
+        "wordpress",
+        "code"
+      ],
+      "color": "#BE185D",
+      "color2": "#FBCFE8",
+      "icon": null,
+      "mono": "Ha",
+      "added": "2026-12-22",
+      "logo": "/logos/hasthemes.com.png",
+      "slug": "hasthemes-40-off-wordpress-plugins"
+    },
+    {
+      "id": "linguise-christmas",
+      "name": "Linguise 20% off translation plans",
+      "brand": "Linguise",
+      "cat": "perk",
+      "kind": "discount",
+      "value": "-20%",
+      "valueNote": "code CHRISTMAS",
+      "usd": 0,
+      "pitch": "Website translation: 20% off new plans.",
+      "details": "Code CHRISTMAS gives 20% off when you activate a new Linguise translation plan between December 21, 2026 and January 2, 2027. It also works if you are still in the first-month trial.",
+      "perks": [
+        "20% off",
+        "All new plans",
+        "Works during the trial"
+      ],
+      "steps": [
+        "Pick a Linguise plan",
+        "Enter CHRISTMAS at checkout"
+      ],
+      "url": "https://www.linguise.com/",
+      "code": "CHRISTMAS",
+      "card": true,
+      "expires": "2027-01-02",
+      "src": "linguise.com",
+      "srcUrl": "https://www.linguise.com/blog/deal/christmas-new-year-sale-2026/",
+      "hot": false,
+      "isNew": true,
+      "tags": [
+        "christmas",
+        "holiday",
+        "translation",
+        "code"
+      ],
+      "color": "#15803D",
+      "color2": "#BBF7D0",
+      "icon": null,
+      "mono": "Li",
+      "added": "2026-12-22",
+      "logo": "/logos/linguise.com.png",
+      "slug": "linguise-20-off-translation-plans"
+    },
+    {
+      "id": "themeatelier-christmas-2026",
+      "name": "ThemeAtelier up to 70% off plugins",
+      "brand": "ThemeAtelier",
+      "cat": "perk",
+      "kind": "discount",
+      "value": "-70%",
+      "valueNote": "up to",
+      "usd": 0,
+      "pitch": "Seven WordPress plugins, including Eventful Pro, at up to 70% off.",
+      "details": "ThemeAtelier's Christmas and New Year sale takes up to 70% off all 7 of its WordPress plugins, including Eventful Pro. It runs December 16, 2026 to January 10, 2027 with no coupon.",
+      "perks": [
+        "Up to 70% off",
+        "All 7 plugins",
+        "No coupon"
+      ],
+      "steps": [
+        "Open the sale page",
+        "Pick a plugin or the bundle",
+        "The discount is applied at checkout"
+      ],
+      "url": "https://wpeventful.com/wordpress-christmas-and-new-year-deals/",
+      "code": null,
+      "card": true,
+      "expires": "2027-01-10",
+      "src": "wpeventful.com",
+      "srcUrl": "https://wpeventful.com/wordpress-christmas-and-new-year-deals/",
+      "hot": false,
+      "isNew": true,
+      "tags": [
+        "christmas",
+        "holiday",
+        "wordpress"
+      ],
+      "color": "#9333EA",
+      "color2": "#E9D5FF",
+      "icon": null,
+      "mono": "Th",
+      "added": "2026-12-22",
+      "logo": "/logos/wpeventful.com.png",
+      "slug": "themeatelier-up-to-70-off-plugins"
+    },
+    {
+      "id": "asoatlas-holiday-2026",
+      "name": "ASO Atlas 30% off yearly",
+      "brand": "ASO Atlas",
+      "cat": "perk",
+      "kind": "discount",
+      "value": "-30%",
+      "valueNote": "first year",
+      "usd": 0,
+      "pitch": "App Store keyword research: $70 for the first year.",
+      "details": "ASO Atlas does App Store keyword research and rank tracking. Its holiday offer makes the yearly plan $70 for the first year, then $100 a year. Applied at checkout until January 5.",
+      "perks": [
+        "$70 first year",
+        "Then $100 a year",
+        "Applied at checkout"
+      ],
+      "steps": [
+        "Choose the yearly plan",
+        "Check the holiday price at checkout"
+      ],
+      "url": "https://asoatlas.com/",
+      "code": null,
+      "card": true,
+      "expires": "2027-01-05",
+      "src": "asoatlas.com",
+      "srcUrl": "https://asoatlas.com/",
+      "hot": false,
+      "isNew": true,
+      "tags": [
+        "christmas",
+        "holiday",
+        "mobile",
+        "aso"
+      ],
+      "color": "#2563EB",
+      "color2": "#BFDBFE",
+      "icon": null,
+      "mono": "AS",
+      "added": "2026-12-22",
+      "logo": "/logos/asoatlas.com.png",
+      "slug": "aso-atlas-30-off-yearly"
+    },
+    {
+      "id": "image3d-christmas-pack",
+      "name": "Image3D Christmas pack",
+      "brand": "Image3D",
+      "cat": "perk",
+      "kind": "discount",
+      "value": "$79",
+      "valueNote": "8,000 credits, was $199",
+      "usd": 0,
+      "pitch": "8,000 AI 3D-model credits that never expire, for $79.",
+      "details": "Image3D turns images and text into 3D models. The Christmas Bulk Pack is 8,000 credits for $79 instead of $199, paid once. The credits never expire. No end date is stated.",
+      "perks": [
+        "8,000 credits",
+        "Never expire",
+        "STL and 3MF export"
+      ],
+      "steps": [
+        "Open the Christmas pack page",
+        "Pay once, no code needed"
+      ],
+      "url": "https://image3d.io/christmas-deal/",
+      "code": null,
+      "card": true,
+      "expires": null,
+      "src": "image3d.io",
+      "srcUrl": "https://image3d.io/christmas-deal/",
+      "hot": false,
+      "isNew": true,
+      "tags": [
+        "christmas",
+        "holiday",
+        "3d",
+        "ai"
+      ],
+      "color": "#DC2626",
+      "color2": "#FECACA",
+      "icon": null,
+      "mono": "Im",
+      "added": "2026-12-22",
+      "slug": "image3d-christmas-pack"
+    },
+    {
+      "id": "fluent-santa",
+      "name": "Fluent 25% off AI assistant for Mac",
+      "brand": "Fluent",
+      "cat": "perk",
+      "kind": "discount",
+      "value": "-25%",
+      "valueNote": "code SANTA",
+      "usd": 0,
+      "pitch": "Use Claude, GPT or local models in any Mac app, 25% off.",
+      "details": "Fluent brings AI models, including Ollama and LM Studio, into any Mac app. Code SANTA takes 25% off until January 1: the Standard license for 2 Macs is $51.75 instead of $69, paid once.",
+      "perks": [
+        "25% off",
+        "Pay once",
+        "Works with local models"
+      ],
+      "steps": [
+        "Pick a Fluent license",
+        "Enter SANTA at checkout"
+      ],
+      "url": "https://fluentmac.app/",
+      "code": "SANTA",
+      "card": true,
+      "expires": "2027-01-01",
+      "src": "fluentmac.app",
+      "srcUrl": "https://fluentmac.app/",
+      "hot": false,
+      "isNew": true,
+      "tags": [
+        "christmas",
+        "holiday",
+        "mac",
+        "ai",
+        "code"
+      ],
+      "color": "#0EA5E9",
+      "color2": "#BAE6FD",
+      "icon": null,
+      "mono": "Fl",
+      "added": "2026-12-22",
+      "logo": "/logos/fluentmac.app.png",
+      "slug": "fluent-25-off-ai-assistant-for-mac"
+    },
+    {
+      "id": "halopen-holiday",
+      "name": "Halopen 30% off dictation",
+      "brand": "Halopen",
+      "cat": "perk",
+      "kind": "discount",
+      "value": "-30%",
+      "valueNote": "code HOLIDAY",
+      "usd": 0,
+      "pitch": "Voice typing for Mac and Windows: lifetime for $139.30.",
+      "details": "Halopen types what you say in any app. Code HOLIDAY takes 30% off your first payment on any Pro plan until December 31. Lifetime is $139.30 instead of $199.",
+      "perks": [
+        "30% off first payment",
+        "Lifetime $139.30",
+        "14-day free trial"
+      ],
+      "steps": [
+        "Pick a Pro plan",
+        "Enter HOLIDAY at checkout"
+      ],
+      "url": "https://halopen.com/pricing/",
+      "code": "HOLIDAY",
+      "card": true,
+      "expires": "2026-12-31",
+      "src": "halopen.com",
+      "srcUrl": "https://halopen.com/pricing/",
+      "hot": false,
+      "isNew": true,
+      "tags": [
+        "christmas",
+        "holiday",
+        "dictation",
+        "code"
+      ],
+      "color": "#4F46E5",
+      "color2": "#C7D2FE",
+      "icon": null,
+      "mono": "Ha",
+      "added": "2026-12-22",
+      "logo": "/logos/halopen.com.png",
+      "slug": "halopen-30-off-dictation"
+    },
+    {
+      "id": "headroom-christmas-2026",
+      "name": "Headroom for Mac 30% off",
+      "brand": "Headroom",
+      "cat": "perk",
+      "kind": "discount",
+      "value": "$13.30",
+      "valueNote": "once, was $19",
+      "usd": 0,
+      "pitch": "Clear caches and dev leftovers from your Mac for $13.30.",
+      "details": "Headroom finds caches and other files that fill up a Mac. Scanning is free, and fixing costs $13.30 once instead of $19 until December 31, for up to 3 Macs.",
+      "perks": [
+        "30% off",
+        "Free scan",
+        "Up to 3 Macs"
+      ],
+      "steps": [
+        "Download it and scan for free",
+        "Buy at the Christmas price"
+      ],
+      "url": "https://headroomapp.shop/",
+      "code": null,
+      "card": true,
+      "expires": "2026-12-31",
+      "src": "headroomapp.shop",
+      "srcUrl": "https://headroomapp.shop/",
+      "hot": false,
+      "isNew": true,
+      "tags": [
+        "christmas",
+        "holiday",
+        "mac"
+      ],
+      "color": "#0891B2",
+      "color2": "#A5F3FC",
+      "icon": null,
+      "mono": "He",
+      "added": "2026-12-22",
+      "logo": "/logos/headroomapp.shop.png",
+      "slug": "headroom-for-mac-30-off"
+    },
+    {
+      "id": "mopup-holiday-2026",
+      "name": "Mopup lifetime half price",
+      "brand": "Mopup",
+      "cat": "perk",
+      "kind": "discount",
+      "value": "$9.99",
+      "valueNote": "lifetime, was $19.99",
+      "usd": 0,
+      "pitch": "Mac cleanup app: lifetime license for $9.99.",
+      "details": "Mopup finds caches, duplicates and forgotten files on a Mac. The lifetime license is $9.99 instead of $19.99 until December 31 and covers every Mac you own. Scanning is free.",
+      "perks": [
+        "50% off lifetime",
+        "Every Mac you own",
+        "30-day refund"
+      ],
+      "steps": [
+        "Scan for free",
+        "Buy the lifetime license by December 31"
+      ],
+      "url": "https://mopup.online/",
+      "code": null,
+      "card": true,
+      "expires": "2026-12-31",
+      "src": "mopup.online",
+      "srcUrl": "https://mopup.online/",
+      "hot": false,
+      "isNew": true,
+      "tags": [
+        "christmas",
+        "holiday",
+        "mac"
+      ],
+      "color": "#059669",
+      "color2": "#A7F3D0",
+      "icon": null,
+      "mono": "Mo",
+      "added": "2026-12-22",
+      "logo": "/logos/mopup.online.png",
+      "slug": "mopup-lifetime-half-price"
+    },
+    {
+      "id": "clearpane-christmas-2026",
+      "name": "Clearpane for $9",
+      "brand": "Clearpane",
+      "cat": "perk",
+      "kind": "discount",
+      "value": "$9",
+      "valueNote": "once, was $19",
+      "usd": 0,
+      "pitch": "Activity Monitor in plain English, $9 for 2 Macs.",
+      "details": "Clearpane explains what each macOS process does and whether it is safe to quit. The Christmas price is $9 once instead of $19, for 2 Macs, until January 1.",
+      "perks": [
+        "$9 instead of $19",
+        "2 Macs",
+        "14-day refund"
+      ],
+      "steps": [
+        "Open getclearpane.app",
+        "Buy at the Christmas price"
+      ],
+      "url": "https://getclearpane.app/",
+      "code": null,
+      "card": true,
+      "expires": "2027-01-01",
+      "src": "getclearpane.app",
+      "srcUrl": "https://getclearpane.app/",
+      "hot": false,
+      "isNew": true,
+      "tags": [
+        "christmas",
+        "holiday",
+        "mac"
+      ],
+      "color": "#475569",
+      "color2": "#CBD5E1",
+      "icon": null,
+      "mono": "Cl",
+      "added": "2026-12-22",
+      "logo": "/logos/getclearpane.app.png",
+      "slug": "clearpane-for-9"
+    },
+    {
+      "id": "linger-new-year-2027",
+      "name": "Linger 20% off lifetime",
+      "brand": "Linger",
+      "cat": "perk",
+      "kind": "discount",
+      "value": "-20%",
+      "valueNote": "one-time licenses",
+      "usd": 0,
+      "pitch": "Design reference library for Mac: lifetime $63, was $79.",
+      "details": "Linger collects design references and palettes locally on your Mac. The New Year offer makes Personal $31 instead of $39 and Lifetime $63 instead of $79 until January 15, 2027. Needs macOS 14+ on Apple Silicon.",
+      "perks": [
+        "Lifetime $63",
+        "Personal $31",
+        "Pay once"
+      ],
+      "steps": [
+        "Try it free for 7 days",
+        "Buy at the New Year price"
+      ],
+      "url": "https://withlinger.com/new-year/",
+      "code": null,
+      "card": true,
+      "expires": "2027-01-15",
+      "src": "withlinger.com",
+      "srcUrl": "https://withlinger.com/new-year/",
+      "hot": false,
+      "isNew": true,
+      "tags": [
+        "christmas",
+        "holiday",
+        "mac",
+        "design",
+        "new-year"
+      ],
+      "color": "#EA580C",
+      "color2": "#FED7AA",
+      "icon": null,
+      "mono": "Li",
+      "added": "2026-12-22",
+      "logo": "/logos/withlinger.com.png",
+      "slug": "linger-20-off-lifetime"
+    },
+    {
+      "id": "babapic-christmas-2026",
+      "name": "BabaPic 50% off",
+      "brand": "BabaPic",
+      "cat": "perk",
+      "kind": "discount",
+      "value": "-50%",
+      "valueNote": "code BABAPIC2026",
+      "usd": 0,
+      "pitch": "Batch image compressor for Mac, half price.",
+      "details": "BabaPic compresses, converts and resizes images in bulk on a Mac. Code BABAPIC2026 takes 50% off Pro in its Christmas sale. The site does not state an end date.",
+      "perks": [
+        "50% off Pro",
+        "Batch compress",
+        "Convert and resize"
+      ],
+      "steps": [
+        "Click Buy Now",
+        "Enter BABAPIC2026 at checkout"
+      ],
+      "url": "https://www.babapic.cc/",
+      "code": "BABAPIC2026",
+      "card": true,
+      "expires": null,
+      "src": "babapic.cc",
+      "srcUrl": "https://www.babapic.cc/",
+      "hot": false,
+      "isNew": true,
+      "tags": [
+        "christmas",
+        "holiday",
+        "mac",
+        "images",
+        "code"
+      ],
+      "color": "#F59E0B",
+      "color2": "#FDE68A",
+      "icon": null,
+      "mono": "Ba",
+      "added": "2026-12-22",
+      "logo": "/logos/babapic.cc.png",
+      "slug": "babapic-50-off"
+    },
+    {
+      "id": "right-suite-christmas-2026",
+      "name": "Right Suite credits up to 57% off",
+      "brand": "Right Suite",
+      "cat": "perk",
+      "kind": "discount",
+      "value": "-57%",
+      "valueNote": "credit packs, up to",
+      "usd": 0,
+      "pitch": "Test your price or landing page on simulated buyers.",
+      "details": "Right Suite tests prices, pages and audiences on simulated buyers. Until Christmas, 60 credits cost $30 instead of $69. A test uses 1 to 3 credits, and the first one is free with no sign-up.",
+      "perks": [
+        "60 credits for $30",
+        "First test free",
+        "No subscription"
+      ],
+      "steps": [
+        "Run the free first test",
+        "Buy a credit pack if it helps"
+      ],
+      "url": "https://www.rightsuite.co/",
+      "code": null,
+      "card": true,
+      "expires": "2026-12-25",
+      "src": "rightsuite.co",
+      "srcUrl": "https://www.rightsuite.co/",
+      "hot": false,
+      "isNew": true,
+      "tags": [
+        "christmas",
+        "holiday",
+        "founders",
+        "marketing"
+      ],
+      "color": "#16A34A",
+      "color2": "#BBF7D0",
+      "icon": null,
+      "mono": "Ri",
+      "added": "2026-12-22",
+      "logo": "/logos/rightsuite.co.png",
+      "slug": "right-suite-credits-up-to-57-off"
     }
   ]
 }
