@@ -7257,7 +7257,8 @@
       "isNew": true,
       "tags": [
         "students",
-        "ai assistants"
+        "ai assistants",
+        "worldwide"
       ],
       "color": "#8B7CFF",
       "color2": "#D1CBFF",
@@ -7334,7 +7335,8 @@
       "isNew": true,
       "tags": [
         "students",
-        "ui/ux tools"
+        "ui/ux tools",
+        "worldwide"
       ],
       "color": "#F28B66",
       "color2": "#FAD1C2",
@@ -7372,7 +7374,8 @@
       "isNew": true,
       "tags": [
         "students",
-        "cloud platforms"
+        "cloud platforms",
+        "worldwide"
       ],
       "color": "#F28B66",
       "color2": "#FAD1C2",
@@ -7411,7 +7414,8 @@
       "isNew": true,
       "tags": [
         "students",
-        "ai code editors"
+        "ai code editors",
+        "worldwide"
       ],
       "color": "#5DD4AC",
       "color2": "#BEEEDE",
@@ -7488,7 +7492,8 @@
       "isNew": true,
       "tags": [
         "students",
-        "study tools"
+        "study tools",
+        "worldwide"
       ],
       "color": "#E889FF",
       "color2": "#F6D0FF",
@@ -7527,7 +7532,8 @@
       "isNew": true,
       "tags": [
         "students",
-        "vpn"
+        "vpn",
+        "worldwide"
       ],
       "color": "#F28B66",
       "color2": "#FAD1C2",
@@ -7566,7 +7572,8 @@
       "isNew": true,
       "tags": [
         "students",
-        "online courses"
+        "online courses",
+        "worldwide"
       ],
       "color": "#EE7196",
       "color2": "#F8C6D5",
@@ -7645,7 +7652,8 @@
       "isNew": true,
       "tags": [
         "students",
-        "ai search"
+        "ai search",
+        "worldwide"
       ],
       "color": "#F28B66",
       "color2": "#FAD1C2",
@@ -7764,7 +7772,8 @@
       "isNew": true,
       "tags": [
         "students",
-        "ai assistants"
+        "ai assistants",
+        "worldwide"
       ],
       "color": "#F28B66",
       "color2": "#FAD1C2",
@@ -7841,7 +7850,8 @@
       "isNew": true,
       "tags": [
         "students",
-        "ai assistants"
+        "ai assistants",
+        "worldwide"
       ],
       "color": "#FFB454",
       "color2": "#FFE1BB",
@@ -7879,7 +7889,8 @@
       "isNew": true,
       "tags": [
         "students",
-        "note-taking"
+        "note-taking",
+        "worldwide"
       ],
       "color": "#6FD4E8",
       "color2": "#C5EEF6",
@@ -7957,7 +7968,8 @@
       "isNew": true,
       "tags": [
         "students",
-        "note-taking"
+        "note-taking",
+        "worldwide"
       ],
       "color": "#6FD4E8",
       "color2": "#C5EEF6",
@@ -7995,7 +8007,8 @@
       "isNew": true,
       "tags": [
         "students",
-        "ai assistants"
+        "ai assistants",
+        "worldwide"
       ],
       "color": "#5DD4AC",
       "color2": "#BEEEDE",
@@ -8034,7 +8047,8 @@
       "isNew": true,
       "tags": [
         "students",
-        "ai code editors"
+        "ai code editors",
+        "worldwide"
       ],
       "color": "#F28B66",
       "color2": "#FAD1C2",
@@ -8073,7 +8087,8 @@
       "isNew": true,
       "tags": [
         "students",
-        "ai api access"
+        "ai api access",
+        "worldwide"
       ],
       "color": "#5DD4AC",
       "color2": "#BEEEDE",
@@ -8112,7 +8127,8 @@
       "isNew": true,
       "tags": [
         "students",
-        "ai api access"
+        "ai api access",
+        "worldwide"
       ],
       "color": "#5DD4AC",
       "color2": "#BEEEDE",
@@ -8151,7 +8167,8 @@
       "isNew": true,
       "tags": [
         "students",
-        "video editing"
+        "video editing",
+        "worldwide"
       ],
       "color": "#E889FF",
       "color2": "#F6D0FF",
@@ -8189,7 +8206,8 @@
       "isNew": true,
       "tags": [
         "students",
-        "ai app builders"
+        "ai app builders",
+        "worldwide"
       ],
       "color": "#F28B66",
       "color2": "#FAD1C2",
@@ -8228,7 +8246,8 @@
       "isNew": true,
       "tags": [
         "students",
-        "compute platform"
+        "compute platform",
+        "worldwide"
       ],
       "color": "#8B7CFF",
       "color2": "#D1CBFF",
@@ -8266,7 +8285,8 @@
       "isNew": true,
       "tags": [
         "students",
-        "ui/ux tools"
+        "ui/ux tools",
+        "worldwide"
       ],
       "color": "#6FD4E8",
       "color2": "#C5EEF6",
@@ -8304,7 +8324,8 @@
       "isNew": true,
       "tags": [
         "students",
-        "ai voice"
+        "ai voice",
+        "worldwide"
       ],
       "color": "#52B9FF",
       "color2": "#BAE3FF",
@@ -8343,7 +8364,8 @@
       "isNew": true,
       "tags": [
         "students",
-        "ai api access"
+        "ai api access",
+        "worldwide"
       ],
       "color": "#8B7CFF",
       "color2": "#D1CBFF",
@@ -8422,7 +8444,8 @@
       "isNew": true,
       "tags": [
         "students",
-        "ai api access"
+        "ai api access",
+        "worldwide"
       ],
       "color": "#52B9FF",
       "color2": "#BAE3FF",
@@ -8461,7 +8484,8 @@
       "isNew": true,
       "tags": [
         "students",
-        "cloud platforms"
+        "cloud platforms",
+        "worldwide"
       ],
       "color": "#EE7196",
       "color2": "#F8C6D5",
@@ -8498,7 +8522,8 @@
       "isNew": true,
       "tags": [
         "students",
-        "web hosting"
+        "web hosting",
+        "worldwide"
       ],
       "color": "#52B9FF",
       "color2": "#BAE3FF",
@@ -8536,7 +8561,8 @@
       "isNew": true,
       "tags": [
         "students",
-        "study tools"
+        "study tools",
+        "worldwide"
       ],
       "color": "#E889FF",
       "color2": "#F6D0FF",
@@ -8574,7 +8600,8 @@
       "isNew": true,
       "tags": [
         "students",
-        "research databases"
+        "research databases",
+        "worldwide"
       ],
       "color": "#6FD4E8",
       "color2": "#C5EEF6",
@@ -8612,7 +8639,8 @@
       "isNew": true,
       "tags": [
         "students",
-        "document tools"
+        "document tools",
+        "worldwide"
       ],
       "color": "#F28B66",
       "color2": "#FAD1C2",
@@ -8650,7 +8678,8 @@
       "isNew": true,
       "tags": [
         "students",
-        "ai api access"
+        "ai api access",
+        "worldwide"
       ],
       "color": "#5DD4AC",
       "color2": "#BEEEDE",
@@ -8687,7 +8716,8 @@
       "isNew": true,
       "tags": [
         "students",
-        "career tools"
+        "career tools",
+        "worldwide"
       ],
       "color": "#FFB454",
       "color2": "#FFE1BB",
@@ -8724,7 +8754,8 @@
       "isNew": true,
       "tags": [
         "students",
-        "cybersecurity"
+        "cybersecurity",
+        "worldwide"
       ],
       "color": "#E889FF",
       "color2": "#F6D0FF",
@@ -8763,7 +8794,8 @@
       "isNew": true,
       "tags": [
         "students",
-        "ai assistants"
+        "ai assistants",
+        "worldwide"
       ],
       "color": "#8B7CFF",
       "color2": "#D1CBFF",
@@ -8801,7 +8833,8 @@
       "isNew": true,
       "tags": [
         "students",
-        "research databases"
+        "research databases",
+        "worldwide"
       ],
       "color": "#8B7CFF",
       "color2": "#D1CBFF",
@@ -8839,7 +8872,8 @@
       "isNew": true,
       "tags": [
         "students",
-        "literature & discovery"
+        "literature & discovery",
+        "worldwide"
       ],
       "color": "#5DD4AC",
       "color2": "#BEEEDE",
@@ -8877,7 +8911,8 @@
       "isNew": true,
       "tags": [
         "students",
-        "research databases"
+        "research databases",
+        "worldwide"
       ],
       "color": "#EE7196",
       "color2": "#F8C6D5",
@@ -8954,7 +8989,8 @@
       "isNew": true,
       "tags": [
         "students",
-        "cloud storage"
+        "cloud storage",
+        "worldwide"
       ],
       "color": "#EE7196",
       "color2": "#F8C6D5",
@@ -8992,7 +9028,8 @@
       "isNew": true,
       "tags": [
         "students",
-        "databases"
+        "databases",
+        "worldwide"
       ],
       "color": "#F28B66",
       "color2": "#FAD1C2",
@@ -9068,7 +9105,8 @@
       "isNew": true,
       "tags": [
         "students",
-        "presentations"
+        "presentations",
+        "worldwide"
       ],
       "color": "#E889FF",
       "color2": "#F6D0FF",
@@ -9107,7 +9145,8 @@
       "isNew": true,
       "tags": [
         "students",
-        "machine learning"
+        "machine learning",
+        "worldwide"
       ],
       "color": "#F28B66",
       "color2": "#FAD1C2",
@@ -9144,7 +9183,8 @@
       "isNew": true,
       "tags": [
         "students",
-        "databases"
+        "databases",
+        "worldwide"
       ],
       "color": "#F28B66",
       "color2": "#FAD1C2",
@@ -9182,7 +9222,8 @@
       "isNew": true,
       "tags": [
         "students",
-        "git clients"
+        "git clients",
+        "worldwide"
       ],
       "color": "#FFB454",
       "color2": "#FFE1BB",
@@ -9220,7 +9261,8 @@
       "isNew": true,
       "tags": [
         "students",
-        "website builders"
+        "website builders",
+        "worldwide"
       ],
       "color": "#5DD4AC",
       "color2": "#BEEEDE",
@@ -9258,7 +9300,8 @@
       "isNew": true,
       "tags": [
         "students",
-        "note-taking"
+        "note-taking",
+        "worldwide"
       ],
       "color": "#E889FF",
       "color2": "#F6D0FF",
@@ -9297,7 +9340,8 @@
       "isNew": true,
       "tags": [
         "students",
-        "vpn"
+        "vpn",
+        "worldwide"
       ],
       "color": "#52B9FF",
       "color2": "#BAE3FF",
@@ -9335,7 +9379,8 @@
       "isNew": true,
       "tags": [
         "students",
-        "3d & animation"
+        "3d & animation",
+        "worldwide"
       ],
       "color": "#5DD4AC",
       "color2": "#BEEEDE",
@@ -9374,7 +9419,8 @@
       "isNew": true,
       "tags": [
         "students",
-        "document tools"
+        "document tools",
+        "worldwide"
       ],
       "color": "#F28B66",
       "color2": "#FAD1C2",
@@ -9411,7 +9457,8 @@
       "isNew": true,
       "tags": [
         "students",
-        "online courses"
+        "online courses",
+        "worldwide"
       ],
       "color": "#5DD4AC",
       "color2": "#BEEEDE",
@@ -9450,7 +9497,8 @@
       "isNew": true,
       "tags": [
         "students",
-        "interview prep"
+        "interview prep",
+        "worldwide"
       ],
       "color": "#F28B66",
       "color2": "#FAD1C2",
@@ -9489,7 +9537,8 @@
       "isNew": true,
       "tags": [
         "students",
-        "coding education"
+        "coding education",
+        "worldwide"
       ],
       "color": "#8B7CFF",
       "color2": "#D1CBFF",
@@ -9528,7 +9577,8 @@
       "isNew": true,
       "tags": [
         "students",
-        "coding education"
+        "coding education",
+        "worldwide"
       ],
       "color": "#F28B66",
       "color2": "#FAD1C2",
@@ -9567,7 +9617,8 @@
       "isNew": true,
       "tags": [
         "students",
-        "online courses"
+        "online courses",
+        "worldwide"
       ],
       "color": "#5DD4AC",
       "color2": "#BEEEDE",
@@ -9605,7 +9656,8 @@
       "isNew": true,
       "tags": [
         "students",
-        "ai transcription"
+        "ai transcription",
+        "worldwide"
       ],
       "color": "#FFB454",
       "color2": "#FFE1BB",
@@ -9683,7 +9735,8 @@
       "isNew": true,
       "tags": [
         "students",
-        "ai api access"
+        "ai api access",
+        "worldwide"
       ],
       "color": "#FFB454",
       "color2": "#FFE1BB",
@@ -9721,7 +9774,8 @@
       "isNew": true,
       "tags": [
         "students",
-        "machine learning"
+        "machine learning",
+        "worldwide"
       ],
       "color": "#8B7CFF",
       "color2": "#D1CBFF",
@@ -9759,7 +9813,8 @@
       "isNew": true,
       "tags": [
         "students",
-        "coding education"
+        "coding education",
+        "worldwide"
       ],
       "color": "#FFB454",
       "color2": "#FFE1BB",
@@ -9798,7 +9853,8 @@
       "isNew": true,
       "tags": [
         "students",
-        "machine learning"
+        "machine learning",
+        "worldwide"
       ],
       "color": "#E889FF",
       "color2": "#F6D0FF",
@@ -9836,7 +9892,8 @@
       "isNew": true,
       "tags": [
         "students",
-        "api tools"
+        "api tools",
+        "worldwide"
       ],
       "color": "#EE7196",
       "color2": "#F8C6D5",
@@ -9873,7 +9930,8 @@
       "isNew": true,
       "tags": [
         "students",
-        "3d & animation"
+        "3d & animation",
+        "worldwide"
       ],
       "color": "#EE7196",
       "color2": "#F8C6D5",
@@ -9912,7 +9970,8 @@
       "isNew": true,
       "tags": [
         "students",
-        "personal crm"
+        "personal crm",
+        "worldwide"
       ],
       "color": "#EE7196",
       "color2": "#F8C6D5",
@@ -9950,7 +10009,8 @@
       "isNew": true,
       "tags": [
         "students",
-        "note-taking"
+        "note-taking",
+        "worldwide"
       ],
       "color": "#E889FF",
       "color2": "#F6D0FF",
@@ -9987,7 +10047,8 @@
       "isNew": true,
       "tags": [
         "students",
-        "ui/ux tools"
+        "ui/ux tools",
+        "worldwide"
       ],
       "color": "#FFB454",
       "color2": "#FFE1BB",
@@ -10026,7 +10087,8 @@
       "isNew": true,
       "tags": [
         "students",
-        "password manager"
+        "password manager",
+        "worldwide"
       ],
       "color": "#E889FF",
       "color2": "#F6D0FF",
@@ -10063,7 +10125,8 @@
       "isNew": true,
       "tags": [
         "students",
-        "testing & qa"
+        "testing & qa",
+        "worldwide"
       ],
       "color": "#F28B66",
       "color2": "#FAD1C2",
@@ -10139,7 +10202,8 @@
       "isNew": true,
       "tags": [
         "students",
-        "language learning"
+        "language learning",
+        "worldwide"
       ],
       "color": "#8B7CFF",
       "color2": "#D1CBFF",
@@ -10177,7 +10241,8 @@
       "isNew": true,
       "tags": [
         "students",
-        "scientific software"
+        "scientific software",
+        "worldwide"
       ],
       "color": "#6FD4E8",
       "color2": "#C5EEF6",
@@ -10215,7 +10280,8 @@
       "isNew": true,
       "tags": [
         "students",
-        "3d & animation"
+        "3d & animation",
+        "worldwide"
       ],
       "color": "#5DD4AC",
       "color2": "#BEEEDE",
@@ -10254,7 +10320,8 @@
       "isNew": true,
       "tags": [
         "students",
-        "generative ai"
+        "generative ai",
+        "worldwide"
       ],
       "color": "#8B7CFF",
       "color2": "#D1CBFF",
@@ -10293,7 +10360,8 @@
       "isNew": true,
       "tags": [
         "students",
-        "ai search"
+        "ai search",
+        "worldwide"
       ],
       "color": "#8B7CFF",
       "color2": "#D1CBFF",
@@ -10332,7 +10400,8 @@
       "isNew": true,
       "tags": [
         "students",
-        "ai api access"
+        "ai api access",
+        "worldwide"
       ],
       "color": "#8B7CFF",
       "color2": "#D1CBFF",
@@ -10369,7 +10438,8 @@
       "isNew": true,
       "tags": [
         "students",
-        "ai writing"
+        "ai writing",
+        "worldwide"
       ],
       "color": "#52B9FF",
       "color2": "#BAE3FF",
@@ -10406,7 +10476,8 @@
       "isNew": true,
       "tags": [
         "students",
-        "ai app builders"
+        "ai app builders",
+        "worldwide"
       ],
       "color": "#6FD4E8",
       "color2": "#C5EEF6",
@@ -10445,7 +10516,8 @@
       "isNew": true,
       "tags": [
         "students",
-        "screen recording"
+        "screen recording",
+        "worldwide"
       ],
       "color": "#6FD4E8",
       "color2": "#C5EEF6",
@@ -10484,7 +10556,8 @@
       "isNew": true,
       "tags": [
         "students",
-        "pcb & electronics design"
+        "pcb & electronics design",
+        "worldwide"
       ],
       "color": "#EE7196",
       "color2": "#F8C6D5",
@@ -10521,7 +10594,8 @@
       "isNew": true,
       "tags": [
         "students",
-        "3d & animation"
+        "3d & animation",
+        "worldwide"
       ],
       "color": "#E889FF",
       "color2": "#F6D0FF",
@@ -10559,7 +10633,8 @@
       "isNew": true,
       "tags": [
         "students",
-        "architecture"
+        "architecture",
+        "worldwide"
       ],
       "color": "#5DD4AC",
       "color2": "#BEEEDE",
@@ -10596,7 +10671,8 @@
       "isNew": true,
       "tags": [
         "students",
-        "ai api access"
+        "ai api access",
+        "worldwide"
       ],
       "color": "#E889FF",
       "color2": "#F6D0FF",
@@ -10634,7 +10710,8 @@
       "isNew": true,
       "tags": [
         "students",
-        "ai assistants"
+        "ai assistants",
+        "worldwide"
       ],
       "color": "#E889FF",
       "color2": "#F6D0FF",
@@ -10671,7 +10748,8 @@
       "isNew": true,
       "tags": [
         "students",
-        "ai transcription"
+        "ai transcription",
+        "worldwide"
       ],
       "color": "#8B7CFF",
       "color2": "#D1CBFF",
@@ -10710,7 +10788,8 @@
       "isNew": true,
       "tags": [
         "students",
-        "ai api access"
+        "ai api access",
+        "worldwide"
       ],
       "color": "#6FD4E8",
       "color2": "#C5EEF6",
@@ -10749,7 +10828,8 @@
       "isNew": true,
       "tags": [
         "students",
-        "ai api access"
+        "ai api access",
+        "worldwide"
       ],
       "color": "#E889FF",
       "color2": "#F6D0FF",
@@ -10787,7 +10867,8 @@
       "isNew": true,
       "tags": [
         "students",
-        "ai video editors"
+        "ai video editors",
+        "worldwide"
       ],
       "color": "#EE7196",
       "color2": "#F8C6D5",
@@ -10826,7 +10907,8 @@
       "isNew": true,
       "tags": [
         "students",
-        "ai writing"
+        "ai writing",
+        "worldwide"
       ],
       "color": "#FFB454",
       "color2": "#FFE1BB",
@@ -10865,7 +10947,8 @@
       "isNew": true,
       "tags": [
         "students",
-        "ai infrastructure"
+        "ai infrastructure",
+        "worldwide"
       ],
       "color": "#5DD4AC",
       "color2": "#BEEEDE",
@@ -10903,7 +10986,8 @@
       "isNew": true,
       "tags": [
         "students",
-        "ai writing"
+        "ai writing",
+        "worldwide"
       ],
       "color": "#52B9FF",
       "color2": "#BAE3FF",
@@ -10980,7 +11064,8 @@
       "isNew": true,
       "tags": [
         "students",
-        "literature & discovery"
+        "literature & discovery",
+        "worldwide"
       ],
       "color": "#F28B66",
       "color2": "#FAD1C2",
@@ -11017,7 +11102,8 @@
       "isNew": true,
       "tags": [
         "students",
-        "literature & discovery"
+        "literature & discovery",
+        "worldwide"
       ],
       "color": "#8B7CFF",
       "color2": "#D1CBFF",
@@ -11054,7 +11140,8 @@
       "isNew": true,
       "tags": [
         "students",
-        "literature & discovery"
+        "literature & discovery",
+        "worldwide"
       ],
       "color": "#6FD4E8",
       "color2": "#C5EEF6",
@@ -11131,7 +11218,8 @@
       "isNew": true,
       "tags": [
         "students",
-        "generative ai"
+        "generative ai",
+        "worldwide"
       ],
       "color": "#E889FF",
       "color2": "#F6D0FF",
@@ -11169,7 +11257,8 @@
       "isNew": true,
       "tags": [
         "students",
-        "ai transcription"
+        "ai transcription",
+        "worldwide"
       ],
       "color": "#E889FF",
       "color2": "#F6D0FF",
@@ -11207,7 +11296,8 @@
       "isNew": true,
       "tags": [
         "students",
-        "graphic design tools"
+        "graphic design tools",
+        "worldwide"
       ],
       "color": "#5DD4AC",
       "color2": "#BEEEDE",
@@ -11245,7 +11335,8 @@
       "isNew": true,
       "tags": [
         "students",
-        "language learning"
+        "language learning",
+        "worldwide"
       ],
       "color": "#8B7CFF",
       "color2": "#D1CBFF",
@@ -11284,7 +11375,8 @@
       "isNew": true,
       "tags": [
         "students",
-        "ai voice"
+        "ai voice",
+        "worldwide"
       ],
       "color": "#E889FF",
       "color2": "#F6D0FF",
@@ -11321,7 +11413,8 @@
       "isNew": true,
       "tags": [
         "students",
-        "survey & forms"
+        "survey & forms",
+        "worldwide"
       ],
       "color": "#8B7CFF",
       "color2": "#D1CBFF",
@@ -11360,7 +11453,8 @@
       "isNew": true,
       "tags": [
         "students",
-        "3d & animation"
+        "3d & animation",
+        "worldwide"
       ],
       "color": "#5DD4AC",
       "color2": "#BEEEDE",
@@ -11399,7 +11493,8 @@
       "isNew": true,
       "tags": [
         "students",
-        "note-taking"
+        "note-taking",
+        "worldwide"
       ],
       "color": "#EE7196",
       "color2": "#F8C6D5",
@@ -11436,7 +11531,8 @@
       "isNew": true,
       "tags": [
         "students",
-        "ai writing"
+        "ai writing",
+        "worldwide"
       ],
       "color": "#52B9FF",
       "color2": "#BAE3FF",
@@ -11475,7 +11571,8 @@
       "isNew": true,
       "tags": [
         "students",
-        "generative ai"
+        "generative ai",
+        "worldwide"
       ],
       "color": "#E889FF",
       "color2": "#F6D0FF",
@@ -11513,7 +11610,8 @@
       "isNew": true,
       "tags": [
         "students",
-        "ai api access"
+        "ai api access",
+        "worldwide"
       ],
       "color": "#F28B66",
       "color2": "#FAD1C2",
@@ -11552,7 +11650,8 @@
       "isNew": true,
       "tags": [
         "students",
-        "ai api access"
+        "ai api access",
+        "worldwide"
       ],
       "color": "#EE7196",
       "color2": "#F8C6D5",
@@ -11591,7 +11690,8 @@
       "isNew": true,
       "tags": [
         "students",
-        "ai code editors"
+        "ai code editors",
+        "worldwide"
       ],
       "color": "#52B9FF",
       "color2": "#BAE3FF",
@@ -11628,7 +11728,8 @@
       "isNew": true,
       "tags": [
         "students",
-        "generative ai"
+        "generative ai",
+        "worldwide"
       ],
       "color": "#FFB454",
       "color2": "#FFE1BB",
@@ -11666,7 +11767,8 @@
       "isNew": true,
       "tags": [
         "students",
-        "ai api access"
+        "ai api access",
+        "worldwide"
       ],
       "color": "#EE7196",
       "color2": "#F8C6D5",
@@ -11704,7 +11806,8 @@
       "isNew": true,
       "tags": [
         "students",
-        "career tools"
+        "career tools",
+        "worldwide"
       ],
       "color": "#52B9FF",
       "color2": "#BAE3FF",
@@ -11743,7 +11846,8 @@
       "isNew": true,
       "tags": [
         "students",
-        "note-taking"
+        "note-taking",
+        "worldwide"
       ],
       "color": "#5DD4AC",
       "color2": "#BEEEDE",
@@ -11782,7 +11886,8 @@
       "isNew": true,
       "tags": [
         "students",
-        "virtualization"
+        "virtualization",
+        "worldwide"
       ],
       "color": "#F28B66",
       "color2": "#FAD1C2",
@@ -11821,7 +11926,8 @@
       "isNew": true,
       "tags": [
         "students",
-        "document tools"
+        "document tools",
+        "worldwide"
       ],
       "color": "#F28B66",
       "color2": "#FAD1C2",
@@ -11858,7 +11964,8 @@
       "isNew": true,
       "tags": [
         "students",
-        "survey & forms"
+        "survey & forms",
+        "worldwide"
       ],
       "color": "#FFB454",
       "color2": "#FFE1BB",
@@ -11895,7 +12002,8 @@
       "isNew": true,
       "tags": [
         "students",
-        "ai transcription"
+        "ai transcription",
+        "worldwide"
       ],
       "color": "#F28B66",
       "color2": "#FAD1C2",
@@ -11932,7 +12040,8 @@
       "isNew": true,
       "tags": [
         "students",
-        "ai transcription"
+        "ai transcription",
+        "worldwide"
       ],
       "color": "#52B9FF",
       "color2": "#BAE3FF",
@@ -11970,7 +12079,8 @@
       "isNew": true,
       "tags": [
         "students",
-        "ai api access"
+        "ai api access",
+        "worldwide"
       ],
       "color": "#52B9FF",
       "color2": "#BAE3FF",
@@ -12009,7 +12119,8 @@
       "isNew": true,
       "tags": [
         "students",
-        "scientific software"
+        "scientific software",
+        "worldwide"
       ],
       "color": "#8B7CFF",
       "color2": "#D1CBFF",
@@ -12046,7 +12157,8 @@
       "isNew": true,
       "tags": [
         "students",
-        "document tools"
+        "document tools",
+        "worldwide"
       ],
       "color": "#8B7CFF",
       "color2": "#D1CBFF",
@@ -12121,7 +12233,8 @@
       "isNew": true,
       "tags": [
         "students",
-        "ui/ux tools"
+        "ui/ux tools",
+        "worldwide"
       ],
       "color": "#FFB454",
       "color2": "#FFE1BB",
@@ -12158,7 +12271,8 @@
       "isNew": true,
       "tags": [
         "students",
-        "ai transcription"
+        "ai transcription",
+        "worldwide"
       ],
       "color": "#5DD4AC",
       "color2": "#BEEEDE",
@@ -12196,7 +12310,8 @@
       "isNew": true,
       "tags": [
         "students",
-        "ai api access"
+        "ai api access",
+        "worldwide"
       ],
       "color": "#F28B66",
       "color2": "#FAD1C2",
@@ -12235,7 +12350,8 @@
       "isNew": true,
       "tags": [
         "students",
-        "3d & animation"
+        "3d & animation",
+        "worldwide"
       ],
       "color": "#F28B66",
       "color2": "#FAD1C2",
@@ -12274,7 +12390,8 @@
       "isNew": true,
       "tags": [
         "students",
-        "ai search"
+        "ai search",
+        "worldwide"
       ],
       "color": "#5DD4AC",
       "color2": "#BEEEDE",
@@ -12312,7 +12429,8 @@
       "isNew": true,
       "tags": [
         "students",
-        "generative ai"
+        "generative ai",
+        "worldwide"
       ],
       "color": "#8B7CFF",
       "color2": "#D1CBFF",
@@ -12351,7 +12469,8 @@
       "isNew": true,
       "tags": [
         "students",
-        "ui/ux tools"
+        "ui/ux tools",
+        "worldwide"
       ],
       "color": "#52B9FF",
       "color2": "#BAE3FF",
@@ -12388,7 +12507,8 @@
       "isNew": true,
       "tags": [
         "students",
-        "ai code editors"
+        "ai code editors",
+        "worldwide"
       ],
       "color": "#FFB454",
       "color2": "#FFE1BB",
@@ -12427,7 +12547,8 @@
       "isNew": true,
       "tags": [
         "students",
-        "machine learning"
+        "machine learning",
+        "worldwide"
       ],
       "color": "#FFB454",
       "color2": "#FFE1BB",
@@ -12467,7 +12588,8 @@
       "tags": [
         "students",
         "devops",
-        "student pack"
+        "student pack",
+        "worldwide"
       ],
       "color": "#5DD4AC",
       "color2": "#BEEEDE",
@@ -12506,7 +12628,8 @@
       "isNew": true,
       "tags": [
         "students",
-        "cybersecurity"
+        "cybersecurity",
+        "worldwide"
       ],
       "color": "#E889FF",
       "color2": "#F6D0FF",
@@ -12585,7 +12708,8 @@
       "isNew": true,
       "tags": [
         "students",
-        "coding education"
+        "coding education",
+        "worldwide"
       ],
       "color": "#F28B66",
       "color2": "#FAD1C2",
@@ -12624,7 +12748,8 @@
       "isNew": true,
       "tags": [
         "students",
-        "interview prep"
+        "interview prep",
+        "worldwide"
       ],
       "color": "#EE7196",
       "color2": "#F8C6D5",
@@ -12663,7 +12788,8 @@
       "isNew": true,
       "tags": [
         "students",
-        "compute platform"
+        "compute platform",
+        "worldwide"
       ],
       "color": "#E889FF",
       "color2": "#F6D0FF",
@@ -12702,7 +12828,8 @@
       "isNew": true,
       "tags": [
         "students",
-        "online courses"
+        "online courses",
+        "worldwide"
       ],
       "color": "#F28B66",
       "color2": "#FAD1C2",
@@ -12741,7 +12868,8 @@
       "isNew": true,
       "tags": [
         "students",
-        "research databases"
+        "research databases",
+        "worldwide"
       ],
       "color": "#F28B66",
       "color2": "#FAD1C2",
@@ -12780,7 +12908,8 @@
       "isNew": true,
       "tags": [
         "students",
-        "databases"
+        "databases",
+        "worldwide"
       ],
       "color": "#EE7196",
       "color2": "#F8C6D5",
@@ -12819,7 +12948,8 @@
       "isNew": true,
       "tags": [
         "students",
-        "compute platform"
+        "compute platform",
+        "worldwide"
       ],
       "color": "#F28B66",
       "color2": "#FAD1C2",
@@ -12858,7 +12988,8 @@
       "isNew": true,
       "tags": [
         "students",
-        "domain registrar"
+        "domain registrar",
+        "worldwide"
       ],
       "color": "#EE7196",
       "color2": "#F8C6D5",
@@ -12937,7 +13068,8 @@
       "isNew": true,
       "tags": [
         "students",
-        "online courses"
+        "online courses",
+        "worldwide"
       ],
       "color": "#EE7196",
       "color2": "#F8C6D5",
@@ -13016,7 +13148,8 @@
       "isNew": true,
       "tags": [
         "students",
-        "graphic design tools"
+        "graphic design tools",
+        "worldwide"
       ],
       "color": "#52B9FF",
       "color2": "#BAE3FF",
@@ -13055,7 +13188,8 @@
       "isNew": true,
       "tags": [
         "students",
-        "3d & animation"
+        "3d & animation",
+        "worldwide"
       ],
       "color": "#FFB454",
       "color2": "#FFE1BB",
@@ -13095,7 +13229,8 @@
       "tags": [
         "students",
         "api tools",
-        "student pack"
+        "student pack",
+        "worldwide"
       ],
       "color": "#8B7CFF",
       "color2": "#D1CBFF",
@@ -13134,7 +13269,8 @@
       "isNew": true,
       "tags": [
         "students",
-        "devops"
+        "devops",
+        "worldwide"
       ],
       "color": "#FFB454",
       "color2": "#FFE1BB",
@@ -13171,7 +13307,8 @@
       "isNew": true,
       "tags": [
         "students",
-        "compute platform"
+        "compute platform",
+        "worldwide"
       ],
       "color": "#FFB454",
       "color2": "#FFE1BB",
@@ -13208,7 +13345,8 @@
       "isNew": true,
       "tags": [
         "students",
-        "api tools"
+        "api tools",
+        "worldwide"
       ],
       "color": "#F28B66",
       "color2": "#FAD1C2",
@@ -13245,7 +13383,8 @@
       "isNew": true,
       "tags": [
         "students",
-        "localization"
+        "localization",
+        "worldwide"
       ],
       "color": "#8B7CFF",
       "color2": "#D1CBFF",
@@ -13282,7 +13421,8 @@
       "isNew": true,
       "tags": [
         "students",
-        "no-code platform"
+        "no-code platform",
+        "worldwide"
       ],
       "color": "#52B9FF",
       "color2": "#BAE3FF",
@@ -13319,7 +13459,8 @@
       "isNew": true,
       "tags": [
         "students",
-        "devops"
+        "devops",
+        "worldwide"
       ],
       "color": "#EE7196",
       "color2": "#F8C6D5",
@@ -13356,7 +13497,8 @@
       "isNew": true,
       "tags": [
         "students",
-        "localization"
+        "localization",
+        "worldwide"
       ],
       "color": "#EE7196",
       "color2": "#F8C6D5",
@@ -13393,7 +13535,8 @@
       "isNew": true,
       "tags": [
         "students",
-        "git clients"
+        "git clients",
+        "worldwide"
       ],
       "color": "#52B9FF",
       "color2": "#BAE3FF",
@@ -13430,7 +13573,8 @@
       "isNew": true,
       "tags": [
         "students",
-        "devops"
+        "devops",
+        "worldwide"
       ],
       "color": "#E889FF",
       "color2": "#F6D0FF",
@@ -13469,7 +13613,8 @@
       "isNew": true,
       "tags": [
         "students",
-        "video editing"
+        "video editing",
+        "worldwide"
       ],
       "color": "#5DD4AC",
       "color2": "#BEEEDE",
@@ -13508,7 +13653,8 @@
       "isNew": true,
       "tags": [
         "students",
-        "3d & animation"
+        "3d & animation",
+        "worldwide"
       ],
       "color": "#E889FF",
       "color2": "#F6D0FF",
@@ -13547,7 +13693,8 @@
       "isNew": true,
       "tags": [
         "students",
-        "3d & animation"
+        "3d & animation",
+        "worldwide"
       ],
       "color": "#5DD4AC",
       "color2": "#BEEEDE",
@@ -13586,7 +13733,8 @@
       "isNew": true,
       "tags": [
         "students",
-        "cybersecurity"
+        "cybersecurity",
+        "worldwide"
       ],
       "color": "#E889FF",
       "color2": "#F6D0FF",
@@ -13625,7 +13773,8 @@
       "isNew": true,
       "tags": [
         "students",
-        "cloud platforms"
+        "cloud platforms",
+        "worldwide"
       ],
       "color": "#F28B66",
       "color2": "#FAD1C2",
@@ -13665,7 +13814,8 @@
       "isNew": true,
       "tags": [
         "students",
-        "cloud platforms"
+        "cloud platforms",
+        "worldwide"
       ],
       "color": "#F28B66",
       "color2": "#FAD1C2",
@@ -13702,7 +13852,8 @@
       "isNew": true,
       "tags": [
         "students",
-        "focus & productivity"
+        "focus & productivity",
+        "worldwide"
       ],
       "color": "#F28B66",
       "color2": "#FAD1C2",
@@ -13740,7 +13891,8 @@
       "isNew": true,
       "tags": [
         "students",
-        "code editors"
+        "code editors",
+        "worldwide"
       ],
       "color": "#FFB454",
       "color2": "#FFE1BB",
@@ -13779,7 +13931,8 @@
       "isNew": true,
       "tags": [
         "students",
-        "compute platform"
+        "compute platform",
+        "worldwide"
       ],
       "color": "#6FD4E8",
       "color2": "#C5EEF6",
@@ -13819,7 +13972,8 @@
       "tags": [
         "students",
         "code editors",
-        "student pack"
+        "student pack",
+        "worldwide"
       ],
       "color": "#F28B66",
       "color2": "#FAD1C2",
@@ -13858,7 +14012,8 @@
       "isNew": true,
       "tags": [
         "students",
-        "focus & productivity"
+        "focus & productivity",
+        "worldwide"
       ],
       "color": "#E889FF",
       "color2": "#F6D0FF",
@@ -13898,7 +14053,8 @@
       "tags": [
         "students",
         "git clients",
-        "student pack"
+        "student pack",
+        "worldwide"
       ],
       "color": "#52B9FF",
       "color2": "#BAE3FF",
@@ -13937,7 +14093,8 @@
       "isNew": true,
       "tags": [
         "students",
-        "website builders"
+        "website builders",
+        "worldwide"
       ],
       "color": "#EE7196",
       "color2": "#F8C6D5",
@@ -13976,7 +14133,8 @@
       "isNew": true,
       "tags": [
         "students",
-        "ai transcription"
+        "ai transcription",
+        "worldwide"
       ],
       "color": "#52B9FF",
       "color2": "#BAE3FF",
@@ -14014,7 +14172,8 @@
       "isNew": true,
       "tags": [
         "students",
-        "ui/ux tools"
+        "ui/ux tools",
+        "worldwide"
       ],
       "color": "#F28B66",
       "color2": "#FAD1C2",
@@ -14053,7 +14212,8 @@
       "isNew": true,
       "tags": [
         "students",
-        "machine learning"
+        "machine learning",
+        "worldwide"
       ],
       "color": "#8B7CFF",
       "color2": "#D1CBFF",
@@ -14090,7 +14250,8 @@
       "isNew": true,
       "tags": [
         "students",
-        "compute platform"
+        "compute platform",
+        "worldwide"
       ],
       "color": "#52B9FF",
       "color2": "#BAE3FF",
@@ -14128,7 +14289,8 @@
       "isNew": true,
       "tags": [
         "students",
-        "code editors"
+        "code editors",
+        "worldwide"
       ],
       "color": "#6FD4E8",
       "color2": "#C5EEF6",
@@ -14167,7 +14329,8 @@
       "tags": [
         "students",
         "code editors",
-        "student pack"
+        "student pack",
+        "worldwide"
       ],
       "color": "#F28B66",
       "color2": "#FAD1C2",
@@ -14207,7 +14370,8 @@
       "tags": [
         "students",
         "presentations",
-        "student pack"
+        "student pack",
+        "worldwide"
       ],
       "color": "#52B9FF",
       "color2": "#BAE3FF",
@@ -14247,7 +14411,8 @@
       "tags": [
         "students",
         "no-code platform",
-        "student pack"
+        "student pack",
+        "worldwide"
       ],
       "color": "#E889FF",
       "color2": "#F6D0FF",
@@ -14324,7 +14489,8 @@
       "isNew": true,
       "tags": [
         "students",
-        "3d & animation"
+        "3d & animation",
+        "worldwide"
       ],
       "color": "#E889FF",
       "color2": "#F6D0FF",
@@ -14363,7 +14529,8 @@
       "isNew": true,
       "tags": [
         "students",
-        "3d & animation"
+        "3d & animation",
+        "worldwide"
       ],
       "color": "#6FD4E8",
       "color2": "#C5EEF6",
@@ -14402,7 +14569,8 @@
       "isNew": true,
       "tags": [
         "students",
-        "writing assistant"
+        "writing assistant",
+        "worldwide"
       ],
       "color": "#FFB454",
       "color2": "#FFE1BB",
@@ -14439,7 +14607,8 @@
       "isNew": true,
       "tags": [
         "students",
-        "cybersecurity"
+        "cybersecurity",
+        "worldwide"
       ],
       "color": "#EE7196",
       "color2": "#F8C6D5",
@@ -14519,7 +14688,8 @@
       "tags": [
         "students",
         "devops",
-        "student pack"
+        "student pack",
+        "worldwide"
       ],
       "color": "#8B7CFF",
       "color2": "#D1CBFF",
@@ -14559,7 +14729,8 @@
       "tags": [
         "students",
         "ui/ux tools",
-        "student pack"
+        "student pack",
+        "worldwide"
       ],
       "color": "#EE7196",
       "color2": "#F8C6D5",
@@ -14599,7 +14770,8 @@
       "tags": [
         "students",
         "website builders",
-        "student pack"
+        "student pack",
+        "worldwide"
       ],
       "color": "#5DD4AC",
       "color2": "#BEEEDE",
@@ -14639,7 +14811,8 @@
       "tags": [
         "students",
         "testing & qa",
-        "student pack"
+        "student pack",
+        "worldwide"
       ],
       "color": "#FFB454",
       "color2": "#FFE1BB",
@@ -14678,7 +14851,8 @@
       "isNew": true,
       "tags": [
         "students",
-        "screen recording"
+        "screen recording",
+        "worldwide"
       ],
       "color": "#E889FF",
       "color2": "#F6D0FF",
@@ -14715,7 +14889,8 @@
       "isNew": true,
       "tags": [
         "students",
-        "databases"
+        "databases",
+        "worldwide"
       ],
       "color": "#E889FF",
       "color2": "#F6D0FF",
@@ -14754,7 +14929,8 @@
       "isNew": true,
       "tags": [
         "students",
-        "machine learning"
+        "machine learning",
+        "worldwide"
       ],
       "color": "#EE7196",
       "color2": "#F8C6D5",
@@ -14794,7 +14970,8 @@
       "tags": [
         "students",
         "coding education",
-        "student pack"
+        "student pack",
+        "worldwide"
       ],
       "color": "#F28B66",
       "color2": "#FAD1C2",
@@ -14833,7 +15010,8 @@
       "isNew": true,
       "tags": [
         "students",
-        "survey & forms"
+        "survey & forms",
+        "worldwide"
       ],
       "color": "#6FD4E8",
       "color2": "#C5EEF6",
@@ -14870,7 +15048,8 @@
       "isNew": true,
       "tags": [
         "students",
-        "calendar & scheduling"
+        "calendar & scheduling",
+        "worldwide"
       ],
       "color": "#F28B66",
       "color2": "#FAD1C2",
@@ -14909,7 +15088,8 @@
       "isNew": true,
       "tags": [
         "students",
-        "study tools"
+        "study tools",
+        "worldwide"
       ],
       "color": "#8B7CFF",
       "color2": "#D1CBFF",
@@ -14948,7 +15128,8 @@
       "isNew": true,
       "tags": [
         "students",
-        "website builders"
+        "website builders",
+        "worldwide"
       ],
       "color": "#52B9FF",
       "color2": "#BAE3FF",
@@ -14988,7 +15169,8 @@
       "tags": [
         "students",
         "databases",
-        "student pack"
+        "student pack",
+        "worldwide"
       ],
       "color": "#FFB454",
       "color2": "#FFE1BB",
@@ -15027,7 +15209,8 @@
       "isNew": true,
       "tags": [
         "students",
-        "domain registrar"
+        "domain registrar",
+        "worldwide"
       ],
       "color": "#E889FF",
       "color2": "#F6D0FF",
@@ -15064,7 +15247,8 @@
       "isNew": true,
       "tags": [
         "students",
-        "focus & productivity"
+        "focus & productivity",
+        "worldwide"
       ],
       "color": "#E889FF",
       "color2": "#F6D0FF",
@@ -15104,7 +15288,8 @@
       "tags": [
         "students",
         "presentations",
-        "student pack"
+        "student pack",
+        "worldwide"
       ],
       "color": "#6FD4E8",
       "color2": "#C5EEF6",
@@ -15143,7 +15328,8 @@
       "isNew": true,
       "tags": [
         "students",
-        "team collaboration"
+        "team collaboration",
+        "worldwide"
       ],
       "color": "#52B9FF",
       "color2": "#BAE3FF",
@@ -15182,7 +15368,8 @@
       "isNew": true,
       "tags": [
         "students",
-        "online courses"
+        "online courses",
+        "worldwide"
       ],
       "color": "#E889FF",
       "color2": "#F6D0FF",
@@ -15221,7 +15408,8 @@
       "isNew": true,
       "tags": [
         "students",
-        "study tools"
+        "study tools",
+        "worldwide"
       ],
       "color": "#52B9FF",
       "color2": "#BAE3FF",
@@ -15260,7 +15448,8 @@
       "isNew": true,
       "tags": [
         "students",
-        "ui/ux tools"
+        "ui/ux tools",
+        "worldwide"
       ],
       "color": "#F28B66",
       "color2": "#FAD1C2",
@@ -15339,7 +15528,8 @@
       "isNew": true,
       "tags": [
         "students",
-        "focus & productivity"
+        "focus & productivity",
+        "worldwide"
       ],
       "color": "#8B7CFF",
       "color2": "#D1CBFF",
@@ -15378,7 +15568,8 @@
       "isNew": true,
       "tags": [
         "students",
-        "testing & qa"
+        "testing & qa",
+        "worldwide"
       ],
       "color": "#5DD4AC",
       "color2": "#BEEEDE",
@@ -15417,7 +15608,8 @@
       "isNew": true,
       "tags": [
         "students",
-        "writing assistant"
+        "writing assistant",
+        "worldwide"
       ],
       "color": "#8B7CFF",
       "color2": "#D1CBFF",
@@ -15456,7 +15648,8 @@
       "isNew": true,
       "tags": [
         "students",
-        "screen recording"
+        "screen recording",
+        "worldwide"
       ],
       "color": "#FFB454",
       "color2": "#FFE1BB",
@@ -15495,7 +15688,8 @@
       "isNew": true,
       "tags": [
         "students",
-        "literature & discovery"
+        "literature & discovery",
+        "worldwide"
       ],
       "color": "#6FD4E8",
       "color2": "#C5EEF6",
@@ -15534,7 +15728,8 @@
       "isNew": true,
       "tags": [
         "students",
-        "ai assistants"
+        "ai assistants",
+        "worldwide"
       ],
       "color": "#FFB454",
       "color2": "#FFE1BB",
@@ -15573,7 +15768,8 @@
       "isNew": true,
       "tags": [
         "students",
-        "machine learning"
+        "machine learning",
+        "worldwide"
       ],
       "color": "#FFB454",
       "color2": "#FFE1BB",
@@ -15612,7 +15808,8 @@
       "isNew": true,
       "tags": [
         "students",
-        "3d & animation"
+        "3d & animation",
+        "worldwide"
       ],
       "color": "#52B9FF",
       "color2": "#BAE3FF",
@@ -15649,7 +15846,8 @@
       "isNew": true,
       "tags": [
         "students",
-        "ai app builders"
+        "ai app builders",
+        "worldwide"
       ],
       "color": "#E889FF",
       "color2": "#F6D0FF",
@@ -15686,7 +15884,8 @@
       "isNew": true,
       "tags": [
         "students",
-        "coding education"
+        "coding education",
+        "worldwide"
       ],
       "color": "#F28B66",
       "color2": "#FAD1C2",
@@ -15725,7 +15924,8 @@
       "isNew": true,
       "tags": [
         "students",
-        "calendar & scheduling"
+        "calendar & scheduling",
+        "worldwide"
       ],
       "color": "#FFB454",
       "color2": "#FFE1BB",
@@ -15764,7 +15964,8 @@
       "isNew": true,
       "tags": [
         "students",
-        "focus & productivity"
+        "focus & productivity",
+        "worldwide"
       ],
       "color": "#8B7CFF",
       "color2": "#D1CBFF",
@@ -15803,7 +16004,8 @@
       "isNew": true,
       "tags": [
         "students",
-        "code editors"
+        "code editors",
+        "worldwide"
       ],
       "color": "#5DD4AC",
       "color2": "#BEEEDE",
@@ -15842,7 +16044,8 @@
       "isNew": true,
       "tags": [
         "students",
-        "3d & animation"
+        "3d & animation",
+        "worldwide"
       ],
       "color": "#E889FF",
       "color2": "#F6D0FF",
@@ -15881,7 +16084,8 @@
       "isNew": true,
       "tags": [
         "students",
-        "writing assistant"
+        "writing assistant",
+        "worldwide"
       ],
       "color": "#EE7196",
       "color2": "#F8C6D5",
@@ -15918,7 +16122,8 @@
       "isNew": true,
       "tags": [
         "students",
-        "presentations"
+        "presentations",
+        "worldwide"
       ],
       "color": "#F28B66",
       "color2": "#FAD1C2",
@@ -15957,7 +16162,8 @@
       "isNew": true,
       "tags": [
         "students",
-        "api tools"
+        "api tools",
+        "worldwide"
       ],
       "color": "#FFB454",
       "color2": "#FFE1BB",
@@ -16037,7 +16243,8 @@
       "tags": [
         "students",
         "databases",
-        "student pack"
+        "student pack",
+        "worldwide"
       ],
       "color": "#5DD4AC",
       "color2": "#BEEEDE",
@@ -16077,7 +16284,8 @@
       "tags": [
         "students",
         "focus & productivity",
-        "student pack"
+        "student pack",
+        "worldwide"
       ],
       "color": "#FFB454",
       "color2": "#FFE1BB",
@@ -16117,7 +16325,8 @@
       "tags": [
         "students",
         "localization",
-        "student pack"
+        "student pack",
+        "worldwide"
       ],
       "color": "#52B9FF",
       "color2": "#BAE3FF",
@@ -16156,7 +16365,8 @@
       "isNew": true,
       "tags": [
         "students",
-        "ai search"
+        "ai search",
+        "worldwide"
       ],
       "color": "#5DD4AC",
       "color2": "#BEEEDE",
@@ -16195,7 +16405,8 @@
       "isNew": true,
       "tags": [
         "students",
-        "document tools"
+        "document tools",
+        "worldwide"
       ],
       "color": "#FFB454",
       "color2": "#FFE1BB",
@@ -16234,7 +16445,8 @@
       "isNew": true,
       "tags": [
         "students",
-        "writing assistant"
+        "writing assistant",
+        "worldwide"
       ],
       "color": "#E889FF",
       "color2": "#F6D0FF",
@@ -16274,7 +16486,8 @@
       "tags": [
         "students",
         "api tools",
-        "student pack"
+        "student pack",
+        "worldwide"
       ],
       "color": "#52B9FF",
       "color2": "#BAE3FF",
@@ -16313,7 +16526,8 @@
       "isNew": true,
       "tags": [
         "students",
-        "ai transcription"
+        "ai transcription",
+        "worldwide"
       ],
       "color": "#EE7196",
       "color2": "#F8C6D5",
@@ -16353,7 +16567,8 @@
       "tags": [
         "students",
         "observability",
-        "student pack"
+        "student pack",
+        "worldwide"
       ],
       "color": "#FFB454",
       "color2": "#FFE1BB",
@@ -16392,7 +16607,8 @@
       "isNew": true,
       "tags": [
         "students",
-        "coding education"
+        "coding education",
+        "worldwide"
       ],
       "color": "#52B9FF",
       "color2": "#BAE3FF",
@@ -16430,7 +16646,8 @@
       "isNew": true,
       "tags": [
         "students",
-        "ai api access"
+        "ai api access",
+        "worldwide"
       ],
       "color": "#FFB454",
       "color2": "#FFE1BB",
@@ -16508,7 +16725,8 @@
       "tags": [
         "students",
         "icon library",
-        "student pack"
+        "student pack",
+        "worldwide"
       ],
       "color": "#5DD4AC",
       "color2": "#BEEEDE",
@@ -16547,7 +16765,8 @@
       "isNew": true,
       "tags": [
         "students",
-        "note-taking"
+        "note-taking",
+        "worldwide"
       ],
       "color": "#FFB454",
       "color2": "#FFE1BB",
@@ -16587,7 +16806,8 @@
       "tags": [
         "students",
         "note-taking",
-        "student pack"
+        "student pack",
+        "worldwide"
       ],
       "color": "#FFB454",
       "color2": "#FFE1BB",
@@ -16626,7 +16846,8 @@
       "isNew": true,
       "tags": [
         "students",
-        "note-taking"
+        "note-taking",
+        "worldwide"
       ],
       "color": "#5DD4AC",
       "color2": "#BEEEDE",
@@ -16665,7 +16886,8 @@
       "isNew": true,
       "tags": [
         "students",
-        "databases"
+        "databases",
+        "worldwide"
       ],
       "color": "#F28B66",
       "color2": "#FAD1C2",
@@ -16704,7 +16926,8 @@
       "isNew": true,
       "tags": [
         "students",
-        "code editors"
+        "code editors",
+        "worldwide"
       ],
       "color": "#E889FF",
       "color2": "#F6D0FF",
@@ -16743,7 +16966,8 @@
       "isNew": true,
       "tags": [
         "students",
-        "calendar & scheduling"
+        "calendar & scheduling",
+        "worldwide"
       ],
       "color": "#E889FF",
       "color2": "#F6D0FF",
@@ -16782,7 +17006,8 @@
       "isNew": true,
       "tags": [
         "students",
-        "focus & productivity"
+        "focus & productivity",
+        "worldwide"
       ],
       "color": "#FFB454",
       "color2": "#FFE1BB",
@@ -16861,7 +17086,8 @@
       "isNew": true,
       "tags": [
         "students",
-        "no-code platform"
+        "no-code platform",
+        "worldwide"
       ],
       "color": "#F28B66",
       "color2": "#FAD1C2",
@@ -16900,7 +17126,8 @@
       "isNew": true,
       "tags": [
         "students",
-        "coding education"
+        "coding education",
+        "worldwide"
       ],
       "color": "#5DD4AC",
       "color2": "#BEEEDE",
@@ -16939,7 +17166,8 @@
       "isNew": true,
       "tags": [
         "students",
-        "ai assistants"
+        "ai assistants",
+        "worldwide"
       ],
       "color": "#F28B66",
       "color2": "#FAD1C2",
@@ -16977,7 +17205,8 @@
       "tags": [
         "students",
         "cloud platforms",
-        "student pack"
+        "student pack",
+        "worldwide"
       ],
       "color": "#F28B66",
       "color2": "#FAD1C2",
@@ -17015,7 +17244,8 @@
       "isNew": true,
       "tags": [
         "students",
-        "cloud platforms"
+        "cloud platforms",
+        "worldwide"
       ],
       "color": "#5DD4AC",
       "color2": "#BEEEDE",
@@ -17053,7 +17283,8 @@
       "isNew": true,
       "tags": [
         "students",
-        "document tools"
+        "document tools",
+        "worldwide"
       ],
       "color": "#5DD4AC",
       "color2": "#BEEEDE",
@@ -17090,7 +17321,8 @@
       "isNew": true,
       "tags": [
         "students",
-        "online courses"
+        "online courses",
+        "worldwide"
       ],
       "color": "#8B7CFF",
       "color2": "#D1CBFF",
@@ -17128,7 +17360,8 @@
       "isNew": true,
       "tags": [
         "students",
-        "3d & animation"
+        "3d & animation",
+        "worldwide"
       ],
       "color": "#6FD4E8",
       "color2": "#C5EEF6",
@@ -17167,7 +17400,8 @@
       "isNew": true,
       "tags": [
         "students",
-        "3d & animation"
+        "3d & animation",
+        "worldwide"
       ],
       "color": "#5DD4AC",
       "color2": "#BEEEDE",
@@ -17206,7 +17440,8 @@
       "isNew": true,
       "tags": [
         "students",
-        "coding education"
+        "coding education",
+        "worldwide"
       ],
       "color": "#E889FF",
       "color2": "#F6D0FF",
@@ -17243,7 +17478,8 @@
       "isNew": true,
       "tags": [
         "students",
-        "api tools"
+        "api tools",
+        "worldwide"
       ],
       "color": "#6FD4E8",
       "color2": "#C5EEF6",
@@ -17282,7 +17518,8 @@
       "isNew": true,
       "tags": [
         "students",
-        "ai transcription"
+        "ai transcription",
+        "worldwide"
       ],
       "color": "#5DD4AC",
       "color2": "#BEEEDE",
@@ -17321,7 +17558,8 @@
       "isNew": true,
       "tags": [
         "students",
-        "focus & productivity"
+        "focus & productivity",
+        "worldwide"
       ],
       "color": "#5DD4AC",
       "color2": "#BEEEDE",
@@ -17360,7 +17598,8 @@
       "isNew": true,
       "tags": [
         "students",
-        "3d & animation"
+        "3d & animation",
+        "worldwide"
       ],
       "color": "#8B7CFF",
       "color2": "#D1CBFF",
@@ -17399,7 +17638,8 @@
       "isNew": true,
       "tags": [
         "students",
-        "ui/ux tools"
+        "ui/ux tools",
+        "worldwide"
       ],
       "color": "#F28B66",
       "color2": "#FAD1C2",
@@ -17438,7 +17678,8 @@
       "isNew": true,
       "tags": [
         "students",
-        "screen recording"
+        "screen recording",
+        "worldwide"
       ],
       "color": "#5DD4AC",
       "color2": "#BEEEDE",
@@ -17477,7 +17718,8 @@
       "isNew": true,
       "tags": [
         "students",
-        "3d & animation"
+        "3d & animation",
+        "worldwide"
       ],
       "color": "#8B7CFF",
       "color2": "#D1CBFF",
@@ -17596,7 +17838,8 @@
       "isNew": true,
       "tags": [
         "students",
-        "graphic design tools"
+        "graphic design tools",
+        "worldwide"
       ],
       "color": "#52B9FF",
       "color2": "#BAE3FF",
@@ -17634,7 +17877,8 @@
       "isNew": true,
       "tags": [
         "students",
-        "project management"
+        "project management",
+        "worldwide"
       ],
       "color": "#E889FF",
       "color2": "#F6D0FF",
@@ -17713,7 +17957,8 @@
       "tags": [
         "students",
         "testing & qa",
-        "student pack"
+        "student pack",
+        "worldwide"
       ],
       "color": "#6FD4E8",
       "color2": "#C5EEF6",
@@ -17752,7 +17997,8 @@
       "isNew": true,
       "tags": [
         "students",
-        "graphic design tools"
+        "graphic design tools",
+        "worldwide"
       ],
       "color": "#EE7196",
       "color2": "#F8C6D5",
@@ -17790,7 +18036,8 @@
       "isNew": true,
       "tags": [
         "students",
-        "ai code editors"
+        "ai code editors",
+        "worldwide"
       ],
       "color": "#EE7196",
       "color2": "#F8C6D5",
@@ -17829,7 +18076,8 @@
       "isNew": true,
       "tags": [
         "students",
-        "machine learning"
+        "machine learning",
+        "worldwide"
       ],
       "color": "#8B7CFF",
       "color2": "#D1CBFF",
@@ -17946,7 +18194,8 @@
       "isNew": true,
       "tags": [
         "students",
-        "ai writing"
+        "ai writing",
+        "worldwide"
       ],
       "color": "#52B9FF",
       "color2": "#BAE3FF",
@@ -17986,7 +18235,8 @@
       "tags": [
         "students",
         "interview prep",
-        "student pack"
+        "student pack",
+        "worldwide"
       ],
       "color": "#52B9FF",
       "color2": "#BAE3FF",
@@ -18066,7 +18316,8 @@
       "tags": [
         "students",
         "devops",
-        "student pack"
+        "student pack",
+        "worldwide"
       ],
       "color": "#F28B66",
       "color2": "#FAD1C2",
@@ -18106,7 +18357,8 @@
       "tags": [
         "students",
         "icon library",
-        "student pack"
+        "student pack",
+        "worldwide"
       ],
       "color": "#8B7CFF",
       "color2": "#D1CBFF",
@@ -18146,7 +18398,8 @@
       "tags": [
         "students",
         "icon library",
-        "student pack"
+        "student pack",
+        "worldwide"
       ],
       "color": "#EE7196",
       "color2": "#F8C6D5",
@@ -18185,7 +18438,8 @@
       "isNew": true,
       "tags": [
         "students",
-        "focus & productivity"
+        "focus & productivity",
+        "worldwide"
       ],
       "color": "#5DD4AC",
       "color2": "#BEEEDE",
@@ -18224,7 +18478,8 @@
       "isNew": true,
       "tags": [
         "students",
-        "online courses"
+        "online courses",
+        "worldwide"
       ],
       "color": "#FFB454",
       "color2": "#FFE1BB",
@@ -18261,7 +18516,8 @@
       "isNew": true,
       "tags": [
         "students",
-        "cloud platforms"
+        "cloud platforms",
+        "worldwide"
       ],
       "color": "#52B9FF",
       "color2": "#BAE3FF",
@@ -18301,7 +18557,8 @@
       "tags": [
         "students",
         "observability",
-        "student pack"
+        "student pack",
+        "worldwide"
       ],
       "color": "#6FD4E8",
       "color2": "#C5EEF6",
@@ -18340,7 +18597,8 @@
       "isNew": true,
       "tags": [
         "students",
-        "writing assistant"
+        "writing assistant",
+        "worldwide"
       ],
       "color": "#8B7CFF",
       "color2": "#D1CBFF",
@@ -18379,7 +18637,8 @@
       "isNew": true,
       "tags": [
         "students",
-        "3d & animation"
+        "3d & animation",
+        "worldwide"
       ],
       "color": "#E889FF",
       "color2": "#F6D0FF",
@@ -18419,7 +18678,8 @@
       "tags": [
         "students",
         "focus & productivity",
-        "student pack"
+        "student pack",
+        "worldwide"
       ],
       "color": "#FFB454",
       "color2": "#FFE1BB",
@@ -18498,7 +18758,8 @@
       "isNew": true,
       "tags": [
         "students",
-        "machine learning"
+        "machine learning",
+        "worldwide"
       ],
       "color": "#52B9FF",
       "color2": "#BAE3FF",
@@ -18537,7 +18798,8 @@
       "isNew": true,
       "tags": [
         "students",
-        "writing assistant"
+        "writing assistant",
+        "worldwide"
       ],
       "color": "#5DD4AC",
       "color2": "#BEEEDE",
@@ -18577,7 +18839,8 @@
       "tags": [
         "students",
         "coding education",
-        "student pack"
+        "student pack",
+        "worldwide"
       ],
       "color": "#8B7CFF",
       "color2": "#D1CBFF",
@@ -18734,7 +18997,8 @@
       "isNew": true,
       "tags": [
         "students",
-        "ai code editors"
+        "ai code editors",
+        "worldwide"
       ],
       "color": "#8B7CFF",
       "color2": "#D1CBFF",
@@ -18774,7 +19038,8 @@
       "tags": [
         "students",
         "git clients",
-        "student pack"
+        "student pack",
+        "worldwide"
       ],
       "color": "#F28B66",
       "color2": "#FAD1C2",
@@ -18814,7 +19079,8 @@
       "tags": [
         "students",
         "frontend cloud",
-        "student pack"
+        "student pack",
+        "worldwide"
       ],
       "color": "#52B9FF",
       "color2": "#BAE3FF",
@@ -18854,7 +19120,8 @@
       "tags": [
         "students",
         "git clients",
-        "student pack"
+        "student pack",
+        "worldwide"
       ],
       "color": "#8B7CFF",
       "color2": "#D1CBFF",
@@ -18894,7 +19161,8 @@
       "tags": [
         "students",
         "ai code editors",
-        "student pack"
+        "student pack",
+        "worldwide"
       ],
       "color": "#FFB454",
       "color2": "#FFE1BB",
@@ -18934,7 +19202,8 @@
       "tags": [
         "students",
         "coding education",
-        "student pack"
+        "student pack",
+        "worldwide"
       ],
       "color": "#6FD4E8",
       "color2": "#C5EEF6",
@@ -18974,7 +19243,8 @@
       "tags": [
         "students",
         "compute platform",
-        "student pack"
+        "student pack",
+        "worldwide"
       ],
       "color": "#52B9FF",
       "color2": "#BAE3FF",
@@ -19014,7 +19284,8 @@
       "tags": [
         "students",
         "developer certifications",
-        "student pack"
+        "student pack",
+        "worldwide"
       ],
       "color": "#F28B66",
       "color2": "#FAD1C2",
@@ -19054,7 +19325,8 @@
       "tags": [
         "students",
         "coding education",
-        "student pack"
+        "student pack",
+        "worldwide"
       ],
       "color": "#FFB454",
       "color2": "#FFE1BB",
@@ -19093,7 +19365,8 @@
       "isNew": true,
       "tags": [
         "students",
-        "website builders"
+        "website builders",
+        "worldwide"
       ],
       "color": "#8B7CFF",
       "color2": "#D1CBFF",
@@ -19130,7 +19403,8 @@
       "isNew": true,
       "tags": [
         "students",
-        "devops"
+        "devops",
+        "worldwide"
       ],
       "color": "#52B9FF",
       "color2": "#BAE3FF",
@@ -19167,7 +19441,8 @@
       "isNew": true,
       "tags": [
         "students",
-        "calendar & scheduling"
+        "calendar & scheduling",
+        "worldwide"
       ],
       "color": "#52B9FF",
       "color2": "#BAE3FF",
@@ -19206,7 +19481,8 @@
       "isNew": true,
       "tags": [
         "students",
-        "ai transcription"
+        "ai transcription",
+        "worldwide"
       ],
       "color": "#52B9FF",
       "color2": "#BAE3FF",
@@ -19244,7 +19520,8 @@
       "isNew": true,
       "tags": [
         "students",
-        "ai search"
+        "ai search",
+        "worldwide"
       ],
       "color": "#52B9FF",
       "color2": "#BAE3FF",
@@ -19283,7 +19560,8 @@
       "isNew": true,
       "tags": [
         "students",
-        "note-taking"
+        "note-taking",
+        "worldwide"
       ],
       "color": "#8B7CFF",
       "color2": "#D1CBFF",
@@ -19322,7 +19600,8 @@
       "isNew": true,
       "tags": [
         "students",
-        "ai voice"
+        "ai voice",
+        "worldwide"
       ],
       "color": "#E889FF",
       "color2": "#F6D0FF",
@@ -19361,7 +19640,8 @@
       "isNew": true,
       "tags": [
         "students",
-        "language learning"
+        "language learning",
+        "worldwide"
       ],
       "color": "#6FD4E8",
       "color2": "#C5EEF6",
@@ -19401,7 +19681,8 @@
       "tags": [
         "students",
         "devops",
-        "student pack"
+        "student pack",
+        "worldwide"
       ],
       "color": "#6FD4E8",
       "color2": "#C5EEF6",
@@ -19438,7 +19719,8 @@
       "isNew": true,
       "tags": [
         "students",
-        "api tools"
+        "api tools",
+        "worldwide"
       ],
       "color": "#E889FF",
       "color2": "#F6D0FF",
@@ -19478,7 +19760,8 @@
       "tags": [
         "students",
         "observability",
-        "student pack"
+        "student pack",
+        "worldwide"
       ],
       "color": "#F28B66",
       "color2": "#FAD1C2",
@@ -19518,7 +19801,8 @@
       "tags": [
         "students",
         "team collaboration",
-        "student pack"
+        "student pack",
+        "worldwide"
       ],
       "color": "#F28B66",
       "color2": "#FAD1C2",
@@ -19557,7 +19841,8 @@
       "isNew": true,
       "tags": [
         "students",
-        "testing & qa"
+        "testing & qa",
+        "worldwide"
       ],
       "color": "#8B7CFF",
       "color2": "#D1CBFF",
@@ -19637,7 +19922,8 @@
       "tags": [
         "students",
         "devops",
-        "student pack"
+        "student pack",
+        "worldwide"
       ],
       "color": "#F28B66",
       "color2": "#FAD1C2",
@@ -19677,7 +19963,8 @@
       "tags": [
         "students",
         "observability",
-        "student pack"
+        "student pack",
+        "worldwide"
       ],
       "color": "#5DD4AC",
       "color2": "#BEEEDE",
@@ -19717,7 +20004,8 @@
       "tags": [
         "students",
         "coding education",
-        "student pack"
+        "student pack",
+        "worldwide"
       ],
       "color": "#E889FF",
       "color2": "#F6D0FF",
@@ -19754,7 +20042,8 @@
       "isNew": true,
       "tags": [
         "students",
-        "project management"
+        "project management",
+        "worldwide"
       ],
       "color": "#52B9FF",
       "color2": "#BAE3FF",
@@ -19793,7 +20082,8 @@
       "isNew": true,
       "tags": [
         "students",
-        "screen recording"
+        "screen recording",
+        "worldwide"
       ],
       "color": "#52B9FF",
       "color2": "#BAE3FF",
@@ -19832,7 +20122,8 @@
       "isNew": true,
       "tags": [
         "students",
-        "focus & productivity"
+        "focus & productivity",
+        "worldwide"
       ],
       "color": "#5DD4AC",
       "color2": "#BEEEDE",
@@ -19909,7 +20200,8 @@
       "isNew": true,
       "tags": [
         "students",
-        "3d & animation"
+        "3d & animation",
+        "worldwide"
       ],
       "color": "#52B9FF",
       "color2": "#BAE3FF",
@@ -19949,7 +20241,8 @@
       "tags": [
         "students",
         "machine learning",
-        "student pack"
+        "student pack",
+        "worldwide"
       ],
       "color": "#5DD4AC",
       "color2": "#BEEEDE",
@@ -19988,7 +20281,8 @@
       "isNew": true,
       "tags": [
         "students",
-        "graphic design tools"
+        "graphic design tools",
+        "worldwide"
       ],
       "color": "#6FD4E8",
       "color2": "#C5EEF6",
@@ -20025,7 +20319,8 @@
       "isNew": true,
       "tags": [
         "students",
-        "no-code platform"
+        "no-code platform",
+        "worldwide"
       ],
       "color": "#E889FF",
       "color2": "#F6D0FF",
@@ -20065,7 +20360,8 @@
       "tags": [
         "students",
         "website builders",
-        "student pack"
+        "student pack",
+        "worldwide"
       ],
       "color": "#F28B66",
       "color2": "#FAD1C2",
@@ -20102,7 +20398,8 @@
       "isNew": true,
       "tags": [
         "students",
-        "ai assistants"
+        "ai assistants",
+        "worldwide"
       ],
       "color": "#52B9FF",
       "color2": "#BAE3FF",
@@ -20142,7 +20439,8 @@
       "tags": [
         "students",
         "api tools",
-        "student pack"
+        "student pack",
+        "worldwide"
       ],
       "color": "#5DD4AC",
       "color2": "#BEEEDE",
@@ -20221,7 +20519,8 @@
       "isNew": true,
       "tags": [
         "students",
-        "3d & animation"
+        "3d & animation",
+        "worldwide"
       ],
       "color": "#6FD4E8",
       "color2": "#C5EEF6",
@@ -20261,7 +20560,8 @@
       "tags": [
         "students",
         "observability",
-        "student pack"
+        "student pack",
+        "worldwide"
       ],
       "color": "#EE7196",
       "color2": "#F8C6D5",
@@ -20300,7 +20600,8 @@
       "isNew": true,
       "tags": [
         "students",
-        "virtualization"
+        "virtualization",
+        "worldwide"
       ],
       "color": "#FFB454",
       "color2": "#FFE1BB",
@@ -20339,7 +20640,8 @@
       "isNew": true,
       "tags": [
         "students",
-        "git clients"
+        "git clients",
+        "worldwide"
       ],
       "color": "#6FD4E8",
       "color2": "#C5EEF6",
@@ -20377,7 +20679,8 @@
       "isNew": true,
       "tags": [
         "students",
-        "presentations"
+        "presentations",
+        "worldwide"
       ],
       "color": "#F28B66",
       "color2": "#FAD1C2",
@@ -20416,7 +20719,8 @@
       "isNew": true,
       "tags": [
         "students",
-        "project management"
+        "project management",
+        "worldwide"
       ],
       "color": "#FFB454",
       "color2": "#FFE1BB",
@@ -20495,7 +20799,8 @@
       "isNew": true,
       "tags": [
         "students",
-        "ui/ux tools"
+        "ui/ux tools",
+        "worldwide"
       ],
       "color": "#5DD4AC",
       "color2": "#BEEEDE",
@@ -20534,7 +20839,8 @@
       "isNew": true,
       "tags": [
         "students",
-        "3d & animation"
+        "3d & animation",
+        "worldwide"
       ],
       "color": "#6FD4E8",
       "color2": "#C5EEF6",
@@ -20573,7 +20879,8 @@
       "isNew": true,
       "tags": [
         "students",
-        "generative ai"
+        "generative ai",
+        "worldwide"
       ],
       "color": "#EE7196",
       "color2": "#F8C6D5",
@@ -20612,7 +20919,8 @@
       "tags": [
         "students",
         "cybersecurity",
-        "student pack"
+        "student pack",
+        "worldwide"
       ],
       "color": "#F28B66",
       "color2": "#FAD1C2",
@@ -20651,7 +20959,8 @@
       "isNew": true,
       "tags": [
         "students",
-        "project management"
+        "project management",
+        "worldwide"
       ],
       "color": "#FFB454",
       "color2": "#FFE1BB",
@@ -20690,7 +20999,8 @@
       "tags": [
         "students",
         "observability",
-        "student pack"
+        "student pack",
+        "worldwide"
       ],
       "color": "#52B9FF",
       "color2": "#BAE3FF",
@@ -20729,7 +21039,8 @@
       "isNew": true,
       "tags": [
         "students",
-        "api tools"
+        "api tools",
+        "worldwide"
       ],
       "color": "#EE7196",
       "color2": "#F8C6D5",
@@ -20768,7 +21079,8 @@
       "isNew": true,
       "tags": [
         "students",
-        "devops"
+        "devops",
+        "worldwide"
       ],
       "color": "#6FD4E8",
       "color2": "#C5EEF6",
@@ -20808,7 +21120,8 @@
       "tags": [
         "students",
         "interview prep",
-        "student pack"
+        "student pack",
+        "worldwide"
       ],
       "color": "#E889FF",
       "color2": "#F6D0FF",
@@ -20847,7 +21160,8 @@
       "isNew": true,
       "tags": [
         "students",
-        "calendar & scheduling"
+        "calendar & scheduling",
+        "worldwide"
       ],
       "color": "#EE7196",
       "color2": "#F8C6D5",
@@ -20886,7 +21200,8 @@
       "isNew": true,
       "tags": [
         "students",
-        "no-code platform"
+        "no-code platform",
+        "worldwide"
       ],
       "color": "#F28B66",
       "color2": "#FAD1C2",
@@ -20925,7 +21240,8 @@
       "isNew": true,
       "tags": [
         "students",
-        "career tools"
+        "career tools",
+        "worldwide"
       ],
       "color": "#FFB454",
       "color2": "#FFE1BB",
@@ -20963,7 +21279,8 @@
       "isNew": true,
       "tags": [
         "students",
-        "graphic design tools"
+        "graphic design tools",
+        "worldwide"
       ],
       "color": "#6FD4E8",
       "color2": "#C5EEF6",
@@ -21001,7 +21318,8 @@
       "isNew": true,
       "tags": [
         "students",
-        "graphic design tools"
+        "graphic design tools",
+        "worldwide"
       ],
       "color": "#8B7CFF",
       "color2": "#D1CBFF",
@@ -21040,7 +21358,8 @@
       "isNew": true,
       "tags": [
         "students",
-        "screen recording"
+        "screen recording",
+        "worldwide"
       ],
       "color": "#F28B66",
       "color2": "#FAD1C2",
@@ -21079,7 +21398,8 @@
       "isNew": true,
       "tags": [
         "students",
-        "screen recording"
+        "screen recording",
+        "worldwide"
       ],
       "color": "#FFB454",
       "color2": "#FFE1BB",

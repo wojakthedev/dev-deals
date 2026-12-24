@@ -2,10 +2,13 @@
 // e.g. /students/) from sites/glass/public/index.html, so nav, footer, bag and
 // detail sheet stay identical to the home page. Called by build.mjs for glass.
 import { readFile, writeFile, mkdir, readdir, rm } from 'node:fs/promises';
+import { TOPICS, i18nPages, alternates, topicOfEnglish, amount } from './glass-i18n.mjs';
 import path from 'node:path';
 
 const SITE = 'https://devdeals.site';
 
+// Deal pages Google has already shown in search (Search Console, December 2026).
+const SEARCHED = new Set(["alibaba-cloud-free-trial", "amd-ai-developer-program", "anthropic-ai-for-science-program", "anthropic-claude-campus-builder-club", "antler-disrupt-ai-credits-and-perks", "appetize", "appfigures", "at-and-t-student", "autumn", "b-and-h-photo-video", "baseten-ai-startup-program", "canva", "composio", "ctlogs-dev", "devnet-academy", "digitalocean-hatch-startup-credits", "divisare", "docker-sandboxes-250-credit", "e2b-free-hobby-tier-and-100-usage-credits", "educative", "flipkart", "github-codespaces-pro", "github-education-student-developer-pack", "github-foundations-certification", "gitlab-com", "google-ai-plus-x-internshala", "google-antigravity-individual", "google-cloud-free-trial", "google-colab-pro", "gorails", "jetbrains-for-students", "kickresume", "lambda-research-grant-up-to-5-000", "lastpass", "layercall", "linkedin-learning", "microsoft-azure-azure-for-students", "microsoft-azure-document-intelligence-free-tier", "microsoft-azure-for-teens", "miro-education", "nebius-builder-program", "newegg", "novita-sandbox-100-free-credits", "numverify", "opencv-university", "oracle-academy-cloud-program", "oracle-cloud-oracle-always-free", "parsec", "perplexity-pro", "planet-labs", "polypane", "railway", "railway-free-plan-and-trial-credits", "read-ai", "rizamo", "roadmap-sh", "sap-learning-hub", "sarvam-ai-startup-program", "savethestudent", "scraperapi-free-plan", "scrapfly-free-plan", "sendstreak", "sheerid", "snap-on", "squarespace", "stardesk", "tencent-cloud", "thunder-compute", "together-ai-startup-accelerator", "unity-student", "uploadcare-com", "vaadin", "vatnode", "visual-studio-code", "waffle-forever", "wiro-for-students", "zipcodebase"]);
 export async function buildGlassPages(root, data) {
   const pub = path.join(root, 'sites/glass/public');
   const home = (await readFile(path.join(pub, 'index.html'), 'utf8')).replace(/\r\n/g, '\n');
@@ -141,6 +144,9 @@ export async function buildGlassPages(root, data) {
         ['Are there API credits for researchers?', 'Yes. OpenAI, Anthropic, Lambda and Nebius have research programs, and each has its own rules.']] },
   };
   const ldFaq = faq => ({ '@type': 'FAQPage', mainEntity: faq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) });
+  const hreflang = topic => (topic ? alternates(topic).map(([l, u]) => `<link rel="alternate" hreflang="${l}" href="${SITE}/${u}/">\n`).join('') + `<link rel="alternate" hreflang="x-default" href="${SITE}/${TOPICS[topic].en}/">\n` : '');
+  const langLinks = slug => { const t = topicOfEnglish(slug); return t ? `<p class="xp-seo-intro">Also in: ${i18nPages.filter(p => p.topic === t).map(p => `<a href="/${p.slug}/" hreflang="${p.lang}" lang="${p.lang}">${p.t.name}</a>`).join(', ')}</p>` : ''; };
+  const WHERE = ['Can I use these offers outside the United States?', 'Often, yes. DevDeals is open to everyone, and many providers accept sign-ups from most countries. Each provider sets its own country rules, so check the official page before you sign up. When we know an offer is limited to one country, its page says so.'];
   const seoBlock = (label, list, s) => `
   <section class="xp-seo" aria-labelledby="xp-seo-h">
     <h2 id="xp-seo-h">${esc(label)}</h2>
@@ -167,8 +173,8 @@ export async function buildGlassPages(root, data) {
     const title = s ? s.title(count(c.id)) : `${c.label}: ${count(c.id)} free developer deals · DevDeals`;
     const desc = `${(s ? s.blurb : copy.lede.replace(/<[^>]+>/g, ''))} ${count(c.id)} deals, checked ${data.updated}.`.slice(0, 300);
     const list = sortForList(data.deals.filter(d => d.cat === c.id));
-    const ss = s || { intro: c.blurb };
-    catPages.push([c.slug, title, desc, c, { h1: s?.h1, blurb: s?.blurb, seo: seoBlock(`All ${list.length} ${c.label.toLowerCase()} deals`, list, ss), ld: pageLd(c.slug, s?.h1 || c.label, list, ss) }]);
+    const ss = s ? { ...s, faq: [...(s.faq || []), WHERE] } : { intro: c.blurb };
+    catPages.push([c.slug, title, desc, c, { h1: s?.h1, blurb: s?.blurb, seo: seoBlock(`All ${list.length} ${c.label.toLowerCase()} deals`, list, ss) + langLinks(c.slug), ld: pageLd(c.slug, s?.h1 || c.label, list, ss) }]);
   }
 
   // /explore/: sidebar + compact grid over every deal (app.js runs it in explore mode)
@@ -190,15 +196,14 @@ export async function buildGlassPages(root, data) {
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:site" content="@wojakthedev">
 <meta property="og:site_name" content="DevDeals">
-<meta property="og:locale" content="en_US">
 <meta property="og:image" content="https://devdeals.site/og-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="DevDeals: free AI credits, open models and dev perks in one store">
 <meta name="twitter:image" content="https://devdeals.site/og-image.png">
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
-<link rel="canonical" href="${SITE}/${slug}/">
-<meta property="og:url" content="${SITE}/${slug}/">
+<link rel="canonical" href="${SITE}/${x.canon || slug}/">
+${hreflang(topicOfEnglish(slug))}<meta property="og:url" content="${SITE}/${slug}/">
 <link rel="icon" href="/favicon.ico" sizes="48x48">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="/favicon-96.png" type="image/png" sizes="96x96">
@@ -264,9 +269,22 @@ ${x.seo || ''}
 ${footless}</body>
 </html>
 `;
+  // The store page carries its own readable text: every category with its best offers.
+  const storeTop = data.cats.map(c => ({ c, l: sortForList(data.deals.filter(d => d.cat === c.id)) })).filter(x => x.l.length);
+  const storeFaq = [['What can I find in the store?', `${data.deals.length} offers in ${data.cats.length} categories: ${data.cats.map(c => c.label).join(', ')}.`],
+    ['Do I need an account?', 'No. Browse and filter everything for free. You sign up only with the provider whose offer you want.'],
+    ['Which deals need no credit card?', `${data.deals.filter(d => d.card === false).length} offers are marked "No card needed". Turn on that filter to see only those.`], WHERE];
+  const storeSeo = `
+  <section class="xp-seo" aria-labelledby="xp-seo-h">
+    <h2 id="xp-seo-h">Developer deals by category</h2>
+    <p class="xp-seo-intro">The full DevDeals catalogue: free plans, credits, trials, open models and discounts for developers and students around the world.</p>
+    ${storeTop.map(({ c, l }) => `<h2><a href="/${c.slug}/">${esc(c.label)}</a> (${l.length})</h2><ul class="xp-seo-list">${l.slice(0, 9).map(d => `<li><a href="/${d.slug}">${esc(d.name)}</a> <span>${esc([d.value, d.valueNote].filter(Boolean).join(' '))}</span></li>`).join('')}</ul>`).join('\n    ')}
+    <h2>Questions</h2><div class="dp-faq">${storeFaq.map(([q, a]) => `<details><summary>${esc(q)}</summary><p>${esc(a)}</p></details>`).join('')}</div>
+  </section>`;
   const pages = [
-    ['explore', xTitle, xDesc],
-    ['store', `The DevDeals store: all ${count('all')} free developer deals`, `Every free tier, credit grant, open model and perk we track, on one shelf. ${count('all')} deals, checked ${data.updated}.`],
+    // /explore/ and /store/ hold the same deals, so search engines get one address for both.
+    ['explore', xTitle, xDesc, null, { canon: 'store' }],
+    ['store', `The DevDeals store: all ${count('all')} free developer deals`, `Every free tier, credit grant, open model and perk we track, on one shelf. ${count('all')} deals, checked ${data.updated}.`, null, { seo: storeSeo, ld: pageLd('store', 'DevDeals store', storeTop.flatMap(x => x.l.slice(0, 9)), { faq: storeFaq }) }],
   ];
   {
     const list = sortForList(data.deals.filter(d => (d.tags || []).includes('uncensored')));
@@ -310,8 +328,23 @@ ${footless}</body>
           seo: seoBlock(`All ${list.length} Christmas deals for developers`, shown, s), ld: pageLd('christmas-deals', 'Christmas deals for developers', list, s) }]);
     }
   }
-  // Topic pages built from a tag: open source programs and one-time purchases.
+  // Topic pages built from a tag: country pages, open source programs and one-time purchases.
   for (const T of [
+    { slug: 'student-discounts-worldwide', tag: 'worldwide', cat: 'student', only: () => true, h1: 'Student discounts that work worldwide',
+      title: n => `Student Discounts Worldwide (${Y}): ${n} offers beyond the US`,
+      blurb: 'Student discounts and free software listed as open to students worldwide, not only in the US.',
+      intro: 'Student offers listed as available worldwide: AI tools, developer software, courses, design apps and cloud credits. Use this list if you study outside the United States, for example in India, Brazil, Indonesia, Nigeria, Pakistan, Germany or Mexico. You still need to prove you are a student, and a provider can leave out some countries, so check its page first.',
+      faq: l => [['Which student discounts work outside the US?', l.slice(0, 12).map(d => d.name).join('; ') + '. All of them are listed as worldwide.'],
+        ['What if my university email does not end in .edu?', 'Many programs accept other academic domains, such as .ac.uk, .ac.in or .edu.br. If yours is not recognized, look for an option to upload a student ID or an enrollment letter.'],
+        ['How do companies check that I am a student?', 'Usually with a school email, or through SheerID, UNiDAYS, Student Beans or GitHub Education.'],
+        ['Does worldwide mean every country?', 'Not always. Sanctions, payment methods and local rules can exclude some places. The official page has the final word.']] },
+    { slug: 'student-discounts-india', tag: 'india', cat: 'student', only: () => true, h1: 'Student discounts in India',
+      title: n => `Student Discounts in India (${Y}): ${n} offers for Indian students`,
+      blurb: 'Student offers made for India: AI plans, flights, trains, shopping, food and days out.',
+      intro: 'Student offers listed for India, from AI plans and design software to flights, trains, shopping, cinemas and restaurants. Most ask for a college ID or a college email. For developer tools that also work in India, see the worldwide student list.',
+      faq: l => [['Which companies give student discounts in India?', l.map(d => `${d.name} (${[d.value, d.valueNote].filter(Boolean).join(' ')})`).join('; ') + '.'],
+        ['What proof do I need?', 'Usually a valid college ID card or a college email address. Airlines often check the ID at the airport, so carry it with you.'],
+        ['Can Indian students get the GitHub Student Developer Pack?', 'Yes. GitHub Education accepts students from India with a school email or proof of enrollment.']] },
     { slug: 'open-source-programs', tag: 'open-source', cat: 'perk', only: d => d.cat === 'perk', h1: 'Free software for open source projects',
       title: n => `Free Software for Open Source Projects (${Y}): ${n} programs · DevDeals`,
       blurb: 'Programs that give open source maintainers free AI plans, hosting, CI, monitoring and security tools.',
@@ -367,6 +400,14 @@ ${footless}</body>
   // AEO: short, factual Q&A per deal, built only from the deal's own data
   const brandN = {}; for (const d of data.deals) brandN[d.brand] = (brandN[d.brand] || 0) + 1;
   const sent = x => { x = String(x || '').replace(/\s+/g, ' ').trim(); return x && !/[.!?)]$/.test(x) ? x + '.' : x; };
+  // Country scope, only where the deal data states it.
+  const where = d => {
+    const p = d.perks || [], one = { 'US only': 'the United States', US: 'the United States', India: 'India', 'India only': 'India', UK: 'the United Kingdom', Canada: 'Canada', 'Bangladesh only': 'Bangladesh', 'Mexico only': 'Mexico', 'US, CA': 'the United States and Canada' };
+    if (p.includes('Worldwide')) return 'It is listed as available worldwide. Some countries can still be excluded, so check the official page.';
+    const k = p.find(x => one[x]); if (k) return `It is listed for ${one[k]}. In other countries, check the official page first.`;
+    if (p.some(x => /^Limited Countries/.test(x))) return 'It is limited to certain countries. The official page has the current list.';
+    return '';
+  };
   const quickQA = d => {
     const host = hostOf(d.url), p = sent(d.pitch);
     const v = [d.value, d.valueNote].filter(Boolean).join(', ');
@@ -387,6 +428,7 @@ ${footless}</body>
     else if (d.card === true) qs.push([`Do I need a credit card for ${d.name}?`, `Yes. ${d.brand} asks for a payment card to claim it.`]);
     if ((d.steps || []).length) qs.push([`How do I get ${d.name}?`, d.steps.map((x, i) => `${i + 1}. ${sent(x)}`).join(' ') + (host ? ` Official site: ${host}.` : '')]);
     if ((d.perks || []).length) qs.push([`What do you get with ${d.name}?`, sent(d.perks.join(', '))]);
+    const w = where(d); if (w) qs.push([`Where is ${d.name} available?`, w]);
     if (d.code) qs.push([`What is the ${d.brand} code?`, `Use code ${d.code}${host ? ` on ${host}` : ''}.`]);
     if (d.expires) qs.push([`When does ${d.name} end?`, `It is listed as ending ${fmt(d.expires)}.`]);
     return qs;
@@ -418,7 +460,7 @@ ${footless}</body>
     const end = `Checked ${fmt(checked(d))}.`;
     const mid = d.cat === 'startup' ? 'Who qualifies and how to apply.' : d.cat === 'student' ? 'How to verify and claim it.' : 'What you get and how to claim it.';
     let out = pitchN[d.pitch] > 1 ? `${d.name}: ${sent(d.pitch)}` : sent(d.pitch);
-    for (const x of [d.card === false ? 'No card needed.' : '', mid, end]) if (x && (out + ' ' + x).length <= 160) out += ' ' + x;
+    for (const x of [(d.perks || []).includes('Worldwide') ? 'Open worldwide.' : '', d.card === false ? 'No card needed.' : '', mid, end]) if (x && (out + ' ' + x).length <= 160) out += ' ' + x;
     return out;
   };
   const pitchN = {}; for (const d of data.deals) pitchN[d.pitch] = (pitchN[d.pitch] || 0) + 1;
@@ -488,7 +530,6 @@ const desc = dealDesc(d);
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:site" content="@wojakthedev">
 <meta property="og:site_name" content="DevDeals">
-<meta property="og:locale" content="en_US">
 <meta property="og:image" content="https://devdeals.site/og-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -601,6 +642,7 @@ ${tail}</body>
     ['Does DevDeals earn money from the links?', 'Almost all links are plain links with no tracking or referral. The one exception is the Hostinger coupon DEVDEALS, a referral code that supports the site and gives you 20% off.'],
     ['How do I suggest a deal or report a dead one?', 'Send it to @wojakthedev on X or the WojakDevAI Telegram channel with the official link.']
   ];
+  aboutFaq.push(WHERE);
   const aboutUrl = `${SITE}/about/`;
   const aboutLd = { '@context': 'https://schema.org', '@graph': [
     { '@type': 'AboutPage', '@id': aboutUrl + '#page', url: aboutUrl, name: 'About DevDeals', inLanguage: 'en', dateModified: data.updated,
@@ -611,7 +653,7 @@ ${tail}</body>
   const aboutTitle = 'About DevDeals: who checks the deals and how';
   const aboutDesc = `DevDeals lists ${nDeals} free AI credits, open models and developer deals, each checked against the official provider. Who runs it, how deals are checked and how to suggest one.`;
   await mkdir(path.join(pub, 'about'), { recursive: true });
-  await writeFile(path.join(pub, 'about', 'index.html'), `<!doctype html>
+  const aboutHead = `<!doctype html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
@@ -638,13 +680,13 @@ ${tail}</body>
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&family=Inter+Tight:wght@400;500;600;700;800&display=swap">
 <link rel="stylesheet" href="/css/glass.css">
-<script type="application/ld+json">${JSON.stringify(aboutLd).replace(/</g, '\\u003c')}</script>
 <script>window.DD_SITE = 'glass';</script>
 <script src="/data/deals.js" defer></script>
 <script src="/js/core.js" defer></script>
 <script src="/js/app.js" defer></script>
 <script src="/js/gate.js" defer></script>
-</head>
+</head>`;
+  await writeFile(path.join(pub, 'about', 'index.html'), `${aboutHead.replace('</head>', () => `<script type="application/ld+json">${JSON.stringify(aboutLd).replace(/</g, '\\u003c')}</script>\n</head>`)}
 <body class="is-deal is-about">
 ${bg}
 ${header}
@@ -670,11 +712,49 @@ ${tail}</body>
 </html>
 `);
 
+  // Landing pages in other languages (scripts/glass-i18n.mjs).
+  for (const p of i18nPages) {
+    const list = sortForList(data.deals.filter(TOPICS[p.topic].pick)), t = p.t;
+    const n = { all: list.length, nocard: list.filter(d => d.card === false).length };
+    const title = p.title(n.all, Y), desc = p.desc(n.all), faq = p.faq(n), url = `${SITE}/${p.slug}/`;
+    const head = aboutHead.replace('<html lang="en">', `<html lang="${p.lang}">`).replaceAll(esc(aboutTitle), esc(title)).replaceAll(esc(aboutDesc), esc(desc)).replaceAll(aboutUrl, url)
+      .replace('</head>', `${hreflang(p.topic)}<script type="application/ld+json">${JSON.stringify({ '@context': 'https://schema.org', '@graph': [
+        { '@type': 'CollectionPage', name: p.h1, url, inLanguage: p.lang, isPartOf: { '@id': `${SITE}/#site` }, mainEntity: { '@type': 'ItemList', numberOfItems: list.length, itemListElement: list.slice(0, 100).map((d, i) => ({ '@type': 'ListItem', position: i + 1, name: d.name, url: `${SITE}/${d.slug}` })) } }, ldFaq(faq)] }).replace(/</g, '\\u003c')}</script>\n</head>`);
+    await mkdir(path.join(pub, p.slug), { recursive: true });
+    await writeFile(path.join(pub, p.slug, 'index.html'), `${head}
+<body class="is-deal is-about">
+${bg}
+${header}
+<main class="about" id="about">
+  <nav class="xp-crumbs dp-crumbs" aria-label="Breadcrumb"><a href="/">DevDeals</a><span aria-hidden="true">/</span><b>${esc(p.h1)}</b></nav>
+  <article class="about-card">
+    <h1>${esc(p.h1)}</h1>
+    <p class="about-lead">${esc(p.lead)}</p>
+    <h2 class="dp-h">${esc(t.list)}</h2>
+    <ul class="dp-list">${list.map(d => `<li><span><a href="/${d.slug}">${esc(d.name)}</a>: ${esc([t.kinds[d.kind], amount(d), d.card === false ? t.card : ''].filter(Boolean).join(' · '))}</span></li>`).join('')}</ul>
+    <p><a href="/${TOPICS[p.topic].en}/" hreflang="en">${esc(t.all.replace('{n}', count(data.cats.find(c => c.slug === TOPICS[p.topic].en).id)))}</a></p>
+    <h2 class="dp-h">${esc(p.how[0])}</h2>
+    <p>${esc(p.how[1])}</p>
+    <h2 class="dp-h">${esc(t.faq)}</h2>
+    <div class="dp-faq">${faq.map(([q, a], i) => `<details${i < 2 ? ' open' : ''}><summary>${esc(q)}</summary><p>${esc(a)}</p></details>`).join('')}</div>
+    <p>${esc(t.note)}<time datetime="${esc(data.updated)}">${esc(data.updated)}</time>.</p>
+    <p>${[['en', TOPICS[p.topic].en, 'English'], ...i18nPages.filter(q => q.topic === p.topic && q !== p).map(q => [q.lang, q.slug, q.t.name])].map(([l, u, nm]) => `<a href="/${u}/" hreflang="${l}" lang="${l}">${nm}</a>`).join(' · ')}</p>
+  </article>
+</main>
+${tail}</body>
+</html>
+`);
+  }
+
   // sitemap.xml for every page on devdeals.site
   const latest = data.deals.reduce((m, d) => (d.added > m ? d.added : m), data.updated);
   const mod = Object.fromEntries(data.deals.map(d => ['/' + d.slug, checked(d)]));
-  for (const u of ['/', '/explore/', '/store/', '/perks/', '/christmas-deals/', '/open-source-programs/', '/lifetime-deals/', '/startups/']) mod[u] = latest;
-  const urls = ['/', '/explore/', '/store/', '/about/', ...catPages.map(p => `/${p[0]}/`), ...data.deals.map(d => '/' + d.slug)];
+  for (const u of ['/', '/explore/', '/store/', '/perks/', '/christmas-deals/', '/open-source-programs/', '/lifetime-deals/', '/startups/', '/student-discounts-worldwide/', '/student-discounts-india/', '/students/', '/ai-apis/', '/hosting/']) mod[u] = latest;
+  // The sitemap lists the pages with enough of their own content. Short listings stay live and linked from
+  // their category page; add detail to a deal and it joins the sitemap on the next build.
+  const words = x => String(x || '').split(/\s+/).filter(Boolean).length;
+  const strong = d => d.hot || d.premium || d.qa || d.seoTitle || SEARCHED.has(d.slug) || words([d.pitch, d.details, ...(d.perks || []), ...(d.steps || [])].join(' ')) >= 60;
+  const urls = ['/', '/store/', '/about/', ...catPages.map(p => `/${p[0]}/`), ...i18nPages.map(p => `/${p.slug}/`), ...data.deals.filter(strong).map(d => '/' + d.slug)];
   await writeFile(path.join(pub, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 ${urls.map(u => `  <url><loc>${SITE}${u}</loc><lastmod>${mod[u] || data.updated}</lastmod></url>`).join('\n')}
@@ -700,6 +780,9 @@ Each deal page lives at ${SITE}/<deal-slug> and links only to the provider's off
 - [Christmas deals for developers](${SITE}/christmas-deals/): holiday 2026 sales with promo codes and end dates
 - [Free software for open source projects](${SITE}/open-source-programs/): AI plans, hosting, CI and security tools for maintainers
 - [Lifetime software deals](${SITE}/lifetime-deals/): developer tools with a one-time price
+- [Student discounts worldwide](${SITE}/student-discounts-worldwide/): student offers open outside the US
+- [Student discounts in India](${SITE}/student-discounts-india/): offers for Indian students
+${i18nPages.map(p => `- [${p.h1} (${p.t.name})](${SITE}/${p.slug}/)`).join('\n')}
 - [About DevDeals](${SITE}/about/): who runs the site and how deals are checked
 - [Sitemap](${SITE}/sitemap.xml): every URL on the site
 - [Full deal list for LLMs](${SITE}/llms-full.txt): every deal as one markdown line

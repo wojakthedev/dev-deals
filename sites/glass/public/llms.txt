@@ -13,6 +13,17 @@ Each deal page lives at https://devdeals.site/<deal-slug> and links only to the 
 - [Christmas deals for developers](https://devdeals.site/christmas-deals/): holiday 2026 sales with promo codes and end dates
 - [Free software for open source projects](https://devdeals.site/open-source-programs/): AI plans, hosting, CI and security tools for maintainers
 - [Lifetime software deals](https://devdeals.site/lifetime-deals/): developer tools with a one-time price
+- [Student discounts worldwide](https://devdeals.site/student-discounts-worldwide/): student offers open outside the US
+- [Student discounts in India](https://devdeals.site/student-discounts-india/): offers for Indian students
+- [API de IA gratis (Español)](https://devdeals.site/es/api-ia-gratis/)
+- [IA gratis para estudiantes (Español)](https://devdeals.site/es/ia-gratis-para-estudiantes/)
+- [Hosting gratis para desarrolladores (Español)](https://devdeals.site/es/hosting-gratis/)
+- [API de IA grátis (Português)](https://devdeals.site/pt/api-ia-gratis/)
+- [IA grátis para estudantes (Português)](https://devdeals.site/pt/ia-gratis-para-estudantes/)
+- [Hospedagem grátis para desenvolvedores (Português)](https://devdeals.site/pt/hospedagem-gratis/)
+- [API IA gratuite (Français)](https://devdeals.site/fr/api-ia-gratuite/)
+- [Kostenlose KI-API (Deutsch)](https://devdeals.site/de/kostenlose-ki-api/)
+- [API AI gratis (Bahasa Indonesia)](https://devdeals.site/id/api-ai-gratis/)
 - [About DevDeals](https://devdeals.site/about/): who runs the site and how deals are checked
 - [Sitemap](https://devdeals.site/sitemap.xml): every URL on the site
 - [Full deal list for LLMs](https://devdeals.site/llms-full.txt): every deal as one markdown line

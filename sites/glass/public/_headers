@@ -30,3 +30,7 @@
 
 /logos/*
   Cache-Control: public, max-age=604800
+
+# Keep the pages.dev copy out of search; devdeals.site is the real address.
+https://devdeals.pages.dev/*
+  X-Robots-Tag: noindex
