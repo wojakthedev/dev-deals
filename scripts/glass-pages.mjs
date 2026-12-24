@@ -147,10 +147,13 @@ export async function buildGlassPages(root, data) {
   const hreflang = topic => (topic ? alternates(topic).map(([l, u]) => `<link rel="alternate" hreflang="${l}" href="${SITE}/${u}/">\n`).join('') + `<link rel="alternate" hreflang="x-default" href="${SITE}/${TOPICS[topic].en}/">\n` : '');
   const langLinks = slug => { const t = topicOfEnglish(slug); return t ? `<p class="xp-seo-intro">Also in: ${i18nPages.filter(p => p.topic === t).map(p => `<a href="/${p.slug}/" hreflang="${p.lang}" lang="${p.lang}">${p.t.name}</a>`).join(', ')}</p>` : ''; };
   const WHERE = ['Can I use these offers outside the United States?', 'Often, yes. DevDeals is open to everyone, and many providers accept sign-ups from most countries. Each provider sets its own country rules, so check the official page before you sign up. When we know an offer is limited to one country, its page says so.'];
+  const cardWord = d => (d.kind === 'discount' ? 'Paid offer' : d.card === false ? 'No' : d.card === true ? 'Yes' : 'Check the provider');
+  const cmpTable = (rows, cap) => `<div class="cmp"><table><caption>${esc(cap)}</caption><thead><tr><th scope="col">Offer</th><th scope="col">Value</th><th scope="col">What you get</th><th scope="col">Card needed</th></tr></thead><tbody>${rows.map(d => `<tr><th scope="row"><a href="/${d.slug}">${esc(d.name)}</a></th><td>${esc([d.value, d.valueNote].filter(Boolean).join(' '))}</td><td>${esc(d.pitch)}</td><td>${cardWord(d)}</td></tr>`).join('')}</tbody></table></div>`;
   const seoBlock = (label, list, s) => `
   <section class="xp-seo" aria-labelledby="xp-seo-h">
     <h2 id="xp-seo-h">${esc(label)}</h2>
     <p class="xp-seo-intro">${esc(s.intro)}</p>
+    ${list.length > 5 ? cmpTable(list.slice(0, 15), `Top ${Math.min(15, list.length)} compared`) : ''}
     <ul class="xp-seo-list">${list.map(d => `<li><a href="/${d.slug}">${esc(d.name)}</a> <span>${esc([d.value, d.valueNote].filter(Boolean).join(' '))}</span></li>`).join('')}</ul>
     ${s.faq ? `<h2>Questions</h2><div class="dp-faq">${s.faq.map(([q, a]) => `<details><summary>${esc(q)}</summary><p>${esc(a)}</p></details>`).join('')}</div>` : ''}
   </section>`;
@@ -330,6 +333,29 @@ ${footless}</body>
   }
   // Topic pages built from a tag: country pages, open source programs and one-time purchases.
   for (const T of [
+    { slug: 'free-ai-api-no-credit-card', tag: 'api-no-card', cat: 'ai-api', only: () => true, h1: 'Free AI APIs with no credit card',
+      title: n => `Free AI API, No Credit Card (${Y}): ${n} options compared · DevDeals`,
+      blurb: 'AI and LLM APIs you can start using without adding a payment card, with the free limit of each one.',
+      intro: 'You can use an AI API for free without a credit card. The Gemini API free tier, GroqCloud, OpenRouter $0 models, NVIDIA NIM, Cloudflare Workers AI and the Cohere trial key all let you start with an account only, and Pollinations and OVHcloud AI Endpoints work without a key. The table shows what each one gives you.',
+      faq: l => [['Which AI API is free without a credit card?', l.slice(0, 10).map(d => d.name).join('; ') + `. This page lists ${l.length} in total.`],
+        ['Can I use an AI API without any API key?', 'Yes, for light use. Pollinations and the anonymous tier of OVHcloud AI Endpoints both work without a key, with rate limits.'],
+        ['Which free tiers give a fixed amount?', l.filter(d => /\d/.test(d.value) && !/^\$/.test(d.value)).slice(0, 10).map(d => `${d.name}: ${d.value} ${d.valueNote || ''}`.trim()).join('; ') + '.'],
+        ['Will I be charged if I pass the limit?', 'Without a card on file there is normally nothing to charge, so requests fail until the limit resets. Read the provider\'s billing page before you add a card.']] },
+    { slug: 'free-hosting-no-credit-card', tag: 'hosting-no-card', cat: 'stack', only: () => true, h1: 'Free hosting with no credit card',
+      title: n => `Free Hosting, No Credit Card (${Y}): ${n} plans compared · DevDeals`,
+      blurb: 'Free hosting, database and backend plans you can start without a payment card.',
+      intro: 'You can host a project for free without a credit card. For websites, start with Cloudflare Workers & Pages, Vercel Hobby or Netlify Free. For a database, look at Supabase, Neon, Turso or a MongoDB Atlas M0 cluster. The table shows what each free plan includes.',
+      faq: l => [['Where can I host a website for free without a credit card?', 'Cloudflare Workers & Pages, Vercel Hobby and Netlify Free all let you deploy without a card. Vercel Hobby is for personal, non-commercial projects.'],
+        ['Is there a free database without a credit card?', 'Yes. Supabase, Neon, Turso and MongoDB Atlas M0 all have free plans you can start without a card.'],
+        ['Which plans are on this list?', l.map(d => d.name).join('; ') + '.'],
+        ['What about free servers and VPS?', 'See the free servers page. Many free virtual machines from large clouds ask for a card to verify you.']] },
+    { slug: 'startup-programs-for-bootstrapped-startups', tag: 'bootstrapped', cat: 'startup', only: () => true, h1: 'Startup programs for bootstrapped startups',
+      title: n => `Startup Credits Without VC Funding (${Y}): ${n} programs · DevDeals`,
+      blurb: 'Startup credit programs whose own pages say you can apply without an investor or accelerator.',
+      intro: 'You do not need venture capital to get startup credits. These programs say on their own pages that bootstrapped or self-funded companies can apply. Amounts and rules differ, so open each page before you apply.',
+      faq: l => [['Which startup programs accept bootstrapped startups?', l.map(d => `${d.name} (${[d.value, d.valueNote].filter(Boolean).join(' ')})`).join('; ') + '.'],
+        ['Can I get AWS credits without an investor?', 'Yes. AWS Activate has a smaller package for self-funded founders. Larger amounts need a code from an accelerator, investor or other Activate Provider.'],
+        ['What should I prepare before applying?', 'A working website, a work email on your own domain, your company\'s founding date and a short description of what you are building.']] },
     { slug: 'student-discounts-worldwide', tag: 'worldwide', cat: 'student', only: () => true, h1: 'Student discounts that work worldwide',
       title: n => `Student Discounts Worldwide (${Y}): ${n} offers beyond the US`,
       blurb: 'Student discounts and free software listed as open to students worldwide, not only in the US.',
@@ -410,7 +436,7 @@ ${footless}</body>
   };
   const quickQA = d => {
     const host = hostOf(d.url), p = sent(d.pitch);
-    const v = [d.value, d.valueNote].filter(Boolean).join(', ');
+    const v = [d.value, d.valueNote].filter(Boolean).join(/^(off|free|in|for|per|to)\b/i.test(d.valueNote || '') ? ' ' : ', ');
     const q1 = d.kind === 'discount' ? `How much is the ${brandN[d.brand] === 1 ? d.brand : d.name} discount?`
       : brandN[d.brand] === 1 && !/\bfree\b/i.test(d.brand) ? `Is ${d.brand} free?`
       : /\bfree\b/i.test(d.name) ? `What does ${d.name} give you?` : `Is ${d.name} free?`;
@@ -466,6 +492,29 @@ ${footless}</body>
   const pitchN = {}; for (const d of data.deals) pitchN[d.pitch] = (pitchN[d.pitch] || 0) + 1;
   const byBrand = {}; for (const d of data.deals) (byBrand[d.brand] ||= []).push(d);
   const packDeals = data.deals.filter(d => d.cat === 'student' && /education\.github\.com\/pack/.test(d.url));
+  // Similar offers: shared words weighted by how rare they are, inside the same category.
+  const toks = d => [...new Set([...(d.perks || []), ...(d.tags || []), d.name, d.pitch].join(' ').toLowerCase().match(/[a-z][a-z0-9+.#-]{2,}/g) || [])].filter(w => !/^(free|the|and|for|with|your|you|plan|from|new|students?|all|tier|get|any|one|that|are|can|worldwide)$/.test(w));
+  const tk = new Map(data.deals.map(d => [d.id, toks(d)])), df = {}, idx = {};
+  for (const d of data.deals) for (const w of tk.get(d.id)) { df[w] = (df[w] || 0) + 1; (idx[d.cat + ' ' + w] ||= []).push(d); }
+  const today0 = new Date().toISOString().slice(0, 10), live = d => !(d.expires && d.expires < today0);
+  const similar = d => {
+    const sc = new Map();
+    for (const w of tk.get(d.id)) if (df[w] < 400) for (const x of idx[d.cat + ' ' + w]) if (x !== d && live(x)) sc.set(x, (sc.get(x) || 0) + Math.log(data.deals.length / df[w]));
+    return [...sc].sort((a, b) => b[1] - a[1] || rank(b[0]) - rank(a[0])).map(x => x[0]);
+  };
+  // Six closest offers plus the next two in the category, so every page is linked from others.
+  const relatedTo = d => {
+    const all = byCat[d.cat] || [], i = all.indexOf(d), ring = [];
+    for (let k = 1; k < all.length && ring.length < 2; k++) { const x = all[(i + k) % all.length]; if (live(x)) ring.push(x); }
+    return [...new Set([...similar(d).filter(x => !ring.includes(x)).slice(0, 6), ...ring, ...all.filter(x => x !== d && live(x))])].slice(0, 8);
+  };
+  const factsHtml = d => {
+    const rows = [['Offer', [d.value, d.valueNote].filter(Boolean).join(' ')], ['Type', (data.kinds && data.kinds[d.kind]) || ''], ['Credit card', d.kind === 'discount' ? 'Paid offer, you pay the reduced price' : d.card === false ? 'Not needed' : d.card === true ? 'Required' : 'Not stated, check the provider'],
+      ['Available in', where(d) ? where(d).replace(/^It is (listed (as available|for) ?|limited to )/, '').replace(/^./, c => c.toUpperCase()) : ''], ['Code', d.code || ''], ['Ends', d.expires ? fmt(d.expires) : ''], ['Official site', hostOf(d.url)], ['Last checked', fmt(checked(d))]].filter(x => x[1]);
+    return `<h2 class="dp-h">At a glance</h2><div class="cmp cmp-facts"><table><tbody>${rows.map(([a, b]) => `<tr><th scope="row">${a}</th><td>${esc(b)}</td></tr>`).join('')}</tbody></table></div>`;
+  };
+  const compareHtml = d => { const l = similar(d).slice(0, 4); return l.length > 1 && d.kind !== 'open' ? `<h2 class="dp-h">${esc(d.name)} vs similar offers</h2>${cmpTable([d, ...l], `${d.name} next to ${l.length} similar offers on DevDeals`)}` : ''; };
+  const restOf = d => { const a = String(d.details || '').trim(), b = String(d.pitch || '').trim().replace(/[.…!]+$/, ''); return b && a.toLowerCase().startsWith(b.toLowerCase()) ? a.slice(b.length).replace(/^[\s.…!,;:-]+/, '') : a; };
   const isPack = d => /student developer pack/i.test(d.name);
   const moreBlock = d => {
     const li = x => `<li><span><a href="/${x.slug}">${esc(x.name)}</a> (${esc([x.value, x.valueNote].filter(Boolean).join(' '))})</span></li>`;
@@ -487,13 +536,13 @@ ${footless}</body>
 const desc = dealDesc(d);
     const url = `${SITE}/${d.slug}`;
     const tags = [kind && `<span class="tag">${esc(kind)}</span>`,
-      d.card === false ? '<span class="tag ok">No card needed</span>' : d.card === true ? '<span class="tag">Card required</span>' : '<span class="tag">Card: check the provider</span>',
+      d.card === false ? '<span class="tag ok">No card needed</span>' : d.card === true ? '<span class="tag">Card required</span>' : d.kind === 'discount' ? '<span class="tag">Paid offer</span>' : '<span class="tag">Card: check the provider</span>',
       d.expires && `<span class="tag">Ends ${esc(fmt(d.expires))}</span>`,
       xmas && '<a class="tag" href="/christmas-deals/">All Christmas deals</a>',
       d.cat === 'perk' && (d.tags || []).includes('open-source') && '<a class="tag" href="/open-source-programs/">All open source programs</a>',
       (d.tags || []).includes('lifetime') && '<a class="tag" href="/lifetime-deals/">All lifetime deals</a>',
       d.isNew && '<span class="tag new">New this week</span>'].filter(Boolean).join('');
-    const related = (byCat[d.cat] || []).filter(x => x.id !== d.id).slice(0, 8);
+    const related = relatedTo(d);
     const qa = quickQA(d);
     const ld = {
       '@type': 'BreadcrumbList',
@@ -571,13 +620,15 @@ ${header}
       <div class="sh-price"><b>${esc(d.value)}</b><span>${esc(d.valueNote || '')}</span></div>
       <p class="sh-pitch">${esc(d.pitch)}</p>
       <div class="sh-tags">${tags}</div>
-      <p class="sh-details">${esc(d.details)}</p>
+      ${restOf(d).length > 3 ? `<p class="sh-details">${esc(/^[a-z]/.test(restOf(d)) ? d.details : restOf(d))}</p>` : ''}
+      ${factsHtml(d)}
       ${(d.perks || []).length ? `<h2 class="dp-h">What you get</h2><ul class="dp-perks">${d.perks.map(p => `<li>${esc(p)}</li>`).join('')}</ul>` : ''}
       <h2 class="dp-h">How to claim</h2>
       <ol class="sh-steps">${(d.steps || []).map(x => `<li>${esc(x)}</li>`).join('')}</ol>
       ${d.code ? `<div class="sh-code"><span>Code</span><code>${esc(d.code)}</code><button type="button" class="btn btn-glass btn-sm" data-action="copy-code" data-code="${esc(d.code)}">Copy</button></div>` : ''}
       <section class="dp-qa" aria-label="Quick answers"><h2 class="dp-h">Quick answers</h2><div class="dp-faq">${qa.map(([q, a], i) => `<details${i === 0 ? ' open' : ''}><summary>${esc(q)}</summary><p>${esc(a)}</p></details>`).join('')}</div></section>
       ${runHtml(d)}
+      ${compareHtml(d)}
       ${moreBlock(d)}
       <p class="sh-src">${d.src ? `Source: <a href="${esc(safe(d.srcUrl || d.url))}" target="_blank" rel="noopener">${esc(d.src)}</a> · ` : ''}checked <time datetime="${esc(checked(d))}">${esc(fmt(checked(d)))}</time></p>
       <div class="sh-actions">
@@ -587,7 +638,7 @@ ${header}
     </div>
   </article>
 ${related.length ? `  <section class="dp-more" aria-labelledby="dp-more-h">
-    <header class="dp-more-head"><h2 id="dp-more-h">More <em>${esc(c.label)}</em></h2><a class="btn btn-glass btn-sm" href="/${c.slug}/">See all ${(byCat[d.cat] || []).length}</a></header>
+    <header class="dp-more-head"><h2 id="dp-more-h">Similar <em>${esc(c.label)}</em></h2><a class="btn btn-glass btn-sm" href="/${c.slug}/">See all ${(byCat[d.cat] || []).length}</a></header>
     <ul class="dp-rel">${related.map(x => `
       <li><a href="/${x.slug}" style="${vars(x)}"><span class="dp-rel-ico">${icon(x, 22)}</span><span class="dp-rel-t"><b>${esc(x.name)}</b><small>${esc(x.brand)}</small></span><span class="dp-rel-v">${esc(x.value)}</span></a></li>`).join('')}
     </ul>
@@ -642,7 +693,9 @@ ${tail}</body>
     ['Does DevDeals earn money from the links?', 'Almost all links are plain links with no tracking or referral. The one exception is the Hostinger coupon DEVDEALS, a referral code that supports the site and gives you 20% off.'],
     ['How do I suggest a deal or report a dead one?', 'Send it to @wojakthedev on X or the WojakDevAI Telegram channel with the official link.']
   ];
-  aboutFaq.push(WHERE);
+  aboutFaq.push(WHERE, ['Is devdeals.site legit?', 'DevDeals is a free directory. It does not sell anything, take payments or ask for a password or card. Each deal links to the official provider, and you sign up there. The site launched in December 2026, so it is still new.'],
+    ['Is DevDeals connected to other sites with a similar name?', 'No. DevDeals is only at devdeals.site and is run by @wojakthedev. Other sites with similar names are separate.']);
+  const latest0 = data.deals.reduce((m, d) => (d.added > m ? d.added : m), data.updated);
   const aboutUrl = `${SITE}/about/`;
   const aboutLd = { '@context': 'https://schema.org', '@graph': [
     { '@type': 'AboutPage', '@id': aboutUrl + '#page', url: aboutUrl, name: 'About DevDeals', inLanguage: 'en', dateModified: data.updated,
@@ -712,6 +765,57 @@ ${tail}</body>
 </html>
 `);
 
+  // Statistics computed from the deal data on every build.
+  {
+    const all = data.deals.filter(live), pc = (a, b) => Math.round(a / b * 100) + '%', num = x => x.toLocaleString('en-US');
+    const known = all.filter(d => d.kind !== 'discount' && (d.card === true || d.card === false)), noCard = known.filter(d => d.card === false);
+    const st = all.filter(d => d.cat === 'student'), ww = st.filter(d => (d.perks || []).includes('Worldwide'));
+    const api = all.filter(d => d.cat === 'ai-api'), apiKnown = api.filter(d => d.card != null), apiNo = apiKnown.filter(d => d.card === false);
+    const sup = all.filter(d => d.cat === 'startup'), supVal = sup.map(d => d.usd || 0).filter(x => x > 0).sort((a, b) => a - b), med = supVal[Math.floor(supVal.length / 2)];
+    const kinds = Object.entries(data.kinds).map(([k, l]) => [l, all.filter(d => d.kind === k).length]).filter(x => x[1]).sort((a, b) => b[1] - a[1]);
+    const cats2 = data.cats.map(c => [c, all.filter(d => d.cat === c.id)]).sort((a, b) => b[1].length - a[1].length);
+    const pcts = st.map(d => +(/^-?(\d+)%$/.exec(d.value || '') || [])[1]).filter(Boolean).sort((a, b) => a - b), medPct = pcts[Math.floor(pcts.length / 2)];
+    const url = `${SITE}/developer-deals-statistics/`, title = `Free Developer Tools Statistics (${Y}): ${num(all.length)} offers analyzed`;
+    const desc = `How many free developer offers need a credit card, which types are most common and what startup and student programs give. Data from ${num(all.length)} offers.`;
+    const facts = [`DevDeals lists ${num(all.length)} live offers for developers and students in ${data.cats.length} categories.`,
+      `Of the ${num(known.length)} free offers, credits and programs where we know the card rule, ${pc(noCard.length, known.length)} (${num(noCard.length)}) can be started without a credit card.`,
+      `Among AI APIs with a known card rule, ${apiNo.length} of ${apiKnown.length} (${pc(apiNo.length, apiKnown.length)}) need no card.`,
+      `${kinds[0][0]} is the most common type of offer: ${num(kinds[0][1])} of ${num(all.length)} (${pc(kinds[0][1], all.length)}).`,
+      `The median startup program with a stated value is worth $${num(med)} (${supVal.length} programs).`,
+      `The median student discount is ${medPct}% (${pcts.length} offers with a percentage).`,
+      `${ww.length} of ${st.length} student offers (${pc(ww.length, st.length)}) are listed as available worldwide.`];
+    const faq = [['How many free developer tools need a credit card?', facts[1]], ['Do free AI APIs need a credit card?', facts[2]], ['How much are startup credits worth?', facts[4]], ['How big is a typical student discount?', facts[5]]];
+    const head = aboutHead.replaceAll(esc(aboutTitle), esc(title)).replaceAll(esc(aboutDesc), esc(desc)).replaceAll(aboutUrl, url)
+      .replace('</head>', () => `<script type="application/ld+json">${JSON.stringify({ '@context': 'https://schema.org', '@graph': [
+        { '@type': 'Article', headline: title, description: desc, url, inLanguage: 'en', dateModified: latest0, author: { '@type': 'Person', name: 'wojakthedev', url: 'https://x.com/wojakthedev' }, publisher: { '@id': `${SITE}/#org` } }, ldFaq(faq)] }).replace(/</g, '\\u003c')}</script>\n</head>`);
+    await mkdir(path.join(pub, 'developer-deals-statistics'), { recursive: true });
+    await writeFile(path.join(pub, 'developer-deals-statistics', 'index.html'), `${head}
+<body class="is-deal is-about">
+${bg}
+${header}
+<main class="about" id="about">
+  <nav class="xp-crumbs dp-crumbs" aria-label="Breadcrumb"><a href="/">DevDeals</a><span aria-hidden="true">/</span><b>Statistics</b></nav>
+  <article class="about-card">
+    <h1>Free developer tools in numbers</h1>
+    <p class="about-lead">${esc(facts[1])} These figures come from the DevDeals catalogue and update when the catalogue does. Latest update: <time datetime="${latest0}">${fmt(latest0)}</time>.</p>
+    <h2 class="dp-h">Key figures</h2>
+    <ul class="dp-list">${facts.map(f => `<li><span>${esc(f)}</span></li>`).join('')}</ul>
+    <h2 class="dp-h">Offers by category</h2>
+    <div class="cmp"><table><thead><tr><th scope="col">Category</th><th scope="col">Offers</th><th scope="col">No card needed</th><th scope="col">Card rule known</th></tr></thead><tbody>${cats2.map(([c, l]) => `<tr><th scope="row"><a href="/${c.slug}/">${esc(c.label)}</a></th><td>${l.length}</td><td>${l.filter(d => d.card === false).length}</td><td>${l.filter(d => d.kind !== 'discount' && d.card != null).length}</td></tr>`).join('')}</tbody></table></div>
+    <h2 class="dp-h">Offers by type</h2>
+    <div class="cmp"><table><thead><tr><th scope="col">Type</th><th scope="col">Offers</th><th scope="col">Share</th></tr></thead><tbody>${kinds.map(([l, n]) => `<tr><th scope="row">${esc(l)}</th><td>${n}</td><td>${pc(n, all.length)}</td></tr>`).join('')}</tbody></table></div>
+    <h2 class="dp-h">How this is counted</h2>
+    <p>We count every live offer in the DevDeals catalogue. This is a curated list, not a survey of the whole market. Discounts are purchases, so they are left out of the card percentages. So are ${num(all.filter(d => d.kind !== 'discount' && d.card == null).length)} offers where the card rule is not confirmed. Startup values are the maximum each program states.</p>
+    <p>You can quote these numbers with a link to this page.</p>
+    <h2 class="dp-h">FAQ</h2>
+    <div class="dp-faq">${faq.map(([q, a], i) => `<details${i < 2 ? ' open' : ''}><summary>${esc(q)}</summary><p>${esc(a)}</p></details>`).join('')}</div>
+  </article>
+</main>
+${tail}</body>
+</html>
+`);
+  }
+
   // Landing pages in other languages (scripts/glass-i18n.mjs).
   for (const p of i18nPages) {
     const list = sortForList(data.deals.filter(TOPICS[p.topic].pick)), t = p.t;
@@ -749,12 +853,12 @@ ${tail}</body>
   // sitemap.xml for every page on devdeals.site
   const latest = data.deals.reduce((m, d) => (d.added > m ? d.added : m), data.updated);
   const mod = Object.fromEntries(data.deals.map(d => ['/' + d.slug, checked(d)]));
-  for (const u of ['/', '/explore/', '/store/', '/perks/', '/christmas-deals/', '/open-source-programs/', '/lifetime-deals/', '/startups/', '/student-discounts-worldwide/', '/student-discounts-india/', '/students/', '/ai-apis/', '/hosting/']) mod[u] = latest;
+  for (const u of ['/', '/explore/', '/store/', '/perks/', '/christmas-deals/', '/open-source-programs/', '/lifetime-deals/', '/startups/', '/student-discounts-worldwide/', '/student-discounts-india/', '/students/', '/developer-deals-statistics/', '/free-ai-api-no-credit-card/', '/free-hosting-no-credit-card/', '/startup-programs-for-bootstrapped-startups/', '/ai-apis/', '/hosting/']) mod[u] = latest;
   // The sitemap lists the pages with enough of their own content. Short listings stay live and linked from
   // their category page; add detail to a deal and it joins the sitemap on the next build.
   const words = x => String(x || '').split(/\s+/).filter(Boolean).length;
   const strong = d => d.hot || d.premium || d.qa || d.seoTitle || SEARCHED.has(d.slug) || words([d.pitch, d.details, ...(d.perks || []), ...(d.steps || [])].join(' ')) >= 60;
-  const urls = ['/', '/store/', '/about/', ...catPages.map(p => `/${p[0]}/`), ...i18nPages.map(p => `/${p.slug}/`), ...data.deals.filter(strong).map(d => '/' + d.slug)];
+  const urls = ['/', '/store/', '/about/', '/developer-deals-statistics/', ...catPages.map(p => `/${p[0]}/`), ...i18nPages.map(p => `/${p.slug}/`), ...data.deals.filter(strong).map(d => '/' + d.slug)];
   await writeFile(path.join(pub, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 ${urls.map(u => `  <url><loc>${SITE}${u}</loc><lastmod>${mod[u] || data.updated}</lastmod></url>`).join('\n')}
@@ -780,6 +884,10 @@ Each deal page lives at ${SITE}/<deal-slug> and links only to the provider's off
 - [Christmas deals for developers](${SITE}/christmas-deals/): holiday 2026 sales with promo codes and end dates
 - [Free software for open source projects](${SITE}/open-source-programs/): AI plans, hosting, CI and security tools for maintainers
 - [Lifetime software deals](${SITE}/lifetime-deals/): developer tools with a one-time price
+- [Free AI APIs with no credit card](${SITE}/free-ai-api-no-credit-card/): comparison table with limits
+- [Free hosting with no credit card](${SITE}/free-hosting-no-credit-card/): comparison table of hosting and database plans
+- [Startup programs for bootstrapped startups](${SITE}/startup-programs-for-bootstrapped-startups/): credits without VC funding
+- [Developer deals statistics](${SITE}/developer-deals-statistics/): original numbers on cards, credits and discounts
 - [Student discounts worldwide](${SITE}/student-discounts-worldwide/): student offers open outside the US
 - [Student discounts in India](${SITE}/student-discounts-india/): offers for Indian students
 ${i18nPages.map(p => `- [${p.h1} (${p.t.name})](${SITE}/${p.slug}/)`).join('\n')}

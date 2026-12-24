@@ -4315,7 +4315,8 @@
       "hot": false,
       "isNew": false,
       "tags": [
-        "founders"
+        "founders",
+        "bootstrapped"
       ],
       "color": "#232F3E",
       "color2": "#FFB443",
@@ -80278,7 +80279,8 @@
       "isNew": true,
       "tags": [
         "coding",
-        "startups"
+        "startups",
+        "bootstrapped"
       ],
       "color": "#34D59A",
       "color2": "#A4ECD2",
@@ -82060,7 +82062,8 @@
       "isNew": true,
       "tags": [
         "coding",
-        "startups"
+        "startups",
+        "bootstrapped"
       ],
       "color": "#494BCB",
       "color2": "#ADAEE8",
@@ -84981,7 +84984,8 @@
       "isNew": true,
       "tags": [
         "startups",
-        "database"
+        "database",
+        "bootstrapped"
       ],
       "color": "#DB2777",
       "color2": "#FBCFE8",
@@ -85614,7 +85618,8 @@
       "tags": [
         "startups",
         "voice",
-        "ai"
+        "ai",
+        "bootstrapped"
       ],
       "color": "#DC2626",
       "color2": "#FECACA",
@@ -86581,7 +86586,8 @@
         "startups",
         "llm",
         "observability",
-        "ai"
+        "ai",
+        "bootstrapped"
       ],
       "color": "#4F46E5",
       "color2": "#C7D2FE",
@@ -88714,7 +88720,8 @@
       "isNew": true,
       "tags": [
         "startups",
-        "internal-tools"
+        "internal-tools",
+        "bootstrapped"
       ],
       "color": "#0891B2",
       "color2": "#A5F3FC",

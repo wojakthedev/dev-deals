@@ -13,6 +13,10 @@ Each deal page lives at https://devdeals.site/<deal-slug> and links only to the 
 - [Christmas deals for developers](https://devdeals.site/christmas-deals/): holiday 2026 sales with promo codes and end dates
 - [Free software for open source projects](https://devdeals.site/open-source-programs/): AI plans, hosting, CI and security tools for maintainers
 - [Lifetime software deals](https://devdeals.site/lifetime-deals/): developer tools with a one-time price
+- [Free AI APIs with no credit card](https://devdeals.site/free-ai-api-no-credit-card/): comparison table with limits
+- [Free hosting with no credit card](https://devdeals.site/free-hosting-no-credit-card/): comparison table of hosting and database plans
+- [Startup programs for bootstrapped startups](https://devdeals.site/startup-programs-for-bootstrapped-startups/): credits without VC funding
+- [Developer deals statistics](https://devdeals.site/developer-deals-statistics/): original numbers on cards, credits and discounts
 - [Student discounts worldwide](https://devdeals.site/student-discounts-worldwide/): student offers open outside the US
 - [Student discounts in India](https://devdeals.site/student-discounts-india/): offers for Indian students
 - [API de IA gratis (Español)](https://devdeals.site/es/api-ia-gratis/)
