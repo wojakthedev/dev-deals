@@ -1,6 +1,6 @@
 # DevDeals
 
-> DevDeals (https://devdeals.site) is a free, curated store of 2,405 developer deals: free AI API tiers and credit grants, open-weight models, free GPU and cloud credits, free hosting and databases, free servers, dev tools, student offers and startup programs. Every deal has its own page with the value, what you get, how to claim it and a link to the official provider. Last checked 2026-12-18.
+> DevDeals (https://devdeals.site) is a free, curated store of 2,447 developer deals: free AI API tiers and credit grants, open-weight models, free GPU and cloud credits, free hosting and databases, free servers, dev tools, student offers and startup programs. Every deal has its own page with the value, what you get, how to claim it and a link to the official provider. Last checked 2026-12-18.
 
 Each deal page lives at https://devdeals.site/<deal-slug> and links only to the provider's official site. Prices and limits change; confirm on the provider's page before relying on a figure.
 
@@ -10,6 +10,7 @@ Each deal page lives at https://devdeals.site/<deal-slug> and links only to the 
 - [Store](https://devdeals.site/store/): every deal, filterable and sortable
 - [Explore](https://devdeals.site/explore/): browse all deals by category
 - [Uncensored AI models](https://devdeals.site/uncensored-ai-models/): free uncensored and abliterated LLMs with how to run them
+- [New Year deals for developers](https://devdeals.site/new-year-deals/): sales open into January 2027 with promo codes and end dates
 - [Christmas deals for developers](https://devdeals.site/christmas-deals/): holiday 2026 sales with promo codes and end dates
 - [Free software for open source projects](https://devdeals.site/open-source-programs/): AI plans, hosting, CI and security tools for maintainers
 - [Lifetime software deals](https://devdeals.site/lifetime-deals/): developer tools with a one-time price
@@ -34,22 +35,24 @@ Each deal page lives at https://devdeals.site/<deal-slug> and links only to the 
 
 ## Categories
 
-- [AI APIs](https://devdeals.site/ai-apis/): Free tiers, signup grants and recurring credits for LLM and AI APIs. (80 deals)
+- [AI APIs](https://devdeals.site/ai-apis/): Free tiers, signup grants and recurring credits for LLM and AI APIs. (97 deals)
 - [Free Models](https://devdeals.site/free-models/): Open-weight models you can download, fine-tune and ship. (39 deals)
-- [AI Coding](https://devdeals.site/ai-coding/): Coding agents, IDEs and review bots with real free plans. (70 deals)
-- [Cloud & GPU](https://devdeals.site/cloud-gpu/): Cloud credits and free GPU hours. (19 deals)
-- [Hosting & DB](https://devdeals.site/hosting/): Free tiers to host, store and ship your app. (140 deals)
+- [AI Coding](https://devdeals.site/ai-coding/): Coding agents, IDEs and review bots with real free plans. (72 deals)
+- [Cloud & GPU](https://devdeals.site/cloud-gpu/): Cloud credits and free GPU hours. (20 deals)
+- [Hosting & DB](https://devdeals.site/hosting/): Free tiers to host, store and ship your app. (141 deals)
 - [Free Servers](https://devdeals.site/servers/): Free VPS, dev boxes, containers and bot or game servers. (35 deals)
-- [Dev Tools](https://devdeals.site/dev-tools/): Free tiers for CI, testing, monitoring, security, auth and more. (435 deals)
-- [APIs & Data](https://devdeals.site/apis-data/): Free APIs, email, storage, payments, maps and data services. (364 deals)
-- [Productivity & Design](https://devdeals.site/productivity/): Free tools for teams, design, forms, docs and project tracking. (333 deals)
-- [Students](https://devdeals.site/students/): Free stuff for verified students and educators. (655 deals)
+- [Dev Tools](https://devdeals.site/dev-tools/): Free tiers for CI, testing, monitoring, security, auth and more. (439 deals)
+- [APIs & Data](https://devdeals.site/apis-data/): Free APIs, email, storage, payments, maps and data services. (366 deals)
+- [Productivity & Design](https://devdeals.site/productivity/): Free tools for teams, design, forms, docs and project tracking. (334 deals)
+- [Students](https://devdeals.site/students/): Free stuff for verified students and educators. (656 deals)
 - [Startup Credits](https://devdeals.site/startups/): Big credit programs for founders. (175 deals)
-- [Codes & Perks](https://devdeals.site/perks/): Promo codes, referrals and limited-time perks. (60 deals)
+- [Codes & Perks](https://devdeals.site/perks/): Promo codes, referrals and limited-time perks. (73 deals)
 
 ## Top AI APIs
 
 - [ChatGPT Pro API credits](https://devdeals.site/openai-chatgpt-pro-api-credits): $500 per month, up to. Pro and Business subscribers can claim monthly API credits from billing.
+- [Unstructured $150 free credit](https://devdeals.site/unstructured-150-free-credit): $150 one time. $150 to turn documents into data for RAG.
+- [Gladia €50 free speech-to-text credit](https://devdeals.site/gladia-50-free-speech-to-text-credit): €50 signup credit. €50 for transcription in 100+ languages.
 - [Gemini API free tier](https://devdeals.site/google-ai-studio-gemini-api-free-tier): FREE Flash models. Gemini Flash-class models on a free API key. No card.
 - [GroqCloud free plan](https://devdeals.site/groqcloud-free-plan): FREE rate-limited. Very fast inference for gpt-oss and Qwen, free within rate limits.
 - [OpenRouter $0 models](https://devdeals.site/openrouter-0-models): FREE 13 models. One key, a rotating shelf of :free models including Nemotron 3 Ultra.
@@ -57,10 +60,8 @@ Each deal page lives at https://devdeals.site/<deal-slug> and links only to the 
 - [Grok API credits](https://devdeals.site/xai-grok-api-credits): $175 $25 + $150/mo. $25 signup credit plus $150 a month if your team opts into data sharing.
 - [X API pay-per-use credits](https://devdeals.site/x-developers-x-api-pay-per-use-credits): $70 $20 + up to $50. $20 after your first purchase, plus a match of your first auto-recharge up to $50.
 - [Tripo AI Free API Credits](https://devdeals.site/tripo-ai-free-api-credits): $20 in credit. New accounts get 2,000 free API credits; Game Hub devs earn up to 5,000,000
+- [NLP Cloud $15 free credit](https://devdeals.site/nlp-cloud-15-free-credit): $15 signup credit. $15 to test text AI models by API.
 - [AI21 Labs Free Trial](https://devdeals.site/ai21-labs-free-trial): $10 in credit. $10 credit for three months across AI21 APIs, SDK, and playground
-- [Helyx AI Free Signup Credit](https://devdeals.site/helyx-ai-free-signup-credit): $10 in credit. $10 free credit on any model in Helyx AI's OpenAI-compatible catalog
-- [Mireye Free Tier](https://devdeals.site/mireye-free-tier): $10 in credit. $10 free usage for US geospatial data APIs, no card, plus free geocoding
-- [VModel API Free Signup Credit](https://devdeals.site/vmodel-api-free-signup-credit): $10 in credit. $10 free credit for new users, no credit card
 
 ## Top Free Models
 
@@ -95,6 +96,7 @@ Each deal page lives at https://devdeals.site/<deal-slug> and links only to the 
 ## Top Cloud & GPU
 
 - [Modal $30 every month](https://devdeals.site/modal-30-every-month): $30 every month. $30 of serverless GPU compute, every month. About 12 A100 hours.
+- [Massed Compute RTX PRO 6000 at $1.99/hr](https://devdeals.site/massed-compute-rtx-pro-6000-at-1-99-hr): $1.99 per GPU an hour. 96 GB Blackwell GPUs for $1.99 an hour each.
 - [Google Cloud $300](https://devdeals.site/google-cloud-300): $300 90 days. $300 for new customers plus an always-free e2-micro VM.
 - [Civo $250 Free Trial Credit](https://devdeals.site/civo-250-free-trial-credit): $250 in credit. New customers get a $250 credit usable across Civo cloud services
 - [AWS Free Plan credits](https://devdeals.site/aws-free-plan-credits): $200 $100 + $100. $100 at signup and up to $100 more for trying core services.
@@ -105,7 +107,6 @@ Each deal page lives at https://devdeals.site/<deal-slug> and links only to the 
 - [Kaggle 30 GPU hours/week](https://devdeals.site/kaggle-30-gpu-hours-week): 30h GPU / week. A fixed 30-hour weekly GPU quota, 12-hour headless runs.
 - [Colab free GPU](https://devdeals.site/google-colab-colab-free-gpu): T4 GPU, dynamic. Free T4 notebooks. Dynamic quota, roughly 10–15 hours a week.
 - [Lightning AI Studios](https://devdeals.site/lightning-ai-studios): Monthly free credits. Free monthly credits for cloud Studios with interruptible GPUs.
-- [ZeroGPU Spaces](https://devdeals.site/hugging-face-zerogpu-spaces): FREE shared GPU. Shared GPUs for short inference demos on Spaces.
 
 ## Top Hosting & DB
 
@@ -193,9 +194,9 @@ Each deal page lives at https://devdeals.site/<deal-slug> and links only to the 
 - [Student Developer Pack](https://devdeals.site/github-education-student-developer-pack): 100+ partner offers. Free GitHub Pro, Copilot Student and 100+ partner offers.
 - [Codespaces Pro](https://devdeals.site/github-codespaces-pro): PRO while enrolled. Pro-level cloud dev environments on your personal account.
 - [Figma Education](https://devdeals.site/figma-education): PRO team features. Professional Figma features free for verified students.
+- [Google AI Pro](https://devdeals.site/google-ai-pro): 1 yr free, US students. One free year of Google AI Pro for US college students. Redeem by December 31, 2026.
 - [Freebuff](https://devdeals.site/freebuff): Free for students. Free forever, DeepSeek V4 Flash, GPT-5.6 Luna & 4 more
 - [Reve](https://devdeals.site/reve): 1 yr free. Free Student Tier for 1 year
-- [Zed](https://devdeals.site/zed): 1 yr free. Free Zed Pro for 1 year
 
 ## Top Startup Credits
 
@@ -214,7 +215,6 @@ Each deal page lives at https://devdeals.site/<deal-slug> and links only to the 
 
 ## Top Codes & Perks
 
-- [MojoAuth 20% off](https://devdeals.site/mojoauth-20-off): -20% code BF2026. Passwordless login: 20% off with BF2026 until Dec 15.
 - [Claude for Open Source](https://devdeals.site/anthropic-claude-for-open-source): 6 months Claude Ultra free. Open-source maintainers and core contributors get 6 months of Claude Ultra free.
 - [Claude holiday 2x usage](https://devdeals.site/claude-holiday-2x-usage): 2x usage on paid plans. Paid Claude plans go twice as far until January 3, Claude Code included.
 - [Laracasts 50% off holiday sale](https://devdeals.site/laracasts-50-off-holiday-sale): -50% all accounts. Holiday sale: every Laracasts account is half price.
@@ -223,6 +223,7 @@ Each deal page lives at https://devdeals.site/<deal-slug> and links only to the 
 - [Codex for Open Source](https://devdeals.site/openai-codex-codex-for-open-source): 6 mo ChatGPT Pro free. Six months of ChatGPT Pro with Codex for maintainers.
 - [Grok for Builders](https://devdeals.site/grok-for-builders): Ultra free for the program. Free Grok Ultra for developers and maintainers.
 - [ChatGPT for Academic Researchers](https://devdeals.site/chatgpt-for-academic-researchers): 3 seats Plus, up to 12 months. Three free ChatGPT Plus seats for a research team.
+- [Swiper Studio 50% off, lifetime $48](https://devdeals.site/swiper-studio-50-off-lifetime-48): -50% every plan. Visual slider builder: $48 once instead of $96.
 - [Anthropic AI for Science Program](https://devdeals.site/anthropic-ai-for-science-program): $20,000 in credit. Up to $20,000 in Claude API credits for selected researchers, 6 months
 - [Lambda Research Grant (Up to $5,000)](https://devdeals.site/lambda-research-grant-up-to-5-000): $5,000 in credit. Up to $5,000 in Lambda GPU cloud credits for academic AI researchers
 - [Vercel Open Source Program](https://devdeals.site/vercel-open-source-program): $3,600 over 3 years. $3,600 of Vercel hosting for your open source project.

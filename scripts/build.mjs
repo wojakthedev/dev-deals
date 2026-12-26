@@ -49,7 +49,7 @@ for (const d of data.deals) {
   if (h && logos[h]) { d.logo = '/logos/' + logos[h]; usedLogos.add(logos[h]); }
 }
 // Clean, readable URL for every deal: devdeals.site/<slug> (stable: brand + name).
-const RESERVED = new Set(['index', '404', 'store', 'explore', 'brand', 'css', 'js', 'data', 'logos', 'api', 'favicon', 'robots', 'sitemap', 'uncensored-ai-models', 'christmas-deals', 'open-source-programs', 'lifetime-deals', 'free-ai-api-no-credit-card', 'free-hosting-no-credit-card', 'startup-programs-for-bootstrapped-startups', 'developer-deals-statistics', 'student-discounts-worldwide', 'student-discounts-india', 'es', 'pt', 'fr', 'de', 'id', 'llms', 'llms-full', 'about', ...data.cats.map(c => c.slug)]);
+const RESERVED = new Set(['index', '404', 'store', 'explore', 'brand', 'css', 'js', 'data', 'logos', 'api', 'favicon', 'robots', 'sitemap', 'uncensored-ai-models', 'christmas-deals', 'new-year-deals', 'open-source-programs', 'lifetime-deals', 'free-ai-api-no-credit-card', 'free-hosting-no-credit-card', 'startup-programs-for-bootstrapped-startups', 'developer-deals-statistics', 'student-discounts-worldwide', 'student-discounts-india', 'es', 'pt', 'fr', 'de', 'id', 'llms', 'llms-full', 'about', ...data.cats.map(c => c.slug)]);
 const slugify = s => s.toLowerCase().normalize('NFKD').replace(/[\u0300-\u036f]/g, '').replace(/&/g, ' and ').replace(/\+/g, ' plus ').replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '');
 const usedSlugs = new Set();
 for (const d of data.deals) {
@@ -65,6 +65,8 @@ for (const d of data.deals) {
   if (d.kind === 'discount' && d.card === false) d.card = null;
   // Student imports carried card:false as a default. Keep it only when the offer text says so.
   if (d.cat === 'student' && d.card === false && !/no (credit |payment |debit )?card|without (a |adding a )?(credit |payment )?card|no payment method|card (is )?(not|n't) (needed|required)/i.test([d.pitch, d.details, d.valueNote, ...(d.perks || []), ...(d.steps || [])].join(' '))) d.card = null;
+  // Holiday offers that still run at New Year feed /new-year-deals/.
+  if ((d.tags || []).some(t => t === 'christmas' || t === 'new-year') && (!d.expires || d.expires >= '2026-12-31')) d.tags = [...d.tags, 'new-year-sale'];
   // Computed tags behind the "no credit card" guide pages.
   if (d.card === false && d.kind !== 'discount' && d.cat === 'ai-api') d.tags = [...(d.tags || []), 'api-no-card'];
   if (d.card === false && d.kind === 'free' && d.cat === 'stack') d.tags = [...(d.tags || []), 'hosting-no-card'];
@@ -142,6 +144,12 @@ https://devdeals.pages.dev/*
   X-Robots-Tag: noindex
 `;
 
+// Removed or renamed deal pages go to the closest live page instead of a 404.
+const REDIRECTS = [
+  ['/mojoauth-20-off', '/new-year-deals/'],
+  ['/right-suite-credits-up-to-57-off', '/new-year-deals/'],
+  ['/serverhost-christmas-vps-from-12-88-year', '/serverhost-boxing-day-vps-from-10-88-year'],
+];
 for (const site of targets) {
   const siteDir = path.join(root, 'sites', site);
   const pub = path.join(siteDir, 'public');
@@ -155,6 +163,7 @@ for (const site of targets) {
   await cp(path.join(root, 'brand'), path.join(pub, 'brand'), { recursive: true });
   await cp(path.join(root, 'brand', `favicon-${site}.svg`), path.join(pub, 'favicon.svg'));
   await writeFile(path.join(pub, '_headers'), HEADERS);
+  if (site === 'glass') await writeFile(path.join(pub, '_redirects'), REDIRECTS.filter(([from]) => !data.deals.some(d => '/' + d.slug === from)).map(([from, to]) => `${from} ${to} 301`).join('\n') + '\n');
   if (site === 'glass') {
     await rm(path.join(pub, 'logos'), { recursive: true, force: true });
     await mkdir(path.join(pub, 'logos'), { recursive: true });

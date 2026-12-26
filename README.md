@@ -1,6 +1,6 @@
 # DevDeals
 
-Free AI APIs, open models, cloud credits, free hosting, student offers and startup programs for developers. 2,405 deals, each with its own page, the claim steps and a link to the official provider.
+Free AI APIs, open models, cloud credits, free hosting, student offers and startup programs for developers. 2,447 deals, each with its own page, the claim steps and a link to the official provider.
 
 **Website: [devdeals.site](https://devdeals.site/)**
 
@@ -19,6 +19,8 @@ Free AI APIs, open models, cloud credits, free hosting, student offers and start
 | Offer | Value | What you get | Card needed |
 | --- | --- | --- | --- |
 | [ChatGPT Pro API credits](https://devdeals.site/openai-chatgpt-pro-api-credits) | $500 per month, up to | Pro and Business subscribers can claim monthly API credits from billing. | Yes |
+| [Unstructured $150 free credit](https://devdeals.site/unstructured-150-free-credit) | $150 one time | $150 to turn documents into data for RAG. | No |
+| [Gladia €50 free speech-to-text credit](https://devdeals.site/gladia-50-free-speech-to-text-credit) | €50 signup credit | €50 for transcription in 100+ languages. | Check |
 | [Gemini API free tier](https://devdeals.site/google-ai-studio-gemini-api-free-tier) | FREE Flash models | Gemini Flash-class models on a free API key. No card. | No |
 | [GroqCloud free plan](https://devdeals.site/groqcloud-free-plan) | FREE rate-limited | Very fast inference for gpt-oss and Qwen, free within rate limits. | No |
 | [OpenRouter $0 models](https://devdeals.site/openrouter-0-models) | FREE 13 models | One key, a rotating shelf of :free models including Nemotron 3 Ultra. | No |
@@ -26,10 +28,8 @@ Free AI APIs, open models, cloud credits, free hosting, student offers and start
 | [Grok API credits](https://devdeals.site/xai-grok-api-credits) | $175 $25 + $150/mo | $25 signup credit plus $150 a month if your team opts into data sharing. | No |
 | [X API pay-per-use credits](https://devdeals.site/x-developers-x-api-pay-per-use-credits) | $70 $20 + up to $50 | $20 after your first purchase, plus a match of your first auto-recharge up to $50. | Yes |
 | [Tripo AI Free API Credits](https://devdeals.site/tripo-ai-free-api-credits) | $20 in credit | New accounts get 2,000 free API credits; Game Hub devs earn up to 5,000,000 | No |
-| [AI21 Labs Free Trial](https://devdeals.site/ai21-labs-free-trial) | $10 in credit | $10 credit for three months across AI21 APIs, SDK, and playground | No |
-| [Helyx AI Free Signup Credit](https://devdeals.site/helyx-ai-free-signup-credit) | $10 in credit | $10 free credit on any model in Helyx AI's OpenAI-compatible catalog | No |
 
-[See all 80 AI APIs deals](https://devdeals.site/ai-apis/)
+[See all 97 AI APIs deals](https://devdeals.site/ai-apis/)
 
 ## Free Models
 
@@ -63,7 +63,7 @@ Free AI APIs, open models, cloud credits, free hosting, student offers and start
 | [Railway Free Plan and Trial Credits](https://devdeals.site/railway-free-plan-and-trial-credits) | $5 in credit | $5 one-time Railway trial credit plus $1 of free credit a month | No |
 | [Vercel AI Gateway Free Tier](https://devdeals.site/vercel-ai-gateway-free-tier) | $5 in credit | Every Vercel team gets $5 of AI Gateway credits every 30 days | Yes |
 
-[See all 70 AI Coding deals](https://devdeals.site/ai-coding/)
+[See all 72 AI Coding deals](https://devdeals.site/ai-coding/)
 
 ## Cloud & GPU
 
@@ -80,7 +80,7 @@ Free AI APIs, open models, cloud credits, free hosting, student offers and start
 | [Kaggle 30 GPU hours/week](https://devdeals.site/kaggle-30-gpu-hours-week) | 30h GPU / week | A fixed 30-hour weekly GPU quota, 12-hour headless runs. | No |
 | [Colab free GPU](https://devdeals.site/google-colab-colab-free-gpu) | T4 GPU, dynamic | Free T4 notebooks. Dynamic quota, roughly 10–15 hours a week. | No |
 
-[See all 19 Cloud & GPU deals](https://devdeals.site/cloud-gpu/)
+[See all 20 Cloud & GPU deals](https://devdeals.site/cloud-gpu/)
 
 ## Hosting & DB
 
@@ -97,7 +97,7 @@ Free AI APIs, open models, cloud credits, free hosting, student offers and start
 | [Atlas M0 cluster](https://devdeals.site/mongodb-atlas-m0-cluster) | FREE 512MB forever | A free-forever shared MongoDB cluster. | No |
 | [Netlify Free](https://devdeals.site/netlify-free) | 300 credits / mo | Credit-based free plan for static sites and functions. | No |
 
-[See all 140 Hosting & DB deals](https://devdeals.site/hosting/)
+[See all 141 Hosting & DB deals](https://devdeals.site/hosting/)
 
 ## Free Servers
 
@@ -131,7 +131,7 @@ Free AI APIs, open models, cloud credits, free hosting, student offers and start
 | [Codeberg](https://devdeals.site/codeberg) | Free open source | Unlimited public and private Git repos for free and open-source projects (with unlimited collaborators). | Check |
 | [framagit.org](https://devdeals.site/framagit-org) | Free plan | Framagit is the software forge of Framasoft based on the Gitlab software includes CI, Static Pages, Project pages and… | Check |
 
-[See all 435 Dev Tools deals](https://devdeals.site/dev-tools/)
+[See all 439 Dev Tools deals](https://devdeals.site/dev-tools/)
 
 ## APIs & Data
 
@@ -148,7 +148,7 @@ Free AI APIs, open models, cloud credits, free hosting, student offers and start
 | [Beeceptor](https://devdeals.site/beeceptor) | Free plan | No-code, cloud-based platform for mocking and debugging multi-protocol APIs (REST, SOAP, gRPC & GraphQL), providing… | Check |
 | [Beliq](https://devdeals.site/beliq) | Free plan | European REST API platform for e-invoicing, including generating, validating and delivering e-invoices. | No |
 
-[See all 364 APIs & Data deals](https://devdeals.site/apis-data/)
+[See all 366 APIs & Data deals](https://devdeals.site/apis-data/)
 
 ## Productivity & Design
 
@@ -165,7 +165,7 @@ Free AI APIs, open models, cloud credits, free hosting, student offers and start
 | [cDox](https://devdeals.site/cdox) | Free plan | Private document editor hosted in Canada. | Check |
 | [Chanty.com](https://devdeals.site/chanty-com) | Free plan | Chanty is another alternative to Slack. | Check |
 
-[See all 333 Productivity & Design deals](https://devdeals.site/productivity/)
+[See all 334 Productivity & Design deals](https://devdeals.site/productivity/)
 
 ## Students
 
@@ -180,9 +180,9 @@ Free AI APIs, open models, cloud credits, free hosting, student offers and start
 | [Student Developer Pack](https://devdeals.site/github-education-student-developer-pack) | 100+ partner offers | Free GitHub Pro, Copilot Student and 100+ partner offers. | Check |
 | [Codespaces Pro](https://devdeals.site/github-codespaces-pro) | PRO while enrolled | Pro-level cloud dev environments on your personal account. | Check |
 | [Figma Education](https://devdeals.site/figma-education) | PRO team features | Professional Figma features free for verified students. | Check |
-| [Freebuff](https://devdeals.site/freebuff) | Free for students | Free forever, DeepSeek V4 Flash, GPT-5.6 Luna & 4 more | Check |
+| [Google AI Pro](https://devdeals.site/google-ai-pro) | 1 yr free, US students | One free year of Google AI Pro for US college students. Redeem by December 31, 2026. | Yes |
 
-[See all 655 Students deals](https://devdeals.site/students/)
+[See all 656 Students deals](https://devdeals.site/students/)
 
 ## Startup Credits
 
@@ -216,7 +216,7 @@ Free AI APIs, open models, cloud credits, free hosting, student offers and start
 | [Perplexity Pro via partners](https://devdeals.site/perplexity-pro-via-partners) | 12 mo Pro, regional | A free year of Perplexity Pro through Xfinity (US) or Airtel (India). | No |
 | [Novita referral credits](https://devdeals.site/novita-ai-novita-referral-credits) | $10 each side | Refer a friend and you both get $10 in LLM API credits. | No |
 
-[See all 60 Codes & Perks deals](https://devdeals.site/perks/)
+[See all 73 Codes & Perks deals](https://devdeals.site/perks/)
 
 ## About
 

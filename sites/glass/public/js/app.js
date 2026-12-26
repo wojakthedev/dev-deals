@@ -265,7 +265,9 @@
   }
   function currentList() {
     if (state.cat === 'saved') return DD.filter({ ...state, cat: 'all' }).filter(d => DD.saved.has(d.id));
-    const list = DD.filter(state);
+    let list = DD.filter(state);
+    // Holiday and lifetime pages collect offers from every category.
+    if (XP0 && state.cat === XP0.cat && ['christmas', 'new-year-sale', 'lifetime'].includes(XP0.tag)) list = DD.filter({ ...state, cat: 'all' });
     return XP0 && XP0.tag && state.cat === XP0.cat ? list.filter(d => (d.tags || []).includes(XP0.tag) && !(DD.daysLeft(d) < 0)) : list;
   }
   function xpCardHTML(d, i) {

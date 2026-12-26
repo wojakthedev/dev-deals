@@ -4479,45 +4479,6 @@
       "added": "2026-12-10"
     },
     {
-      "id": "mojoauth-bf2026",
-      "name": "MojoAuth 20% off",
-      "brand": "MojoAuth",
-      "cat": "perk",
-      "kind": "discount",
-      "value": "-20%",
-      "valueNote": "code BF2026",
-      "usd": 0,
-      "pitch": "Passwordless login: 20% off with BF2026 until Dec 15.",
-      "details": "MojoAuth's Black Friday code BF2026 still gives 20% off through December 15, 2026. The same code also works on sister product SSOJet (B2B single sign-on).",
-      "perks": [
-        "20% off",
-        "Also on SSOJet",
-        "Ends Dec 15"
-      ],
-      "steps": [
-        "Pick a plan on mojoauth.com",
-        "Enter BF2026 at checkout",
-        "Done before Dec 15"
-      ],
-      "url": "https://mojoauth.com",
-      "code": "BF2026",
-      "card": true,
-      "expires": "2026-12-15",
-      "src": "mojoauth.com",
-      "srcUrl": "https://mojoauth.com/blog/black-friday-deals",
-      "hot": true,
-      "isNew": false,
-      "tags": [
-        "auth",
-        "code"
-      ],
-      "color": "#5B5BD6",
-      "color2": "#A9A9F7",
-      "icon": null,
-      "mono": "Mj",
-      "added": "2026-12-10"
-    },
-    {
       "id": "novita-referral",
       "name": "Novita referral credits",
       "brand": "Novita AI",
@@ -7789,9 +7750,9 @@
       "cat": "student",
       "kind": "program",
       "value": "1 yr",
-      "valueNote": "free",
+      "valueNote": "free, US students",
       "usd": 0,
-      "pitch": "Free 1 year of Google AI Pro",
+      "pitch": "One free year of Google AI Pro for US college students. Redeem by December 31, 2026.",
       "details": "Google's AI assistant with Gemini, 5 TB storage and Workspace AI tools. Free for 12 months, then US$19.99/mo unless cancelled. Redeem by December 31, 2026. If you claimed the 2025 Google AI Pro trial, you can qualify again only after it expires. Not eligible with an active Google One subscription, family plan, or school-issued account.",
       "perks": [
         "AI Assistants",
@@ -7805,11 +7766,11 @@
       ],
       "url": "https://gemini.google/students/",
       "code": null,
-      "card": false,
-      "expires": null,
+      "card": true,
+      "expires": "2026-12-31",
       "src": "gemini.google",
       "srcUrl": "https://gemini.google/students/",
-      "hot": false,
+      "hot": true,
       "isNew": true,
       "tags": [
         "students",
@@ -7820,7 +7781,8 @@
       "color2": "#BAE3FF",
       "icon": null,
       "mono": "GA",
-      "added": "2026-12-11"
+      "added": "2026-12-11",
+      "seoTitle": "Google AI Pro Free for Students: 1 Year, Redeem by December 31"
     },
     {
       "id": "krater-ai-student",
@@ -83937,19 +83899,19 @@
     },
     {
       "id": "serverhost-christmas-2026",
-      "name": "ServerHost Christmas VPS from $12.88/year",
+      "name": "ServerHost Boxing Day VPS from $10.88/year",
       "brand": "ServerHost",
       "cat": "perk",
       "kind": "discount",
-      "value": "$12.88",
+      "value": "$10.88",
       "valueNote": "per year, 1 GB VPS",
       "usd": 0,
-      "pitch": "A 1 GB Linux KVM VPS for $12.88 a year.",
-      "details": "ServerHost's Christmas VPS sale starts at $12.88 a year for 1 vCPU, 1 GB RAM and 15 GB NVMe with code BOX1GBLX. Larger plans have their own codes on the sale page, for example 4 GB for $29.99 a year with BOX4GBLX. Ryzen/i9 plans start at $24.88 a year. No end date is stated.",
+      "pitch": "Boxing Day flash sale: a 1 GB Linux KVM VPS for $10.88 a year.",
+      "details": "ServerHost lowered its Christmas prices for a Boxing Day flash sale. A 1 GB Linux KVM VPS is $10.88 a year with code BOX1GBLX, 2 GB is $17.99 and 4 GB is $26.99. Ryzen/i9 plans start at $21.99 a year. Each plan is limited to 100 units, and all offers end at midnight EST on Saturday, December 26.",
       "perks": [
-        "1 GB for $12.88/year",
-        "4 GB for $29.99/year",
-        "Unmetered on shared 1 Gbps"
+        "1 GB for $10.88/year",
+        "4 GB for $26.99/year",
+        "Ends midnight EST, Dec 26"
       ],
       "steps": [
         "Open the Christmas VPS sale page",
@@ -83959,7 +83921,7 @@
       "url": "https://serverhost.com/blackfriday/2026/ad.html",
       "code": "BOX1GBLX",
       "card": true,
-      "expires": null,
+      "expires": "2026-12-26",
       "src": "serverhost.com",
       "srcUrl": "https://serverhost.com/blackfriday/2026/ad.html",
       "hot": false,
@@ -84832,46 +84794,6 @@
       "color2": "#FDE68A",
       "icon": null,
       "mono": "Ba",
-      "added": "2026-12-22"
-    },
-    {
-      "id": "right-suite-christmas-2026",
-      "name": "Right Suite credits up to 57% off",
-      "brand": "Right Suite",
-      "cat": "perk",
-      "kind": "discount",
-      "value": "-57%",
-      "valueNote": "credit packs, up to",
-      "usd": 0,
-      "pitch": "Test your price or landing page on simulated buyers.",
-      "details": "Right Suite tests prices, pages and audiences on simulated buyers. Until Christmas, 60 credits cost $30 instead of $69. A test uses 1 to 3 credits, and the first one is free with no sign-up.",
-      "perks": [
-        "60 credits for $30",
-        "First test free",
-        "No subscription"
-      ],
-      "steps": [
-        "Run the free first test",
-        "Buy a credit pack if it helps"
-      ],
-      "url": "https://www.rightsuite.co",
-      "code": null,
-      "card": true,
-      "expires": "2026-12-25",
-      "src": "rightsuite.co",
-      "srcUrl": "https://www.rightsuite.co",
-      "hot": false,
-      "isNew": true,
-      "tags": [
-        "christmas",
-        "holiday",
-        "founders",
-        "marketing"
-      ],
-      "color": "#16A34A",
-      "color2": "#BBF7D0",
-      "icon": null,
-      "mono": "Ri",
       "added": "2026-12-22"
     },
     {
@@ -91129,6 +91051,1786 @@
       "icon": null,
       "mono": "Sc",
       "added": "2026-12-23"
+    },
+    {
+      "id": "swiper-studio-50-off-lifetime-48",
+      "name": "Swiper Studio 50% off, lifetime $48",
+      "brand": "Swiper Studio",
+      "cat": "perk",
+      "kind": "discount",
+      "value": "-50%",
+      "valueNote": "every plan",
+      "usd": 0,
+      "pitch": "Visual slider builder: $48 once instead of $96.",
+      "details": "Every Swiper Studio plan is half price for new purchases until January 8, 2027, with no code. Individual is $4 a month, $24 a year or $48 once. Team is $8, $48 or $96. Monthly and annual prices stay locked in while you are subscribed. Lifetime includes the web app, the macOS, Windows and Linux apps, future updates and 1,000 AI image credits.",
+      "perks": [
+        "$48 lifetime",
+        "No code needed",
+        "Price locked in"
+      ],
+      "steps": [
+        "Open Swiper Studio pricing",
+        "Pick monthly, annual or lifetime",
+        "The discount is applied at checkout"
+      ],
+      "url": "https://studio.swiperjs.com/blog/christmas-new-year-sale-2026",
+      "code": null,
+      "card": true,
+      "expires": "2027-01-08",
+      "src": "studio.swiperjs.com",
+      "srcUrl": "https://studio.swiperjs.com/blog/christmas-new-year-sale-2026",
+      "hot": true,
+      "isNew": true,
+      "tags": [
+        "christmas",
+        "holiday",
+        "new-year",
+        "lifetime",
+        "design",
+        "javascript"
+      ],
+      "color": "#EA580C",
+      "color2": "#FED7AA",
+      "icon": null,
+      "mono": "Sw",
+      "added": "2026-12-26"
+    },
+    {
+      "id": "paneflow-50-off-lifetime-48",
+      "name": "PaneFlow 50% off, lifetime $48",
+      "brand": "PaneFlow",
+      "cat": "perk",
+      "kind": "discount",
+      "value": "-50%",
+      "valueNote": "every plan",
+      "usd": 0,
+      "pitch": "Interactive slides and slideshows: $48 once instead of $96.",
+      "details": "PaneFlow takes 50% off monthly, annual and lifetime plans through January 8, 2027. Solo is $4 a month, $24 a year or $48 once, and Team is $8, $48 or $96. The discount is applied at checkout without a code, and subscribers keep the lower price.",
+      "perks": [
+        "Solo lifetime $48",
+        "Team lifetime $96",
+        "No code needed"
+      ],
+      "steps": [
+        "Open PaneFlow pricing",
+        "Choose Solo or Team",
+        "Check out at the reduced price"
+      ],
+      "url": "https://paneflow.com/blog/christmas-new-year-sale-2027",
+      "code": null,
+      "card": true,
+      "expires": "2027-01-08",
+      "src": "paneflow.com",
+      "srcUrl": "https://paneflow.com/blog/christmas-new-year-sale-2027",
+      "hot": false,
+      "isNew": true,
+      "tags": [
+        "christmas",
+        "holiday",
+        "new-year",
+        "lifetime",
+        "design"
+      ],
+      "color": "#DB2777",
+      "color2": "#FBCFE8",
+      "icon": null,
+      "mono": "Pa",
+      "added": "2026-12-26"
+    },
+    {
+      "id": "start-page-hq-lifetime-for-24",
+      "name": "Start Page HQ lifetime for $24",
+      "brand": "Start Page HQ",
+      "cat": "perk",
+      "kind": "discount",
+      "value": "$24",
+      "valueNote": "once, was $48",
+      "usd": 0,
+      "pitch": "A new-tab dashboard with 65+ widgets, $24 once.",
+      "details": "Start Page HQ turns the new tab into a dashboard with widgets such as GitHub and Hacker News. Until January 8, 2027 the paid plan is $2 a month, $12 a year or $24 once, half the normal price. There is also a free plan that needs no card.",
+      "perks": [
+        "$24 lifetime",
+        "65+ widgets",
+        "Free plan available"
+      ],
+      "steps": [
+        "Open Start Page HQ pricing",
+        "Choose Lifetime",
+        "Pay the sale price"
+      ],
+      "url": "https://startpagehq.com/",
+      "code": null,
+      "card": true,
+      "expires": "2027-01-08",
+      "src": "startpagehq.com",
+      "srcUrl": "https://startpagehq.com/",
+      "hot": false,
+      "isNew": true,
+      "tags": [
+        "christmas",
+        "holiday",
+        "new-year",
+        "lifetime",
+        "productivity"
+      ],
+      "color": "#7C3AED",
+      "color2": "#DDD6FE",
+      "icon": null,
+      "mono": "St",
+      "added": "2026-12-26"
+    },
+    {
+      "id": "t0ggles-50-off-the-first-year",
+      "name": "t0ggles 50% off the first year",
+      "brand": "t0ggles",
+      "cat": "perk",
+      "kind": "discount",
+      "value": "-50%",
+      "valueNote": "first year",
+      "usd": 0,
+      "pitch": "Project management for dev teams at $2.50 per user a month.",
+      "details": "t0ggles takes 50% off the first year of a new subscription started by January 8, 2027. On annual billing that is $2.50 per user a month instead of $5. No code is needed, any number of seats qualifies, and it renews at the regular price. A free plan with no card also exists.",
+      "perks": [
+        "50% off year one",
+        "Any team size",
+        "No code needed"
+      ],
+      "steps": [
+        "Open the t0ggles sale page",
+        "Start a new subscription",
+        "The discount is applied at checkout"
+      ],
+      "url": "https://t0ggles.com/blog/christmas-new-year-sale-2026",
+      "code": null,
+      "card": true,
+      "expires": "2027-01-08",
+      "src": "t0ggles.com",
+      "srcUrl": "https://t0ggles.com/blog/christmas-new-year-sale-2026",
+      "hot": false,
+      "isNew": true,
+      "tags": [
+        "christmas",
+        "holiday",
+        "new-year",
+        "project-management",
+        "productivity"
+      ],
+      "color": "#CA8A04",
+      "color2": "#FEF08A",
+      "icon": null,
+      "mono": "t0",
+      "added": "2026-12-26"
+    },
+    {
+      "id": "rowpunk-for-mac-7-99-once",
+      "name": "Rowpunk for Mac $7.99 once",
+      "brand": "Fore Studio",
+      "cat": "perk",
+      "kind": "discount",
+      "value": "$7.99",
+      "valueNote": "once, was $29",
+      "usd": 0,
+      "pitch": "Open huge CSV, JSON, Parquet and Excel files on a Mac.",
+      "details": "Rowpunk opens CSV, TSV, JSON, Parquet and Excel files of any size and lets you query them with SQL. It costs $7.99 once instead of $29 until January 8. It needs macOS 14 or later on Apple silicon, with a 3-day trial and 14-day refund. Other Fore Studio Mac apps are up to 72% off in the same sale.",
+      "perks": [
+        "One payment",
+        "3-day free trial",
+        "14-day refund"
+      ],
+      "steps": [
+        "Open the Rowpunk page",
+        "Try it free for 3 days",
+        "Buy at the sale price"
+      ],
+      "url": "https://fore.studio/rowpunk",
+      "code": null,
+      "card": true,
+      "expires": "2027-01-08",
+      "src": "fore.studio",
+      "srcUrl": "https://fore.studio/rowpunk",
+      "hot": false,
+      "isNew": true,
+      "tags": [
+        "christmas",
+        "holiday",
+        "new-year",
+        "lifetime",
+        "mac",
+        "data"
+      ],
+      "color": "#DC2626",
+      "color2": "#FECACA",
+      "icon": null,
+      "mono": "Fo",
+      "added": "2026-12-26"
+    },
+    {
+      "id": "mcpmate-55-off-wordpress-mcp",
+      "name": "MCPMate 55% off WordPress MCP",
+      "brand": "MCPMate",
+      "cat": "perk",
+      "kind": "discount",
+      "value": "-55%",
+      "valueNote": "code CHRISTMAS55",
+      "usd": 0,
+      "pitch": "Run a WordPress site from Claude, ChatGPT or Cursor.",
+      "details": "MCPMate is a WordPress plugin that connects your site to AI assistants over MCP. Code CHRISTMAS55 takes 55% off Pro until January 10, 2027 (UTC). With the code, the lifetime Starter licence for up to 5 sites is €89.55 instead of €199 and the unlimited-site licence is €112.05 instead of €249. Annual plans renew until cancelled, and one site is free.",
+      "perks": [
+        "Lifetime from €89.55",
+        "Free for one site",
+        "Full refund policy"
+      ],
+      "steps": [
+        "Open MCPMate pricing",
+        "Choose annual or lifetime",
+        "Enter CHRISTMAS55"
+      ],
+      "url": "https://mcpmate.io/pricing/",
+      "code": "CHRISTMAS55",
+      "card": true,
+      "expires": "2027-01-10",
+      "src": "mcpmate.io",
+      "srcUrl": "https://mcpmate.io/pricing/",
+      "hot": false,
+      "isNew": true,
+      "tags": [
+        "christmas",
+        "holiday",
+        "new-year",
+        "lifetime",
+        "mcp",
+        "wordpress",
+        "ai",
+        "code"
+      ],
+      "color": "#4F46E5",
+      "color2": "#C7D2FE",
+      "icon": null,
+      "mono": "MC",
+      "added": "2026-12-26"
+    },
+    {
+      "id": "atlasaidev-30-off-wordpress-ai-plugins",
+      "name": "AtlasAiDev 30% off WordPress AI plugins",
+      "brand": "AtlasAiDev",
+      "cat": "perk",
+      "kind": "discount",
+      "value": "-30%",
+      "valueNote": "code XMAS2026",
+      "usd": 0,
+      "pitch": "AtlasMCP, AtlasVoice and more: 30% off the first payment.",
+      "details": "Code XMAS2026 takes 30% off the first payment for AtlasVoice Pro, AtlasMCP Pro, AtlasAR Pro and Smart Local AI Pro until January 10, 2027 (US Pacific). It is for new customers, once each, on monthly, yearly or lifetime plans. Renewals are at the regular price.",
+      "perks": [
+        "30% off first payment",
+        "New customers",
+        "14-day guarantee"
+      ],
+      "steps": [
+        "Open the sale page",
+        "Choose a plugin",
+        "The Buy button adds the code"
+      ],
+      "url": "https://atlasaidev.com/atlasaidev-christmas-new-year-sale/",
+      "code": "XMAS2026",
+      "card": true,
+      "expires": "2027-01-10",
+      "src": "atlasaidev.com",
+      "srcUrl": "https://atlasaidev.com/atlasaidev-christmas-new-year-sale/",
+      "hot": false,
+      "isNew": true,
+      "tags": [
+        "christmas",
+        "holiday",
+        "new-year",
+        "mcp",
+        "wordpress",
+        "ai",
+        "code"
+      ],
+      "color": "#DC2626",
+      "color2": "#FECACA",
+      "icon": null,
+      "mono": "At",
+      "added": "2026-12-26"
+    },
+    {
+      "id": "divi-people-all-plugins-lifetime-119-60",
+      "name": "Divi People all plugins, lifetime $119.60",
+      "brand": "Divi People",
+      "cat": "perk",
+      "kind": "discount",
+      "value": "$119.60",
+      "valueNote": "once, was $299",
+      "usd": 0,
+      "pitch": "13 Divi plugins for unlimited sites, one payment.",
+      "details": "The Divi People All Access pass is 60% off: $119.60 once instead of $299. It covers 13 plugins on unlimited sites with lifetime updates and support. The bigger All Access + pass is $199.60 instead of $499. The page shows a countdown but no written end date.",
+      "perks": [
+        "Unlimited sites",
+        "Lifetime updates",
+        "13 plugins"
+      ],
+      "steps": [
+        "Open Divi People",
+        "Choose All Access",
+        "Pay the sale price"
+      ],
+      "url": "https://divipeople.com/",
+      "code": null,
+      "card": true,
+      "expires": null,
+      "src": "divipeople.com",
+      "srcUrl": "https://divipeople.com/",
+      "hot": false,
+      "isNew": true,
+      "tags": [
+        "christmas",
+        "holiday",
+        "new-year",
+        "lifetime",
+        "wordpress"
+      ],
+      "color": "#2563EB",
+      "color2": "#BFDBFE",
+      "icon": null,
+      "mono": "Di",
+      "added": "2026-12-26"
+    },
+    {
+      "id": "themewinter-65-off-wordpress-plugins",
+      "name": "Themewinter 65% off WordPress plugins",
+      "brand": "Themewinter",
+      "cat": "perk",
+      "kind": "discount",
+      "value": "-65%",
+      "valueNote": "all plugins",
+      "usd": 0,
+      "pitch": "Eventin, WPCafe, Booktics and more at 65% off.",
+      "details": "Themewinter lists 65% off its WordPress plugins for events, bookings, restaurants, popups and loyalty until January 7, 2027. Check the renewal price in the cart.",
+      "perks": [
+        "65% off",
+        "Eventin and WPCafe",
+        "Ends January 7"
+      ],
+      "steps": [
+        "Open the sale page",
+        "Choose a plugin",
+        "Check the renewal price before paying"
+      ],
+      "url": "https://themewinter.com/wordpress-christmas-new-year-deals/",
+      "code": null,
+      "card": true,
+      "expires": "2027-01-07",
+      "src": "themewinter.com",
+      "srcUrl": "https://themewinter.com/wordpress-christmas-new-year-deals/",
+      "hot": false,
+      "isNew": true,
+      "tags": [
+        "christmas",
+        "holiday",
+        "new-year",
+        "wordpress"
+      ],
+      "color": "#CA8A04",
+      "color2": "#FEF08A",
+      "icon": null,
+      "mono": "Th",
+      "added": "2026-12-26"
+    },
+    {
+      "id": "degird-60-off-wordpress-plugins",
+      "name": "Degird 60% off WordPress plugins",
+      "brand": "Degird",
+      "cat": "perk",
+      "kind": "discount",
+      "value": "-60%",
+      "valueNote": "code NEWYEAR60",
+      "usd": 0,
+      "pitch": "All nine paid plugins at 60% off, AI support desk included.",
+      "details": "Code NEWYEAR60 takes 60% off all nine paid Degird products from December 15, 2026 to January 10, 2027.",
+      "perks": [
+        "60% off",
+        "Nine products",
+        "Ends January 10"
+      ],
+      "steps": [
+        "Open the Degird sale page",
+        "Choose a product",
+        "Enter NEWYEAR60"
+      ],
+      "url": "https://degird.com/blog/degird-new-year-deals-2027",
+      "code": "NEWYEAR60",
+      "card": true,
+      "expires": "2027-01-10",
+      "src": "degird.com",
+      "srcUrl": "https://degird.com/blog/degird-new-year-deals-2027",
+      "hot": false,
+      "isNew": true,
+      "tags": [
+        "christmas",
+        "holiday",
+        "new-year",
+        "wordpress",
+        "code"
+      ],
+      "color": "#059669",
+      "color2": "#A7F3D0",
+      "icon": null,
+      "mono": "De",
+      "added": "2026-12-26"
+    },
+    {
+      "id": "adapt-cloud-27-off-new-vps-orders",
+      "name": "Adapt Cloud 27% off new VPS orders",
+      "brand": "Adapt Cloud",
+      "cat": "perk",
+      "kind": "discount",
+      "value": "-27%",
+      "valueNote": "code NEWYEAR27",
+      "usd": 0,
+      "pitch": "VPS and VDS in many countries, 27% off new orders.",
+      "details": "Code NEWYEAR27 takes 27% off new VPS and VDS orders at Adapt Cloud from December 20 to January 10 (UTC). Activate it in the dashboard before you order. Shared VPS start at $1.51 a month in Poland, and locations include Germany, the Netherlands, India, Hong Kong and the US.",
+      "perks": [
+        "27% off new orders",
+        "Many locations",
+        "Ends January 10"
+      ],
+      "steps": [
+        "Copy NEWYEAR27",
+        "Activate it in the dashboard",
+        "Order a VPS or VDS"
+      ],
+      "url": "https://adapt.cloud/",
+      "code": "NEWYEAR27",
+      "card": true,
+      "expires": "2027-01-10",
+      "src": "adapt.cloud",
+      "srcUrl": "https://adapt.cloud/",
+      "hot": false,
+      "isNew": true,
+      "tags": [
+        "christmas",
+        "holiday",
+        "new-year",
+        "vps",
+        "hosting",
+        "code"
+      ],
+      "color": "#4F46E5",
+      "color2": "#C7D2FE",
+      "icon": null,
+      "mono": "Ad",
+      "added": "2026-12-26"
+    },
+    {
+      "id": "serverserv-first-month-for-1",
+      "name": "serverserv first month for $1",
+      "brand": "serverserv",
+      "cat": "perk",
+      "kind": "discount",
+      "value": "$1",
+      "valueNote": "first month",
+      "usd": 0,
+      "pitch": "VPS, n8n, OpenClaw or Windows RDP for $1 the first month.",
+      "details": "New serverserv customers pay $1 for the first month on monthly plans, for one service. After that the regular price applies: KVM VPS from $3.69 a month, n8n or OpenClaw hosting $13.39 a month and Windows RDP from $11.99. No code is needed, and first orders have a 14-day refund.",
+      "perks": [
+        "$1 first month",
+        "n8n and OpenClaw hosting",
+        "14-day refund"
+      ],
+      "steps": [
+        "Open the New Year deals page",
+        "Pick one service on monthly billing",
+        "Cancel before month two if you do not need it"
+      ],
+      "url": "https://serverserv.com/new-year-hosting-deals",
+      "code": null,
+      "card": true,
+      "expires": null,
+      "src": "serverserv.com",
+      "srcUrl": "https://serverserv.com/new-year-hosting-deals",
+      "hot": false,
+      "isNew": true,
+      "tags": [
+        "christmas",
+        "holiday",
+        "new-year",
+        "vps",
+        "hosting",
+        "n8n"
+      ],
+      "color": "#2563EB",
+      "color2": "#BFDBFE",
+      "icon": null,
+      "mono": "se",
+      "added": "2026-12-26"
+    },
+    {
+      "id": "host4biz-15-off-vps",
+      "name": "Host4Biz 15% off VPS",
+      "brand": "Host4Biz",
+      "cat": "perk",
+      "kind": "discount",
+      "value": "-15%",
+      "valueNote": "code XMAS2026-VPS",
+      "usd": 0,
+      "pitch": "VPS in Poland or Switzerland, extra 15% off.",
+      "details": "Code XMAS2026-VPS takes an extra 15% off Host4Biz VPS plans in Poland and Switzerland for 6, 12 or 24 months until January 14, 2027. It is a first-term price and renewals are at the regular price. Refunds are possible within 30 days.",
+      "perks": [
+        "Extra 15% off",
+        "Poland and Switzerland",
+        "30-day refund"
+      ],
+      "steps": [
+        "Open the winter sale page",
+        "Choose a VPS for 6 months or longer",
+        "Enter XMAS2026-VPS"
+      ],
+      "url": "https://host4.biz/en/promo/winter",
+      "code": "XMAS2026-VPS",
+      "card": true,
+      "expires": "2027-01-14",
+      "src": "host4.biz",
+      "srcUrl": "https://host4.biz/en/promo/winter",
+      "hot": false,
+      "isNew": true,
+      "tags": [
+        "christmas",
+        "holiday",
+        "new-year",
+        "vps",
+        "hosting",
+        "code"
+      ],
+      "color": "#059669",
+      "color2": "#A7F3D0",
+      "icon": null,
+      "mono": "Ho",
+      "added": "2026-12-26"
+    },
+    {
+      "id": "altn-hosting-up-to-40-off",
+      "name": "ALTN Hosting up to 40% off",
+      "brand": "ALTN Hosting",
+      "cat": "perk",
+      "kind": "discount",
+      "value": "-40%",
+      "valueNote": "web and email hosting",
+      "usd": 0,
+      "pitch": "Indian host: 40% off web and email, 10% off VPS.",
+      "details": "ALTN Hosting in India takes 40% off Linux web, WordPress and business email hosting, and 10% off Linux VPS and dedicated servers, from December 15 to January 10, 2027 (IST). Codes are shown on the page, once per account and plan. Prices exclude 18% GST.",
+      "perks": [
+        "40% off web hosting",
+        "10% off VPS",
+        "Monthly or yearly"
+      ],
+      "steps": [
+        "Open the deals page",
+        "Reveal the code for your plan",
+        "Use it at checkout"
+      ],
+      "url": "https://www.altnhosting.com/hosting-deals/",
+      "code": null,
+      "card": true,
+      "expires": "2027-01-10",
+      "src": "altnhosting.com",
+      "srcUrl": "https://www.altnhosting.com/hosting-deals/",
+      "hot": false,
+      "isNew": true,
+      "tags": [
+        "christmas",
+        "holiday",
+        "new-year",
+        "hosting",
+        "vps",
+        "wordpress",
+        "india"
+      ],
+      "color": "#0891B2",
+      "color2": "#A5F3FC",
+      "icon": null,
+      "mono": "AL",
+      "added": "2026-12-26"
+    },
+    {
+      "id": "xlc-50-off-dedicated-servers",
+      "name": "XLC 50% off dedicated servers",
+      "brand": "XLC",
+      "cat": "perk",
+      "kind": "discount",
+      "value": "-50%",
+      "valueNote": "first 1 or 2 months",
+      "usd": 0,
+      "pitch": "Bare metal in Los Angeles, Tokyo or Hong Kong at half price.",
+      "details": "XLC takes 50% off the first month (DECHALF1) or first two months (DECHALF2) of selected dedicated servers. For example, an AMD EPYC 4244P server is $64.50 instead of $129 for the first month. The code is applied automatically, then standard monthly pricing follows. The offer ends December 31.",
+      "perks": [
+        "Half price to start",
+        "Los Angeles, Tokyo, Hong Kong",
+        "Code applied for you"
+      ],
+      "steps": [
+        "Open the Christmas page",
+        "Pick an in-stock server",
+        "Check that DECHALF1 or DECHALF2 is applied"
+      ],
+      "url": "https://xlc.com/promotions/christmas/",
+      "code": "DECHALF1",
+      "card": true,
+      "expires": "2026-12-31",
+      "src": "xlc.com",
+      "srcUrl": "https://xlc.com/promotions/christmas/",
+      "hot": false,
+      "isNew": true,
+      "tags": [
+        "christmas",
+        "holiday",
+        "new-year",
+        "hosting",
+        "dedicated",
+        "code"
+      ],
+      "color": "#334155",
+      "color2": "#CBD5E1",
+      "icon": null,
+      "mono": "XL",
+      "added": "2026-12-26"
+    },
+    {
+      "id": "massed-compute-rtx-pro-6000-at-1-99-hr",
+      "name": "Massed Compute RTX PRO 6000 at $1.99/hr",
+      "brand": "Massed Compute",
+      "cat": "cloud",
+      "kind": "discount",
+      "value": "$1.99",
+      "valueNote": "per GPU an hour",
+      "usd": 0,
+      "pitch": "96 GB Blackwell GPUs for $1.99 an hour each.",
+      "details": "Code RTXP6K-YE26 lowers 4x and 8x RTX PRO 6000 Blackwell instances to $1.99 per GPU an hour: $7.97 an hour for four (384 GB) or $15.94 for eight (768 GB). Deploy by December 31, 2026 (UTC) and the rate lasts for the life of the instance. One code per account, while supplies last.",
+      "perks": [
+        "Rate lasts while it runs",
+        "Up to 768 GB GPU memory",
+        "Billed on demand"
+      ],
+      "steps": [
+        "Sign in to Massed Compute",
+        "Pick a 4x or 8x RTX PRO 6000 setup",
+        "Enter RTXP6K-YE26 before you deploy"
+      ],
+      "url": "https://massedcompute.com/rtx-pro-6000-year-end/",
+      "code": "RTXP6K-YE26",
+      "card": true,
+      "expires": "2026-12-31",
+      "src": "massedcompute.com",
+      "srcUrl": "https://massedcompute.com/rtx-pro-6000-year-end/",
+      "hot": true,
+      "isNew": true,
+      "tags": [
+        "christmas",
+        "holiday",
+        "new-year",
+        "gpu",
+        "ai",
+        "code"
+      ],
+      "color": "#DB2777",
+      "color2": "#FBCFE8",
+      "icon": null,
+      "mono": "Ma",
+      "added": "2026-12-26"
+    },
+    {
+      "id": "vaaya-free-llm-api",
+      "name": "Vaaya free LLM API",
+      "brand": "Vaaya",
+      "cat": "ai-api",
+      "kind": "free",
+      "value": "200K",
+      "valueNote": "tokens a day",
+      "usd": 0,
+      "pitch": "200,000 free tokens a day on four open models.",
+      "details": "Vaaya gives 200,000 free tokens a day on four open models through an OpenAI-compatible endpoint. The same key covers embeddings, speech and transcription. No card is needed, and Vaaya says prompts are never used for training. The limit resets at midnight India time.",
+      "perks": [
+        "No card needed",
+        "Embeddings and speech too",
+        "Not used for training"
+      ],
+      "steps": [
+        "Create a Vaaya account",
+        "Create an API key in the dashboard",
+        "Point your OpenAI-compatible client at their base URL"
+      ],
+      "url": "https://vaaya.ai/free-llm-api",
+      "code": null,
+      "card": false,
+      "expires": null,
+      "src": "vaaya.ai",
+      "srcUrl": "https://vaaya.ai/free-llm-api",
+      "hot": false,
+      "isNew": true,
+      "tags": [
+        "llm",
+        "openai-compatible"
+      ],
+      "color": "#DB2777",
+      "color2": "#FBCFE8",
+      "icon": null,
+      "mono": "Va",
+      "added": "2026-12-26"
+    },
+    {
+      "id": "axforge-free-llm-api",
+      "name": "AxForge free LLM API",
+      "brand": "AxForge",
+      "cat": "ai-api",
+      "kind": "free",
+      "value": "3M",
+      "valueNote": "tokens every 30 days",
+      "usd": 0,
+      "pitch": "3 million free tokens a month on models hosted in the EU.",
+      "details": "AxForge gives 3 million free tokens every 30 days, shared across 10 open chat models hosted in Stockholm and Málaga, including DeepSeek V4.1 Flash and Gemma 4. You add a card to unlock them, and the page says nothing is charged.",
+      "perks": [
+        "Hosted in the EU",
+        "10 open models",
+        "Card needed to unlock"
+      ],
+      "steps": [
+        "Create an AxForge account",
+        "Add a card to unlock the free tokens",
+        "Use the key with any OpenAI-compatible client"
+      ],
+      "url": "https://axforge.ai/free-llm-api/",
+      "code": null,
+      "card": true,
+      "expires": null,
+      "src": "axforge.ai",
+      "srcUrl": "https://axforge.ai/free-llm-api/",
+      "hot": false,
+      "isNew": true,
+      "tags": [
+        "llm",
+        "openai-compatible",
+        "eu"
+      ],
+      "color": "#CA8A04",
+      "color2": "#FEF08A",
+      "icon": null,
+      "mono": "Ax",
+      "added": "2026-12-26"
+    },
+    {
+      "id": "cl-d-free-text-image-and-video-api",
+      "name": "CLōD free text, image and video API",
+      "brand": "CLōD",
+      "cat": "ai-api",
+      "kind": "free",
+      "value": "200K",
+      "valueNote": "tokens a day",
+      "usd": 0,
+      "pitch": "Free daily text, 5 images and 3 videos from one API.",
+      "details": "The CLōD free plan includes 50 text requests and 200,000 tokens a day, 3 free videos a day and 5 free images a day. Each free text request can use up to 8,000 input and 2,000 output tokens. Free requests are never charged.",
+      "perks": [
+        "3 free videos a day",
+        "5 free images a day",
+        "50 text requests a day"
+      ],
+      "steps": [
+        "Create a CLōD account",
+        "Create an API key in the dashboard",
+        "Point your OpenAI-compatible client at their base URL"
+      ],
+      "url": "https://clod.io/pricing",
+      "code": null,
+      "card": null,
+      "expires": null,
+      "src": "clod.io",
+      "srcUrl": "https://clod.io/pricing",
+      "hot": false,
+      "isNew": true,
+      "tags": [
+        "llm",
+        "video",
+        "image"
+      ],
+      "color": "#7C3AED",
+      "color2": "#DDD6FE",
+      "icon": null,
+      "mono": "CL",
+      "added": "2026-12-26"
+    },
+    {
+      "id": "bazaarlink-free-models",
+      "name": "BazaarLink free models",
+      "brand": "BazaarLink",
+      "cat": "ai-api",
+      "kind": "free",
+      "value": "60",
+      "valueNote": "request units a day",
+      "usd": 0,
+      "pitch": "Free AI models through one router, no card.",
+      "details": "BazaarLink keeps a small list of free models behind one API, five at the last check. Without credit you get 10 requests a minute and 60 weighted units a day, shared across the free models. With credit it is 20 a minute and 120 a day.",
+      "perks": [
+        "No card needed",
+        "Five free models",
+        "Resets daily"
+      ],
+      "steps": [
+        "Create a BazaarLink account",
+        "Create an API key in the dashboard",
+        "Point your OpenAI-compatible client at their base URL"
+      ],
+      "url": "https://bazaarlink.ai/free",
+      "code": null,
+      "card": false,
+      "expires": null,
+      "src": "bazaarlink.ai",
+      "srcUrl": "https://bazaarlink.ai/free",
+      "hot": false,
+      "isNew": true,
+      "tags": [
+        "llm",
+        "openai-compatible"
+      ],
+      "color": "#0891B2",
+      "color2": "#A5F3FC",
+      "icon": null,
+      "mono": "Ba",
+      "added": "2026-12-26"
+    },
+    {
+      "id": "novai-free-chinese-ai-models",
+      "name": "NovAI free Chinese AI models",
+      "brand": "NovAI",
+      "cat": "ai-api",
+      "kind": "free",
+      "value": "10",
+      "valueNote": "calls a day",
+      "usd": 0,
+      "pitch": "GLM and CogVideoX free, 10 calls a day.",
+      "details": "NovAI gives 10 free calls a day, at up to 5 requests a minute, across five Chinese models. They include glm-4.7-flash for text and cogvideox-flash for video, with up to 5 video generations a day. No credit card is needed, and new accounts get a $2 credit for the paid models.",
+      "perks": [
+        "No card needed",
+        "Text and video models",
+        "$2 welcome credit"
+      ],
+      "steps": [
+        "Create a NovAI account",
+        "Create an API key in the dashboard",
+        "Point your OpenAI-compatible client at their base URL"
+      ],
+      "url": "https://aiapi-pro.com/free",
+      "code": null,
+      "card": false,
+      "expires": null,
+      "src": "aiapi-pro.com",
+      "srcUrl": "https://aiapi-pro.com/free",
+      "hot": false,
+      "isNew": true,
+      "tags": [
+        "llm",
+        "video",
+        "china"
+      ],
+      "color": "#059669",
+      "color2": "#A7F3D0",
+      "icon": null,
+      "mono": "No",
+      "added": "2026-12-26"
+    },
+    {
+      "id": "kado-free-llm-api-for-apps",
+      "name": "Kado free LLM API for apps",
+      "brand": "Kado",
+      "cat": "ai-api",
+      "kind": "free",
+      "value": "2M",
+      "valueNote": "tokens a day, per user",
+      "usd": 0,
+      "pitch": "Free inference for AI apps, funded by sponsored offers.",
+      "details": "Kado gives app builders an OpenAI-compatible API at no cost. Each of your users can make 1,000 chat requests or use 2 million effective tokens a day, whichever comes first, and the limit resets at 00:00 UTC. It pays for this with sponsored offers in the app, so check that this fits your product.",
+      "perks": [
+        "No card needed",
+        "1,000 requests a day per user",
+        "Sponsored offers in responses"
+      ],
+      "steps": [
+        "Create a Kado account",
+        "Create an API key in the dashboard",
+        "Point your OpenAI-compatible client at their base URL"
+      ],
+      "url": "https://kado.so/docs/limits",
+      "code": null,
+      "card": false,
+      "expires": null,
+      "src": "kado.so",
+      "srcUrl": "https://kado.so/docs/limits",
+      "hot": false,
+      "isNew": true,
+      "tags": [
+        "llm",
+        "openai-compatible"
+      ],
+      "color": "#2563EB",
+      "color2": "#BFDBFE",
+      "icon": null,
+      "mono": "Ka",
+      "added": "2026-12-26"
+    },
+    {
+      "id": "llm-kiwi-free-api",
+      "name": "LLM.kiwi free API",
+      "brand": "LLM.kiwi",
+      "cat": "ai-api",
+      "kind": "free",
+      "value": "Free",
+      "valueNote": "OpenAI-compatible",
+      "usd": 0,
+      "pitch": "A free chat completions API with no card.",
+      "details": "LLM.kiwi offers a free OpenAI-compatible chat API for developers and small teams. You sign in with Google or GitHub. The page does not publish the exact rate limits, and you contact them for more.",
+      "perks": [
+        "No card needed",
+        "Google or GitHub sign-in",
+        "Limits not published"
+      ],
+      "steps": [
+        "Create a LLM.kiwi account",
+        "Create an API key in the dashboard",
+        "Point your OpenAI-compatible client at their base URL"
+      ],
+      "url": "https://llm.kiwi/pricing",
+      "code": null,
+      "card": false,
+      "expires": null,
+      "src": "llm.kiwi",
+      "srcUrl": "https://llm.kiwi/pricing",
+      "hot": false,
+      "isNew": true,
+      "tags": [
+        "llm",
+        "openai-compatible"
+      ],
+      "color": "#2563EB",
+      "color2": "#BFDBFE",
+      "icon": null,
+      "mono": "LL",
+      "added": "2026-12-26"
+    },
+    {
+      "id": "opper-free-models",
+      "name": "Opper free models",
+      "brand": "Opper",
+      "cat": "ai-api",
+      "kind": "free",
+      "value": "Free",
+      "valueNote": "models, no card",
+      "usd": 0,
+      "pitch": "An EU AI gateway with free models to start.",
+      "details": "Opper gives you an API key at signup without a credit card, and its free models work in the playground and through the API. You add a card only for premium models. The page does not state limits for the free models.",
+      "perks": [
+        "No card needed",
+        "Playground and API",
+        "Limits not published"
+      ],
+      "steps": [
+        "Create a Opper account",
+        "Create an API key in the dashboard",
+        "Point your OpenAI-compatible client at their base URL"
+      ],
+      "url": "https://opper.ai/pricing",
+      "code": null,
+      "card": false,
+      "expires": null,
+      "src": "opper.ai",
+      "srcUrl": "https://opper.ai/pricing",
+      "hot": false,
+      "isNew": true,
+      "tags": [
+        "llm",
+        "gateway"
+      ],
+      "color": "#DB2777",
+      "color2": "#FBCFE8",
+      "icon": null,
+      "mono": "Op",
+      "added": "2026-12-26"
+    },
+    {
+      "id": "inferbase-free-ai-gateway",
+      "name": "Inferbase free AI gateway",
+      "brand": "Inferbase",
+      "cat": "ai-api",
+      "kind": "free",
+      "value": "5,000",
+      "valueNote": "requests a month",
+      "usd": 0,
+      "pitch": "AI routing and logs, free for 5,000 requests a month.",
+      "details": "The Inferbase free plan covers 5,000 requests a month with routing, policies, guardrails and logs, using your own provider keys. Inferbase's own models are a trial: 50 requests or $0.50 a day for 10 days, or longer after one credit top-up.",
+      "perks": [
+        "No card needed",
+        "Use your own keys",
+        "10-day model trial"
+      ],
+      "steps": [
+        "Create a Inferbase account",
+        "Create an API key in the dashboard",
+        "Point your OpenAI-compatible client at their base URL"
+      ],
+      "url": "https://inferbase.ai/pricing",
+      "code": null,
+      "card": false,
+      "expires": null,
+      "src": "inferbase.ai",
+      "srcUrl": "https://inferbase.ai/pricing",
+      "hot": false,
+      "isNew": true,
+      "tags": [
+        "llm",
+        "gateway"
+      ],
+      "color": "#0891B2",
+      "color2": "#A5F3FC",
+      "icon": null,
+      "mono": "In",
+      "added": "2026-12-26"
+    },
+    {
+      "id": "bytez-1-free-credit-every-4-weeks",
+      "name": "Bytez $1 free credit every 4 weeks",
+      "brand": "Bytez",
+      "cat": "ai-api",
+      "kind": "credits",
+      "value": "$1",
+      "valueNote": "every 4 weeks",
+      "usd": 1,
+      "pitch": "A small credit that comes back every four weeks.",
+      "details": "The Bytez free plan gives $1 in credit every four weeks for open models up to 7B parameters and closed model providers, with one request at a time. Unused credit expires after four weeks.",
+      "perks": [
+        "Renews every 4 weeks",
+        "Open models up to 7B",
+        "One request at a time"
+      ],
+      "steps": [
+        "Create a Bytez account",
+        "Get your API key",
+        "Run a model within the free credit"
+      ],
+      "url": "https://docs.bytez.com/model-api/docs/billing",
+      "code": null,
+      "card": null,
+      "expires": null,
+      "src": "docs.bytez.com",
+      "srcUrl": "https://docs.bytez.com/model-api/docs/billing",
+      "hot": false,
+      "isNew": true,
+      "tags": [
+        "llm"
+      ],
+      "color": "#EA580C",
+      "color2": "#FED7AA",
+      "icon": null,
+      "mono": "By",
+      "added": "2026-12-26"
+    },
+    {
+      "id": "hpc-ai-5-free-credit",
+      "name": "HPC-AI $5 free credit",
+      "brand": "HPC-AI",
+      "cat": "ai-api",
+      "kind": "credits",
+      "value": "$5",
+      "valueNote": "signup credit",
+      "usd": 5,
+      "pitch": "$5 to try model fine-tuning, no card.",
+      "details": "New HPC-AI accounts automatically get $5 in free credits to run first fine-tuning experiments and test the SDK. The page says you do not need to add a credit card right away.",
+      "perks": [
+        "No card needed",
+        "Fine-tuning SDK",
+        "Added automatically"
+      ],
+      "steps": [
+        "Create an HPC-AI account",
+        "Check the $5 credit in your account",
+        "Run a first training job"
+      ],
+      "url": "https://www.hpc-ai.com/fine-tuning",
+      "code": null,
+      "card": false,
+      "expires": null,
+      "src": "hpc-ai.com",
+      "srcUrl": "https://www.hpc-ai.com/fine-tuning",
+      "hot": false,
+      "isNew": true,
+      "tags": [
+        "fine-tuning",
+        "gpu"
+      ],
+      "color": "#EA580C",
+      "color2": "#FED7AA",
+      "icon": null,
+      "mono": "HP",
+      "added": "2026-12-26"
+    },
+    {
+      "id": "gladia-50-free-speech-to-text-credit",
+      "name": "Gladia €50 free speech-to-text credit",
+      "brand": "Gladia",
+      "cat": "ai-api",
+      "kind": "credits",
+      "value": "€50",
+      "valueNote": "signup credit",
+      "usd": 55,
+      "pitch": "€50 for transcription in 100+ languages.",
+      "details": "Gladia lets you start with €50 in free credits for its speech-to-text API. Self-serve pricing starts at €0.17 an hour for recorded audio and €0.35 for live audio. It covers over 100 languages.",
+      "perks": [
+        "Recorded and live audio",
+        "100+ languages",
+        "Speaker labels included"
+      ],
+      "steps": [
+        "Create a Gladia account",
+        "Get your API key",
+        "Send an audio file"
+      ],
+      "url": "https://www.gladia.io/pricing",
+      "code": null,
+      "card": null,
+      "expires": null,
+      "src": "gladia.io",
+      "srcUrl": "https://www.gladia.io/pricing",
+      "hot": true,
+      "isNew": true,
+      "tags": [
+        "voice",
+        "speech-to-text"
+      ],
+      "color": "#DC2626",
+      "color2": "#FECACA",
+      "icon": null,
+      "mono": "Gl",
+      "added": "2026-12-26"
+    },
+    {
+      "id": "unstructured-150-free-credit",
+      "name": "Unstructured $150 free credit",
+      "brand": "Unstructured",
+      "cat": "ai-api",
+      "kind": "credits",
+      "value": "$150",
+      "valueNote": "one time",
+      "usd": 150,
+      "pitch": "$150 to turn documents into data for RAG.",
+      "details": "The Unstructured Personal plan includes $150 in credit, one time, with no card required. It turns documents, images, audio and video into clean data for AI apps. The Team plan has no free credit.",
+      "perks": [
+        "No card needed",
+        "Documents, images, audio, video",
+        "Personal plan only"
+      ],
+      "steps": [
+        "Create an Unstructured account",
+        "Choose the Personal plan",
+        "Process your first files"
+      ],
+      "url": "https://unstructured.io/pricing",
+      "code": null,
+      "card": false,
+      "expires": null,
+      "src": "unstructured.io",
+      "srcUrl": "https://unstructured.io/pricing",
+      "hot": true,
+      "isNew": true,
+      "tags": [
+        "rag",
+        "documents"
+      ],
+      "color": "#DC2626",
+      "color2": "#FECACA",
+      "icon": null,
+      "mono": "Un",
+      "added": "2026-12-26"
+    },
+    {
+      "id": "vlm-run-10-free-credit",
+      "name": "VLM Run $10 free credit",
+      "brand": "VLM Run",
+      "cat": "ai-api",
+      "kind": "credits",
+      "value": "$10",
+      "valueNote": "signup credit",
+      "usd": 10,
+      "pitch": "$10 for vision models that read images and video.",
+      "details": "Every VLM Run account starts with a $10 balance and no card is required. The Starter plan has no monthly fee and allows up to 10 requests a minute.",
+      "perks": [
+        "No card needed",
+        "$0 monthly fee",
+        "10 requests a minute"
+      ],
+      "steps": [
+        "Create a VLM Run account",
+        "Get your API key",
+        "Send an image, document or video"
+      ],
+      "url": "https://vlm.run/pricing",
+      "code": null,
+      "card": false,
+      "expires": null,
+      "src": "vlm.run",
+      "srcUrl": "https://vlm.run/pricing",
+      "hot": false,
+      "isNew": true,
+      "tags": [
+        "vision",
+        "documents"
+      ],
+      "color": "#DC2626",
+      "color2": "#FECACA",
+      "icon": null,
+      "mono": "VL",
+      "added": "2026-12-26"
+    },
+    {
+      "id": "nlp-cloud-15-free-credit",
+      "name": "NLP Cloud $15 free credit",
+      "brand": "NLP Cloud",
+      "cat": "ai-api",
+      "kind": "credits",
+      "value": "$15",
+      "valueNote": "signup credit",
+      "usd": 15,
+      "pitch": "$15 to test text AI models by API.",
+      "details": "NLP Cloud adds a $15 credit when you join the pay-as-you-go plan, which needs a credit card. A separate free plan has no card but very limited speed.",
+      "perks": [
+        "Card needed for the $15",
+        "Free plan without a card",
+        "Pay only for use"
+      ],
+      "steps": [
+        "Create an NLP Cloud account",
+        "Choose pay-as-you-go",
+        "Use the $15 before you pay"
+      ],
+      "url": "https://nlpcloud.com/pricing.html",
+      "code": null,
+      "card": true,
+      "expires": null,
+      "src": "nlpcloud.com",
+      "srcUrl": "https://nlpcloud.com/pricing.html",
+      "hot": false,
+      "isNew": true,
+      "tags": [
+        "llm",
+        "nlp"
+      ],
+      "color": "#059669",
+      "color2": "#A7F3D0",
+      "icon": null,
+      "mono": "NL",
+      "added": "2026-12-26"
+    },
+    {
+      "id": "pixverse-free-ai-video-credits",
+      "name": "PixVerse free AI video credits",
+      "brand": "PixVerse",
+      "cat": "ai-api",
+      "kind": "free",
+      "value": "30",
+      "valueNote": "credits a day",
+      "usd": 0,
+      "pitch": "60 credits at signup and 30 more each day.",
+      "details": "PixVerse gives free accounts 60 signup credits plus 30 free credits each day to make AI videos. Daily credits expire at the end of the UTC day. Free video is limited to 540p with a PixVerse watermark.",
+      "perks": [
+        "60 signup credits",
+        "30 credits a day",
+        "540p with watermark"
+      ],
+      "steps": [
+        "Create a PixVerse account",
+        "Write a prompt or upload an image",
+        "Use the daily credits before they reset"
+      ],
+      "url": "https://pixverse.ai/en",
+      "code": null,
+      "card": null,
+      "expires": null,
+      "src": "pixverse.ai",
+      "srcUrl": "https://pixverse.ai/en",
+      "hot": false,
+      "isNew": true,
+      "tags": [
+        "video"
+      ],
+      "color": "#DC2626",
+      "color2": "#FECACA",
+      "icon": null,
+      "mono": "Pi",
+      "added": "2026-12-26"
+    },
+    {
+      "id": "uncensoredlabs-free-qwen4-35b-api",
+      "name": "UncensoredLabs free Qwen4 35B API",
+      "brand": "UncensoredLabs",
+      "cat": "ai-api",
+      "kind": "free",
+      "value": "Free",
+      "valueNote": "no daily cap",
+      "usd": 0,
+      "pitch": "An uncensored Qwen4 35B API, free for now.",
+      "details": "UncensoredLabs lets email-verified accounts use its abliterated Qwen4 35B A3B model free with no daily cap, for a limited time. Limits are 10 requests a minute, 2 at once, 256K context and 32K output. Abliterated models have refusals removed, so you are responsible for how you use the output.",
+      "perks": [
+        "No daily cap",
+        "256K context",
+        "Limited-time offer"
+      ],
+      "steps": [
+        "Create an account and verify your email",
+        "Create an API key",
+        "Use the model id qwen4-35b-a3b-abliterated"
+      ],
+      "url": "https://uncensoredlabs.dev/models/qwen4-35b-a3b-abliterated",
+      "code": null,
+      "card": null,
+      "expires": null,
+      "src": "uncensoredlabs.dev",
+      "srcUrl": "https://uncensoredlabs.dev/models/qwen4-35b-a3b-abliterated",
+      "hot": false,
+      "isNew": true,
+      "tags": [
+        "llm"
+      ],
+      "color": "#DB2777",
+      "color2": "#FBCFE8",
+      "icon": null,
+      "mono": "Un",
+      "added": "2026-12-26"
+    },
+    {
+      "id": "clixad-free-terminal-coding-agent",
+      "name": "Clixad free terminal coding agent",
+      "brand": "Clixad",
+      "cat": "coding",
+      "kind": "free",
+      "value": "Free",
+      "valueNote": "Gemini 3.8 Flash",
+      "usd": 0,
+      "pitch": "A coding agent paid for by ads, no API key.",
+      "details": "Clixad is a terminal coding agent that needs no API key or subscription. Gemini 3.8 Flash and Gemini 3.5 Flash-Lite are free until January 15, 2027, within a limit of 300,000 usage credits a day. Read this first: a sponsored line pays for it, and with your OK it sends the messages you type, including pasted code, to its ad network after removing keys and email addresses.",
+      "perks": [
+        "No API key",
+        "300,000 credits a day",
+        "Your messages go to an ad network"
+      ],
+      "steps": [
+        "Read clixad.io/is-clixad-safe first",
+        "Install it from the site",
+        "Keep private code out of it"
+      ],
+      "url": "https://clixad.io/",
+      "code": null,
+      "card": null,
+      "expires": null,
+      "src": "clixad.io",
+      "srcUrl": "https://clixad.io/",
+      "hot": false,
+      "isNew": true,
+      "tags": [
+        "agent",
+        "cli",
+        "gemini"
+      ],
+      "color": "#334155",
+      "color2": "#CBD5E1",
+      "icon": null,
+      "mono": "Cl",
+      "added": "2026-12-26"
+    },
+    {
+      "id": "warp-free-terminal",
+      "name": "Warp free terminal",
+      "brand": "Warp",
+      "cat": "coding",
+      "kind": "free",
+      "value": "Free",
+      "valueNote": "plan, $0 a month",
+      "usd": 0,
+      "pitch": "A modern terminal with AI, using your own keys.",
+      "details": "The Warp Free plan includes the core terminal features. You can bring your own AI by adding API keys, a SuperGrok subscription or an OpenAI-compatible endpoint. The paid Build plan starts at $18 a month billed yearly.",
+      "perks": [
+        "Bring your own AI",
+        "Core terminal features",
+        "Up to 10 team members"
+      ],
+      "steps": [
+        "Download Warp",
+        "Stay on the Free plan",
+        "Add your own API key for AI"
+      ],
+      "url": "https://www.warp.dev/pricing",
+      "code": null,
+      "card": null,
+      "expires": null,
+      "src": "warp.dev",
+      "srcUrl": "https://www.warp.dev/pricing",
+      "hot": false,
+      "isNew": true,
+      "tags": [
+        "terminal",
+        "ai"
+      ],
+      "color": "#CA8A04",
+      "color2": "#FEF08A",
+      "icon": null,
+      "mono": "Wa",
+      "added": "2026-12-26"
+    },
+    {
+      "id": "lm-studio-free-local-ai-app",
+      "name": "LM Studio free local AI app",
+      "brand": "LM Studio",
+      "cat": "tools",
+      "kind": "free",
+      "value": "Free",
+      "valueNote": "runs offline",
+      "usd": 0,
+      "pitch": "Run open models on your own computer.",
+      "details": "The LM Studio Free plan runs local language models on your machine with llama.cpp and MLX. It also includes the Bionic agent, offline voice transcription and links for up to 5 devices. Cloud models are a paid $20 a month add-on.",
+      "perks": [
+        "Works offline",
+        "Agent included",
+        "Up to 5 devices"
+      ],
+      "steps": [
+        "Download LM Studio",
+        "Pick a model that fits your memory",
+        "Chat, or start the local server"
+      ],
+      "url": "https://lmstudio.ai/pricing",
+      "code": null,
+      "card": null,
+      "expires": null,
+      "src": "lmstudio.ai",
+      "srcUrl": "https://lmstudio.ai/pricing",
+      "hot": false,
+      "isNew": true,
+      "tags": [
+        "local-llm",
+        "desktop"
+      ],
+      "color": "#2563EB",
+      "color2": "#BFDBFE",
+      "icon": null,
+      "mono": "LM",
+      "added": "2026-12-26"
+    },
+    {
+      "id": "serpapi-250-free-searches-a-month",
+      "name": "SerpApi 250 free searches a month",
+      "brand": "SerpApi",
+      "cat": "apis",
+      "kind": "free",
+      "value": "250",
+      "valueNote": "searches a month",
+      "usd": 0,
+      "pitch": "Google and other search results as JSON, free.",
+      "details": "The SerpApi free plan includes 250 searches a month, with up to 50 an hour. One API returns structured results from Google and other search engines and stores.",
+      "perks": [
+        "250 searches a month",
+        "50 an hour",
+        "Structured JSON"
+      ],
+      "steps": [
+        "Create a SerpApi account",
+        "Copy your API key",
+        "Make a search request"
+      ],
+      "url": "https://serpapi.com/pricing",
+      "code": null,
+      "card": null,
+      "expires": null,
+      "src": "serpapi.com",
+      "srcUrl": "https://serpapi.com/pricing",
+      "hot": false,
+      "isNew": true,
+      "tags": [
+        "search",
+        "scraping"
+      ],
+      "color": "#CA8A04",
+      "color2": "#FEF08A",
+      "icon": null,
+      "mono": "Se",
+      "added": "2026-12-26"
+    },
+    {
+      "id": "browserbase-free-plan",
+      "name": "Browserbase free plan",
+      "brand": "Browserbase",
+      "cat": "apis",
+      "kind": "free",
+      "value": "1 hr",
+      "valueNote": "of cloud browser",
+      "usd": 0,
+      "pitch": "Cloud browsers for AI agents, free to try.",
+      "details": "The Browserbase free plan includes 1 browser hour, 3 browsers at once, 3 agent runs, 1,000 search calls and 1,000 fetch calls, plus $5 in model tokens. Sessions last up to 15 minutes.",
+      "perks": [
+        "1,000 searches and 1,000 fetches",
+        "$5 in model tokens",
+        "3 browsers at once"
+      ],
+      "steps": [
+        "Create a Browserbase account",
+        "Copy the API key",
+        "Connect Playwright or an agent"
+      ],
+      "url": "https://www.browserbase.com/pricing",
+      "code": null,
+      "card": null,
+      "expires": null,
+      "src": "browserbase.com",
+      "srcUrl": "https://www.browserbase.com/pricing",
+      "hot": false,
+      "isNew": true,
+      "tags": [
+        "browser",
+        "agents",
+        "scraping"
+      ],
+      "color": "#0891B2",
+      "color2": "#A5F3FC",
+      "icon": null,
+      "mono": "Br",
+      "added": "2026-12-26"
+    },
+    {
+      "id": "redis-cloud-free-database",
+      "name": "Redis Cloud free database",
+      "brand": "Redis",
+      "cat": "stack",
+      "kind": "free",
+      "value": "30 MB",
+      "valueNote": "free database",
+      "usd": 0,
+      "pitch": "One small managed Redis database, always free.",
+      "details": "Redis Cloud Free is always $0 for a single 30 MB database on a shared cloud deployment. It has community support and no uptime guarantee. The paid Essentials plan starts at $5 a month.",
+      "perks": [
+        "Always free",
+        "30 MB",
+        "Community support"
+      ],
+      "steps": [
+        "Create a Redis Cloud account",
+        "Create a free database",
+        "Connect with the given URL"
+      ],
+      "url": "https://redis.io/pricing/",
+      "code": null,
+      "card": null,
+      "expires": null,
+      "src": "redis.io",
+      "srcUrl": "https://redis.io/pricing/",
+      "hot": false,
+      "isNew": true,
+      "tags": [
+        "database",
+        "cache"
+      ],
+      "color": "#2563EB",
+      "color2": "#BFDBFE",
+      "icon": null,
+      "mono": "Re",
+      "added": "2026-12-26"
+    },
+    {
+      "id": "bitwarden-free-password-manager",
+      "name": "Bitwarden free password manager",
+      "brand": "Bitwarden",
+      "cat": "tools",
+      "kind": "free",
+      "value": "Free",
+      "valueNote": "unlimited devices",
+      "usd": 0,
+      "pitch": "Unlimited passwords on unlimited devices.",
+      "details": "The Bitwarden free plan stores unlimited passwords on unlimited devices in the browser, mobile and desktop apps, and lets you share with one other user. Bitwarden also has a free organization option.",
+      "perks": [
+        "Unlimited passwords",
+        "Unlimited devices",
+        "Share with one person"
+      ],
+      "steps": [
+        "Create a Bitwarden account",
+        "Install the browser extension",
+        "Import your saved passwords"
+      ],
+      "url": "https://bitwarden.com/pricing/",
+      "code": null,
+      "card": null,
+      "expires": null,
+      "src": "bitwarden.com",
+      "srcUrl": "https://bitwarden.com/pricing/",
+      "hot": false,
+      "isNew": true,
+      "tags": [
+        "security",
+        "passwords"
+      ],
+      "color": "#DB2777",
+      "color2": "#FBCFE8",
+      "icon": null,
+      "mono": "Bi",
+      "added": "2026-12-26"
+    },
+    {
+      "id": "proton-vpn-free-plan",
+      "name": "Proton VPN free plan",
+      "brand": "Proton VPN",
+      "cat": "tools",
+      "kind": "free",
+      "value": "Free",
+      "valueNote": "unlimited data",
+      "usd": 0,
+      "pitch": "A free VPN with no ads, no logs and no data limit.",
+      "details": "Proton VPN Free is unlimited and free forever on 1 device, with no ads and no logs. The site also promotes VPN Plus at $1 for the first month, which then renews.",
+      "perks": [
+        "No data limit",
+        "No ads or logs",
+        "1 device"
+      ],
+      "steps": [
+        "Create a Proton account",
+        "Download the app",
+        "Connect to a free server"
+      ],
+      "url": "https://protonvpn.com/free-vpn",
+      "code": null,
+      "card": null,
+      "expires": null,
+      "src": "protonvpn.com",
+      "srcUrl": "https://protonvpn.com/free-vpn",
+      "hot": false,
+      "isNew": true,
+      "tags": [
+        "security",
+        "vpn"
+      ],
+      "color": "#EA580C",
+      "color2": "#FED7AA",
+      "icon": null,
+      "mono": "Pr",
+      "added": "2026-12-26"
+    },
+    {
+      "id": "spline-free-3d-design-tool",
+      "name": "Spline free 3D design tool",
+      "brand": "Spline",
+      "cat": "tools",
+      "kind": "free",
+      "value": "Free",
+      "valueNote": "3D editor",
+      "usd": 0,
+      "pitch": "Design 3D scenes in the browser and publish them.",
+      "details": "The Spline free plan gives you a limited number of personal files, unlimited viewers and access to templates. Published scenes carry a Spline logo. Paid plans remove the logo and add AI credits.",
+      "perks": [
+        "Unlimited viewers",
+        "Templates included",
+        "Spline logo on exports"
+      ],
+      "steps": [
+        "Create a Spline account",
+        "Start from a template",
+        "Publish the scene"
+      ],
+      "url": "https://spline.design/pricing",
+      "code": null,
+      "card": null,
+      "expires": null,
+      "src": "spline.design",
+      "srcUrl": "https://spline.design/pricing",
+      "hot": false,
+      "isNew": true,
+      "tags": [
+        "design",
+        "3d"
+      ],
+      "color": "#0891B2",
+      "color2": "#A5F3FC",
+      "icon": null,
+      "mono": "Sp",
+      "added": "2026-12-26"
+    },
+    {
+      "id": "cal-com-free-scheduling",
+      "name": "Cal.com free scheduling",
+      "brand": "Cal.com",
+      "cat": "work",
+      "kind": "free",
+      "value": "Free",
+      "valueNote": "forever, 1 user",
+      "usd": 0,
+      "pitch": "Unlimited booking links and calendars for one person.",
+      "details": "The Cal.com free plan is free forever for 1 user, with unlimited links and calendars, email and SMS notifications, and more than 100 app integrations. You can also take Stripe and PayPal payments.",
+      "perks": [
+        "Unlimited booking links",
+        "100+ integrations",
+        "Take payments"
+      ],
+      "steps": [
+        "Create a Cal.com account",
+        "Connect your calendar",
+        "Share your booking link"
+      ],
+      "url": "https://cal.com/pricing",
+      "code": null,
+      "card": null,
+      "expires": null,
+      "src": "cal.com",
+      "srcUrl": "https://cal.com/pricing",
+      "hot": false,
+      "isNew": true,
+      "tags": [
+        "scheduling"
+      ],
+      "color": "#2563EB",
+      "color2": "#BFDBFE",
+      "icon": null,
+      "mono": "Ca",
+      "added": "2026-12-26"
+    },
+    {
+      "id": "cs50-introduction-to-computer-science",
+      "name": "CS50 Introduction to Computer Science",
+      "brand": "Harvard CS50",
+      "cat": "student",
+      "kind": "free",
+      "value": "Free",
+      "valueNote": "full course",
+      "usd": 0,
+      "pitch": "Harvard's intro to programming, free for anyone.",
+      "details": "You can take CS50x free through its OpenCourseWare: eleven weeks of lectures and assignments covering C, Python, SQL, algorithms, AI, JavaScript and Flask. No earlier programming experience is needed and you do not have to be a student. For a verified certificate from edX you enroll there.",
+      "perks": [
+        "Open to everyone",
+        "C, Python, SQL, JavaScript",
+        "11 weeks of material"
+      ],
+      "steps": [
+        "Open the CS50x site",
+        "Start with Week 0",
+        "Submit the problem sets for a CS50 Certificate"
+      ],
+      "url": "https://cs50.harvard.edu/x/",
+      "code": null,
+      "card": null,
+      "expires": null,
+      "src": "cs50.harvard.edu",
+      "srcUrl": "https://cs50.harvard.edu/x/",
+      "hot": true,
+      "isNew": true,
+      "tags": [
+        "students",
+        "courses",
+        "worldwide",
+        "india"
+      ],
+      "color": "#2563EB",
+      "color2": "#BFDBFE",
+      "icon": null,
+      "mono": "Ha",
+      "added": "2026-12-26"
     }
   ]
 }

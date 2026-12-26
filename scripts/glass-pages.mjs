@@ -378,6 +378,17 @@ ${footless}</body>
       faq: l => [['What can open source maintainers get for free?', l.slice(0, 12).map(d => d.name).join('; ') + '.'],
         ['Does my project need to be popular?', 'It depends. AI plans such as Codex for Open Source look for widely used projects or core maintainers. Tools such as Sentry, CircleCI and 1Password mainly check your license and activity.'],
         ['Which license do I need?', 'Most programs ask for a license approved by the Open Source Initiative, such as MIT or Apache 2.0.']] },
+    { slug: 'new-year-deals', tag: 'new-year-sale', cat: 'perk', only: () => true, h1: 'New Year deals for developers 2027',
+      title: n => `New Year Deals for Developers 2027: ${n} Sales & Codes · DevDeals`,
+      blurb: 'New Year 2027 sales on hosting, VPS, AI tools, WordPress plugins and Mac apps, with codes and end dates.',
+      intro: 'New Year deals for developers that are still open on December 31, 2026 or later: VPS and hosting, AI tools, GPUs, starter kits, WordPress plugins and Mac apps. Codes and end dates were read on each seller\'s own page, and ended offers drop off this list.',
+      faq: l => { const day = iso => new Date(iso).toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric', timeZone: 'UTC' });
+        const by = t => l.filter(d => d.tags.includes(t)).map(d => d.name).join('; ');
+        return [['Which New Year promo codes work for developer tools?', l.filter(d => d.code).map(d => `${d.brand}: ${d.code}`).join('; ') + '.'],
+          ['Which New Year deals last the longest?', l.filter(d => d.expires).sort((a, b) => b.expires.localeCompare(a.expires)).slice(0, 8).map(d => `${d.name} (until ${day(d.expires)})`).join('; ') + '.'],
+          ['Are there New Year VPS and hosting deals?', `Yes. ${by('hosting')}.`],
+          ['Which New Year deals are one-time payments?', `${by('lifetime')}.`],
+          ['Which deals end on December 31, 2026?', l.filter(d => d.expires === '2026-12-31').map(d => d.name).join('; ') + '.']].filter(([, a]) => a.replace(/^Yes\. /, '').length > 3); } },
     { slug: 'lifetime-deals', tag: 'lifetime', cat: 'tools', only: () => true, h1: 'Lifetime software deals for developers',
       title: n => `Lifetime Software Deals for Developers (${Y}): ${n} one-time prices · DevDeals`,
       blurb: 'Developer tools you pay for once: APIs, email, UI kits, monitoring and AI agents.',
@@ -539,6 +550,7 @@ const desc = dealDesc(d);
       d.card === false ? '<span class="tag ok">No card needed</span>' : d.card === true ? '<span class="tag">Card required</span>' : d.kind === 'discount' ? '<span class="tag">Paid offer</span>' : '<span class="tag">Card: check the provider</span>',
       d.expires && `<span class="tag">Ends ${esc(fmt(d.expires))}</span>`,
       xmas && '<a class="tag" href="/christmas-deals/">All Christmas deals</a>',
+      (d.tags || []).includes('new-year-sale') && '<a class="tag" href="/new-year-deals/">All New Year deals</a>',
       d.cat === 'perk' && (d.tags || []).includes('open-source') && '<a class="tag" href="/open-source-programs/">All open source programs</a>',
       (d.tags || []).includes('lifetime') && '<a class="tag" href="/lifetime-deals/">All lifetime deals</a>',
       d.isNew && '<span class="tag new">New this week</span>'].filter(Boolean).join('');
@@ -853,7 +865,7 @@ ${tail}</body>
   // sitemap.xml for every page on devdeals.site
   const latest = data.deals.reduce((m, d) => (d.added > m ? d.added : m), data.updated);
   const mod = Object.fromEntries(data.deals.map(d => ['/' + d.slug, checked(d)]));
-  for (const u of ['/', '/explore/', '/store/', '/perks/', '/christmas-deals/', '/open-source-programs/', '/lifetime-deals/', '/startups/', '/student-discounts-worldwide/', '/student-discounts-india/', '/students/', '/developer-deals-statistics/', '/free-ai-api-no-credit-card/', '/free-hosting-no-credit-card/', '/startup-programs-for-bootstrapped-startups/', '/ai-apis/', '/hosting/']) mod[u] = latest;
+  for (const u of ['/', '/explore/', '/store/', '/perks/', '/christmas-deals/', '/new-year-deals/', '/open-source-programs/', '/lifetime-deals/', '/startups/', '/student-discounts-worldwide/', '/student-discounts-india/', '/students/', '/developer-deals-statistics/', '/free-ai-api-no-credit-card/', '/free-hosting-no-credit-card/', '/startup-programs-for-bootstrapped-startups/', '/ai-apis/', '/hosting/']) mod[u] = latest;
   // The sitemap lists the pages with enough of their own content. Short listings stay live and linked from
   // their category page; add detail to a deal and it joins the sitemap on the next build.
   const words = x => String(x || '').split(/\s+/).filter(Boolean).length;
@@ -881,6 +893,7 @@ Each deal page lives at ${SITE}/<deal-slug> and links only to the provider's off
 - [Store](${SITE}/store/): every deal, filterable and sortable
 - [Explore](${SITE}/explore/): browse all deals by category
 - [Uncensored AI models](${SITE}/uncensored-ai-models/): free uncensored and abliterated LLMs with how to run them
+- [New Year deals for developers](${SITE}/new-year-deals/): sales open into January 2027 with promo codes and end dates
 - [Christmas deals for developers](${SITE}/christmas-deals/): holiday 2026 sales with promo codes and end dates
 - [Free software for open source projects](${SITE}/open-source-programs/): AI plans, hosting, CI and security tools for maintainers
 - [Lifetime software deals](${SITE}/lifetime-deals/): developer tools with a one-time price
